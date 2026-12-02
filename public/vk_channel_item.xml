@@ -416,6 +416,29 @@
     <vehicle_type>car_truck</vehicle_type>
   </item>
   <item>
+    <id>EEYFF7A62TA000324</id>
+    <link>https://haval-ulyanovsk.ru/cars/haval-h9-ii-20-at-218-hp-4wd-techno--plus-snow-onyx-2026/</link>
+    <brand>Haval</brand>
+    <model>H9, II</model>
+    <year>2026</year>
+    <title>Haval H9, II Техно + 2026</title>
+    <image_link>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/EEYFF7A62TA000324/0/full.webp?v=1f24a15585a5</image_link>
+    <price>5246010 RUB</price>
+    <sale_price>4387657 RUB</sale_price>
+    <min_price>4387657 RUB</min_price>
+    <max_price>5246010 RUB</max_price>
+    <state_of_vehicle>new</state_of_vehicle>
+    <description>Автомобиль Haval H9, II, Техно +, 2.0 AT (218 л.с.) 4WD, 2026 г.</description>
+    <exterior_color>Бежевый</exterior_color>
+    <mileage>
+      <value>0</value>
+      <unit>KM</unit>
+    </mileage>
+    <vin>EEYFF7A62TA000324</vin>
+    <availability>в наличии</availability>
+    <vehicle_type>car_truck</vehicle_type>
+  </item>
+  <item>
     <id>EEYFF7A62TA001070</id>
     <link>https://haval-ulyanovsk.ru/cars/haval-h9-ii-20-at-218-hp-4wd-premium-lunar-basalt-2026/</link>
     <brand>Haval</brand>
@@ -435,6 +458,98 @@
       <unit>KM</unit>
     </mileage>
     <vin>EEYFF7A62TA001070</vin>
+    <availability>в наличии</availability>
+    <vehicle_type>car_truck</vehicle_type>
+  </item>
+  <item>
+    <id>EEYFF7A67TA001078</id>
+    <link>https://haval-ulyanovsk.ru/cars/haval-h9-ii-20-at-218-hp-4wd-premium-lunar-basalt-2026/</link>
+    <brand>Haval</brand>
+    <model>H9, II</model>
+    <year>2026</year>
+    <title>Haval H9, II Премиум 2026</title>
+    <image_link>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/EEYFF7A67TA001078/0/full.webp?v=f97aded52b24</image_link>
+    <price>4751010 RUB</price>
+    <sale_price>3893333 RUB</sale_price>
+    <min_price>3893333 RUB</min_price>
+    <max_price>4751010 RUB</max_price>
+    <state_of_vehicle>new</state_of_vehicle>
+    <description>Автомобиль Haval H9, II, Премиум, 2.0 AT (218 л.с.) 4WD, 2026 г.</description>
+    <exterior_color>Серый</exterior_color>
+    <mileage>
+      <value>0</value>
+      <unit>KM</unit>
+    </mileage>
+    <vin>EEYFF7A67TA001078</vin>
+    <availability>в наличии</availability>
+    <vehicle_type>car_truck</vehicle_type>
+  </item>
+  <item>
+    <id>EEYFF7A69TA001065</id>
+    <link>https://haval-ulyanovsk.ru/cars/haval-h9-ii-20-at-218-hp-4wd-premium-black-jade-2026/</link>
+    <brand>Haval</brand>
+    <model>H9, II</model>
+    <year>2026</year>
+    <title>Haval H9, II Премиум 2026</title>
+    <image_link>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/EEYFF7A69TA001065/0/full.webp?v=f0f2e709ac94</image_link>
+    <price>4751010 RUB</price>
+    <sale_price>3893333 RUB</sale_price>
+    <min_price>3893333 RUB</min_price>
+    <max_price>4751010 RUB</max_price>
+    <state_of_vehicle>new</state_of_vehicle>
+    <description>Автомобиль Haval H9, II, Премиум, 2.0 AT (218 л.с.) 4WD, 2026 г.</description>
+    <exterior_color>Черный</exterior_color>
+    <mileage>
+      <value>0</value>
+      <unit>KM</unit>
+    </mileage>
+    <vin>EEYFF7A69TA001065</vin>
+    <availability>в наличии</availability>
+    <vehicle_type>car_truck</vehicle_type>
+  </item>
+  <item>
+    <id>EEYFF7A6XTA000510</id>
+    <link>https://haval-ulyanovsk.ru/cars/haval-h9-ii-20-at-218-hp-4wd-techno--plus-black-jade-2026/</link>
+    <brand>Haval</brand>
+    <model>H9, II</model>
+    <year>2026</year>
+    <title>Haval H9, II Техно + 2026</title>
+    <image_link>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/EEYFF7A6XTA000510/0/full.webp?v=be29616c94c2</image_link>
+    <price>5246010 RUB</price>
+    <sale_price>4387657 RUB</sale_price>
+    <min_price>4387657 RUB</min_price>
+    <max_price>5246010 RUB</max_price>
+    <state_of_vehicle>new</state_of_vehicle>
+    <description>Автомобиль Haval H9, II, Техно +, 2.0 AT (218 л.с.) 4WD, 2026 г.</description>
+    <exterior_color>Черный</exterior_color>
+    <mileage>
+      <value>0</value>
+      <unit>KM</unit>
+    </mileage>
+    <vin>EEYFF7A6XTA000510</vin>
+    <availability>в наличии</availability>
+    <vehicle_type>car_truck</vehicle_type>
+  </item>
+  <item>
+    <id>EEYFF7A6XTA000586</id>
+    <link>https://haval-ulyanovsk.ru/cars/haval-h9-ii-20-at-218-hp-4wd-techno--plus-lunar-basalt-2026/</link>
+    <brand>Haval</brand>
+    <model>H9, II</model>
+    <year>2026</year>
+    <title>Haval H9, II Техно + 2026</title>
+    <image_link>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/EEYFF7A6XTA000586/0/full.webp?v=cb20aae9b8a7</image_link>
+    <price>5246010 RUB</price>
+    <sale_price>4387657 RUB</sale_price>
+    <min_price>4387657 RUB</min_price>
+    <max_price>5246010 RUB</max_price>
+    <state_of_vehicle>new</state_of_vehicle>
+    <description>Автомобиль Haval H9, II, Техно +, 2.0 AT (218 л.с.) 4WD, 2026 г.</description>
+    <exterior_color>Серый</exterior_color>
+    <mileage>
+      <value>0</value>
+      <unit>KM</unit>
+    </mileage>
+    <vin>EEYFF7A6XTA000586</vin>
     <availability>в наличии</availability>
     <vehicle_type>car_truck</vehicle_type>
   </item>
@@ -462,13 +577,36 @@
     <vehicle_type>car_truck</vehicle_type>
   </item>
   <item>
+    <id>LGWFF7A63TJ693835</id>
+    <link>https://haval-ulyanovsk.ru/cars/haval-h9-ii-20-at-218-hp-4wd-techno--plus-snow-onyx-2026/</link>
+    <brand>Haval</brand>
+    <model>H9, II</model>
+    <year>2026</year>
+    <title>Haval H9, II Техно + 2026</title>
+    <image_link>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/LGWFF7A63TJ693835/0/full.webp?v=fa3a14323103</image_link>
+    <price>5246010 RUB</price>
+    <sale_price>4387657 RUB</sale_price>
+    <min_price>4387657 RUB</min_price>
+    <max_price>5246010 RUB</max_price>
+    <state_of_vehicle>new</state_of_vehicle>
+    <description>Автомобиль Haval H9, II, Техно +, 2.0 AT (218 л.с.) 4WD, 2026 г.</description>
+    <exterior_color>Белый</exterior_color>
+    <mileage>
+      <value>0</value>
+      <unit>KM</unit>
+    </mileage>
+    <vin>LGWFF7A63TJ693835</vin>
+    <availability>в наличии</availability>
+    <vehicle_type>car_truck</vehicle_type>
+  </item>
+  <item>
     <id>LGWFF7A68TJ700987</id>
     <link>https://haval-ulyanovsk.ru/cars/haval-h9-ii-20-at-218-hp-4wd-techno--plus-snow-onyx-2026/</link>
     <brand>Haval</brand>
     <model>H9, II</model>
     <year>2026</year>
     <title>Haval H9, II Техно + 2026</title>
-    <image_link>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/LGWFF7A68TJ700987/0/full.webp?v=6d4d5d1a46c5</image_link>
+    <image_link>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/LGWFF7A68TJ700987/0/full.webp?v=ea42bb52c14c</image_link>
     <price>5246010 RUB</price>
     <sale_price>4393000 RUB</sale_price>
     <min_price>4393000 RUB</min_price>
@@ -481,6 +619,29 @@
       <unit>KM</unit>
     </mileage>
     <vin>LGWFF7A68TJ700987</vin>
+    <availability>в наличии</availability>
+    <vehicle_type>car_truck</vehicle_type>
+  </item>
+  <item>
+    <id>LGWFG6A88TM619009</id>
+    <link>https://haval-ulyanovsk.ru/cars/haval-h5-ii-20-at-200-hp-4wd-premium-black-jade-2026/</link>
+    <brand>Haval</brand>
+    <model>H5, II</model>
+    <year>2026</year>
+    <title>Haval H5, II Премиум 2026</title>
+    <image_link>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/LGWFG6A88TM619009/0/full.webp?v=16f0678903ce</image_link>
+    <price>4305510 RUB</price>
+    <sale_price>3653444 RUB</sale_price>
+    <min_price>3653444 RUB</min_price>
+    <max_price>4305510 RUB</max_price>
+    <state_of_vehicle>new</state_of_vehicle>
+    <description>Автомобиль Haval H5, II, Премиум, 2.0 AT (200 л.с.) 4WD, 2026 г.</description>
+    <exterior_color>Черный</exterior_color>
+    <mileage>
+      <value>0</value>
+      <unit>KM</unit>
+    </mileage>
+    <vin>LGWFG6A88TM619009</vin>
     <availability>в наличии</availability>
     <vehicle_type>car_truck</vehicle_type>
   </item>
@@ -669,6 +830,75 @@
     <vehicle_type>car_truck</vehicle_type>
   </item>
   <item>
+    <id>XZGEF04A0TA829903</id>
+    <link>https://haval-ulyanovsk.ru/cars/haval-h3-i-facelift-15-amt-143-hp-optimum-20t-at-galactic-black-2026/</link>
+    <brand>Haval</brand>
+    <model>H3, I Рестайлинг</model>
+    <year>2026</year>
+    <title>Haval H3, I Рестайлинг Оптимум 2026</title>
+    <image_link>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEF04A0TA829903/0/full.webp?v=a29e9d8063e4</image_link>
+    <price>2721510 RUB</price>
+    <sale_price>1995638 RUB</sale_price>
+    <min_price>1995638 RUB</min_price>
+    <max_price>2721510 RUB</max_price>
+    <state_of_vehicle>new</state_of_vehicle>
+    <description>Автомобиль Haval H3, I Рестайлинг, Оптимум, 1.5 AMT (143 л.с.), 2026 г.</description>
+    <exterior_color>Черный</exterior_color>
+    <mileage>
+      <value>0</value>
+      <unit>KM</unit>
+    </mileage>
+    <vin>XZGEF04A0TA829903</vin>
+    <availability>в наличии</availability>
+    <vehicle_type>car_truck</vehicle_type>
+  </item>
+  <item>
+    <id>XZGEF04A0TA829996</id>
+    <link>https://haval-ulyanovsk.ru/cars/haval-h3-i-facelift-15-amt-143-hp-optimum-20t-at-ashy-anthracite-2026/</link>
+    <brand>Haval</brand>
+    <model>H3, I Рестайлинг</model>
+    <year>2026</year>
+    <title>Haval H3, I Рестайлинг Оптимум 2026</title>
+    <image_link>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEF04A0TA829996/0/full.webp?v=2abb201be371</image_link>
+    <price>2721510 RUB</price>
+    <sale_price>1996732 RUB</sale_price>
+    <min_price>1996732 RUB</min_price>
+    <max_price>2721510 RUB</max_price>
+    <state_of_vehicle>new</state_of_vehicle>
+    <description>Автомобиль Haval H3, I Рестайлинг, Оптимум, 1.5 AMT (143 л.с.), 2026 г.</description>
+    <exterior_color>Серый</exterior_color>
+    <mileage>
+      <value>0</value>
+      <unit>KM</unit>
+    </mileage>
+    <vin>XZGEF04A0TA829996</vin>
+    <availability>в наличии</availability>
+    <vehicle_type>car_truck</vehicle_type>
+  </item>
+  <item>
+    <id>XZGEF04A0TA832817</id>
+    <link>https://haval-ulyanovsk.ru/cars/haval-h3-i-15-amt-143-hp-premium-2024--ashy-anthracite-2026/</link>
+    <brand>Haval</brand>
+    <model>H3, I</model>
+    <year>2026</year>
+    <title>Haval H3, I Премиум (2024 м.г.) 2026</title>
+    <image_link>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEF04A0TA832817/0/full.webp?v=2abb201be371</image_link>
+    <price>2919510 RUB</price>
+    <sale_price>2204544 RUB</sale_price>
+    <min_price>2204544 RUB</min_price>
+    <max_price>2919510 RUB</max_price>
+    <state_of_vehicle>new</state_of_vehicle>
+    <description>Автомобиль Haval H3, I, Премиум (2024 м.г.), 1.5 AMT (143 л.с.), 2026 г.</description>
+    <exterior_color>Серый</exterior_color>
+    <mileage>
+      <value>0</value>
+      <unit>KM</unit>
+    </mileage>
+    <vin>XZGEF04A0TA832817</vin>
+    <availability>в наличии</availability>
+    <vehicle_type>car_truck</vehicle_type>
+  </item>
+  <item>
     <id>XZGEF04A1TA830445</id>
     <link>https://haval-ulyanovsk.ru/cars/haval-h3-i-facelift-15-amt-143-hp-optimum-20t-at-galactic-black-2026/</link>
     <brand>Haval</brand>
@@ -738,6 +968,29 @@
     <vehicle_type>car_truck</vehicle_type>
   </item>
   <item>
+    <id>XZGEF04A2TA829997</id>
+    <link>https://haval-ulyanovsk.ru/cars/haval-h3-i-facelift-15-amt-143-hp-optimum-20t-at-ashy-anthracite-2026/</link>
+    <brand>Haval</brand>
+    <model>H3, I Рестайлинг</model>
+    <year>2026</year>
+    <title>Haval H3, I Рестайлинг Оптимум 2026</title>
+    <image_link>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEF04A2TA829997/0/full.webp?v=111dcce6764d</image_link>
+    <price>2721510 RUB</price>
+    <sale_price>1996732 RUB</sale_price>
+    <min_price>1996732 RUB</min_price>
+    <max_price>2721510 RUB</max_price>
+    <state_of_vehicle>new</state_of_vehicle>
+    <description>Автомобиль Haval H3, I Рестайлинг, Оптимум, 1.5 AMT (143 л.с.), 2026 г.</description>
+    <exterior_color>Серый</exterior_color>
+    <mileage>
+      <value>0</value>
+      <unit>KM</unit>
+    </mileage>
+    <vin>XZGEF04A2TA829997</vin>
+    <availability>в наличии</availability>
+    <vehicle_type>car_truck</vehicle_type>
+  </item>
+  <item>
     <id>XZGEF04A2TA830583</id>
     <link>https://haval-ulyanovsk.ru/cars/haval-h3-i-facelift-15-amt-143-hp-optimum-20t-at-noble-agate-2026/</link>
     <brand>Haval</brand>
@@ -761,6 +1014,75 @@
     <vehicle_type>car_truck</vehicle_type>
   </item>
   <item>
+    <id>XZGEF04A2TA832091</id>
+    <link>https://haval-ulyanovsk.ru/cars/haval-h3-i-facelift-15-amt-143-hp-optimum-20t-at-noble-agate-2026/</link>
+    <brand>Haval</brand>
+    <model>H3, I Рестайлинг</model>
+    <year>2026</year>
+    <title>Haval H3, I Рестайлинг Оптимум 2026</title>
+    <image_link>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEF04A2TA830583/0/full.webp?v=21ee8dcae6b7</image_link>
+    <price>2721510 RUB</price>
+    <sale_price>1995999 RUB</sale_price>
+    <min_price>1995999 RUB</min_price>
+    <max_price>2721510 RUB</max_price>
+    <state_of_vehicle>new</state_of_vehicle>
+    <description>Автомобиль Haval H3, I Рестайлинг, Оптимум, 1.5 AMT (143 л.с.), 2026 г.</description>
+    <exterior_color>Белый</exterior_color>
+    <mileage>
+      <value>0</value>
+      <unit>KM</unit>
+    </mileage>
+    <vin>XZGEF04A2TA832091</vin>
+    <availability>в наличии</availability>
+    <vehicle_type>car_truck</vehicle_type>
+  </item>
+  <item>
+    <id>XZGEF04A2TA832334</id>
+    <link>https://haval-ulyanovsk.ru/cars/haval-h3-i-15-amt-143-hp-premium-2024--noble-agate-2026/</link>
+    <brand>Haval</brand>
+    <model>H3, I</model>
+    <year>2026</year>
+    <title>Haval H3, I Премиум (2024 м.г.) 2026</title>
+    <image_link>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEF04A2TA832334/0/full.webp?v=658b0d9b69b9</image_link>
+    <price>2919510 RUB</price>
+    <sale_price>2204544 RUB</sale_price>
+    <min_price>2204544 RUB</min_price>
+    <max_price>2919510 RUB</max_price>
+    <state_of_vehicle>new</state_of_vehicle>
+    <description>Автомобиль Haval H3, I, Премиум (2024 м.г.), 1.5 AMT (143 л.с.), 2026 г.</description>
+    <exterior_color>Белый</exterior_color>
+    <mileage>
+      <value>0</value>
+      <unit>KM</unit>
+    </mileage>
+    <vin>XZGEF04A2TA832334</vin>
+    <availability>в наличии</availability>
+    <vehicle_type>car_truck</vehicle_type>
+  </item>
+  <item>
+    <id>XZGEF04A2TA832849</id>
+    <link>https://haval-ulyanovsk.ru/cars/haval-h3-i-15-amt-143-hp-premium-2024--galactic-black-2026/</link>
+    <brand>Haval</brand>
+    <model>H3, I</model>
+    <year>2026</year>
+    <title>Haval H3, I Премиум (2024 м.г.) 2026</title>
+    <image_link>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEF04A2TA832849/0/full.webp?v=4b93b49f25d0</image_link>
+    <price>2919510 RUB</price>
+    <sale_price>2204544 RUB</sale_price>
+    <min_price>2204544 RUB</min_price>
+    <max_price>2919510 RUB</max_price>
+    <state_of_vehicle>new</state_of_vehicle>
+    <description>Автомобиль Haval H3, I, Премиум (2024 м.г.), 1.5 AMT (143 л.с.), 2026 г.</description>
+    <exterior_color>Черный</exterior_color>
+    <mileage>
+      <value>0</value>
+      <unit>KM</unit>
+    </mileage>
+    <vin>XZGEF04A2TA832849</vin>
+    <availability>в наличии</availability>
+    <vehicle_type>car_truck</vehicle_type>
+  </item>
+  <item>
     <id>XZGEF04A3TA318332</id>
     <link>https://haval-ulyanovsk.ru/cars/haval-f7-ii-15-amt-150-hp-optimum-20t-at-2026-smoky-pearls-2026/</link>
     <brand>Haval</brand>
@@ -780,6 +1102,29 @@
       <unit>KM</unit>
     </mileage>
     <vin>XZGEF04A3TA318332</vin>
+    <availability>в наличии</availability>
+    <vehicle_type>car_truck</vehicle_type>
+  </item>
+  <item>
+    <id>XZGEF04A3TA829961</id>
+    <link>https://haval-ulyanovsk.ru/cars/haval-h3-i-facelift-15-amt-143-hp-optimum-20t-at-galactic-black-2026/</link>
+    <brand>Haval</brand>
+    <model>H3, I Рестайлинг</model>
+    <year>2026</year>
+    <title>Haval H3, I Рестайлинг Оптимум 2026</title>
+    <image_link>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEF04A3TA829961/0/full.webp?v=4b93b49f25d0</image_link>
+    <price>2721510 RUB</price>
+    <sale_price>1995638 RUB</sale_price>
+    <min_price>1995638 RUB</min_price>
+    <max_price>2721510 RUB</max_price>
+    <state_of_vehicle>new</state_of_vehicle>
+    <description>Автомобиль Haval H3, I Рестайлинг, Оптимум, 1.5 AMT (143 л.с.), 2026 г.</description>
+    <exterior_color>Черный</exterior_color>
+    <mileage>
+      <value>0</value>
+      <unit>KM</unit>
+    </mileage>
+    <vin>XZGEF04A3TA829961</vin>
     <availability>в наличии</availability>
     <vehicle_type>car_truck</vehicle_type>
   </item>
@@ -853,6 +1198,29 @@
     <vehicle_type>car_truck</vehicle_type>
   </item>
   <item>
+    <id>XZGEF04A6TA829906</id>
+    <link>https://haval-ulyanovsk.ru/cars/haval-h3-i-facelift-15-amt-143-hp-optimum-20t-at-galactic-black-2026/</link>
+    <brand>Haval</brand>
+    <model>H3, I Рестайлинг</model>
+    <year>2026</year>
+    <title>Haval H3, I Рестайлинг Оптимум 2026</title>
+    <image_link>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEF04A6TA829906/0/full.webp?v=2172b152693b</image_link>
+    <price>2721510 RUB</price>
+    <sale_price>1995638 RUB</sale_price>
+    <min_price>1995638 RUB</min_price>
+    <max_price>2721510 RUB</max_price>
+    <state_of_vehicle>new</state_of_vehicle>
+    <description>Автомобиль Haval H3, I Рестайлинг, Оптимум, 1.5 AMT (143 л.с.), 2026 г.</description>
+    <exterior_color>Черный</exterior_color>
+    <mileage>
+      <value>0</value>
+      <unit>KM</unit>
+    </mileage>
+    <vin>XZGEF04A6TA829906</vin>
+    <availability>в наличии</availability>
+    <vehicle_type>car_truck</vehicle_type>
+  </item>
+  <item>
     <id>XZGEF04A7TA829803</id>
     <link>https://haval-ulyanovsk.ru/cars/haval-h3-i-facelift-15-amt-143-hp-optimum-20t-at-noble-agate-2026/</link>
     <brand>Haval</brand>
@@ -872,6 +1240,29 @@
       <unit>KM</unit>
     </mileage>
     <vin>XZGEF04A7TA829803</vin>
+    <availability>в наличии</availability>
+    <vehicle_type>car_truck</vehicle_type>
+  </item>
+  <item>
+    <id>XZGEF04A7TA829994</id>
+    <link>https://haval-ulyanovsk.ru/cars/haval-h3-i-facelift-15-amt-143-hp-optimum-20t-at-ashy-anthracite-2026/</link>
+    <brand>Haval</brand>
+    <model>H3, I Рестайлинг</model>
+    <year>2026</year>
+    <title>Haval H3, I Рестайлинг Оптимум 2026</title>
+    <image_link>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEF04A7TA829994/0/full.webp?v=111dcce6764d</image_link>
+    <price>2721510 RUB</price>
+    <sale_price>1995999 RUB</sale_price>
+    <min_price>1995999 RUB</min_price>
+    <max_price>2721510 RUB</max_price>
+    <state_of_vehicle>new</state_of_vehicle>
+    <description>Автомобиль Haval H3, I Рестайлинг, Оптимум, 1.5 AMT (143 л.с.), 2026 г.</description>
+    <exterior_color>Серый</exterior_color>
+    <mileage>
+      <value>0</value>
+      <unit>KM</unit>
+    </mileage>
+    <vin>XZGEF04A7TA829994</vin>
     <availability>в наличии</availability>
     <vehicle_type>car_truck</vehicle_type>
   </item>
@@ -918,6 +1309,52 @@
       <unit>KM</unit>
     </mileage>
     <vin>XZGEF04A8TA828904</vin>
+    <availability>в наличии</availability>
+    <vehicle_type>car_truck</vehicle_type>
+  </item>
+  <item>
+    <id>XZGEF04A8TA829907</id>
+    <link>https://haval-ulyanovsk.ru/cars/haval-h3-i-facelift-15-amt-143-hp-optimum-20t-at-galactic-black-2026/</link>
+    <brand>Haval</brand>
+    <model>H3, I Рестайлинг</model>
+    <year>2026</year>
+    <title>Haval H3, I Рестайлинг Оптимум 2026</title>
+    <image_link>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEF04A8TA829907/0/full.webp?v=4b93b49f25d0</image_link>
+    <price>2721510 RUB</price>
+    <sale_price>1995638 RUB</sale_price>
+    <min_price>1995638 RUB</min_price>
+    <max_price>2721510 RUB</max_price>
+    <state_of_vehicle>new</state_of_vehicle>
+    <description>Автомобиль Haval H3, I Рестайлинг, Оптимум, 1.5 AMT (143 л.с.), 2026 г.</description>
+    <exterior_color>Черный</exterior_color>
+    <mileage>
+      <value>0</value>
+      <unit>KM</unit>
+    </mileage>
+    <vin>XZGEF04A8TA829907</vin>
+    <availability>в наличии</availability>
+    <vehicle_type>car_truck</vehicle_type>
+  </item>
+  <item>
+    <id>XZGEF04A8TA830801</id>
+    <link>https://haval-ulyanovsk.ru/cars/haval-h3-i-facelift-15-amt-143-hp-optimum-20t-at-galactic-black-2026/</link>
+    <brand>Haval</brand>
+    <model>H3, I Рестайлинг</model>
+    <year>2026</year>
+    <title>Haval H3, I Рестайлинг Оптимум 2026</title>
+    <image_link>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEF04A8TA830801/0/full.webp?v=4b93b49f25d0</image_link>
+    <price>2721510 RUB</price>
+    <sale_price>1996732 RUB</sale_price>
+    <min_price>1996732 RUB</min_price>
+    <max_price>2721510 RUB</max_price>
+    <state_of_vehicle>new</state_of_vehicle>
+    <description>Автомобиль Haval H3, I Рестайлинг, Оптимум, 1.5 AMT (143 л.с.), 2026 г.</description>
+    <exterior_color>Черный</exterior_color>
+    <mileage>
+      <value>0</value>
+      <unit>KM</unit>
+    </mileage>
+    <vin>XZGEF04A8TA830801</vin>
     <availability>в наличии</availability>
     <vehicle_type>car_truck</vehicle_type>
   </item>
@@ -1313,6 +1750,144 @@
     <vehicle_type>car_truck</vehicle_type>
   </item>
   <item>
+    <id>XZGFF05A0TA831637</id>
+    <link>https://haval-ulyanovsk.ru/cars/haval-h3-i-facelift-15-amt-177-hp-4wd-premium-terracotta-sapphire-2026/</link>
+    <brand>Haval</brand>
+    <model>H3, I Рестайлинг</model>
+    <year>2026</year>
+    <title>Haval H3, I Рестайлинг Премиум 2026</title>
+    <image_link>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF05A0TA831637/0/full.webp?v=5d95f22a110f</image_link>
+    <price>3216510 RUB</price>
+    <sale_price>2486536 RUB</sale_price>
+    <min_price>2486536 RUB</min_price>
+    <max_price>3216510 RUB</max_price>
+    <state_of_vehicle>new</state_of_vehicle>
+    <description>Автомобиль Haval H3, I Рестайлинг, Премиум, 1.5 AMT (177 л.с.) 4WD, 2026 г.</description>
+    <exterior_color>Оранжевый</exterior_color>
+    <mileage>
+      <value>0</value>
+      <unit>KM</unit>
+    </mileage>
+    <vin>XZGFF05A0TA831637</vin>
+    <availability>в наличии</availability>
+    <vehicle_type>car_truck</vehicle_type>
+  </item>
+  <item>
+    <id>XZGFF05A0TA831640</id>
+    <link>https://haval-ulyanovsk.ru/cars/haval-h3-i-facelift-15-amt-177-hp-4wd-premium-galactic-black-2026/</link>
+    <brand>Haval</brand>
+    <model>H3, I Рестайлинг</model>
+    <year>2026</year>
+    <title>Haval H3, I Рестайлинг Премиум 2026</title>
+    <image_link>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF05A0TA831640/0/full.webp?v=95213655f218</image_link>
+    <price>3216510 RUB</price>
+    <sale_price>2487366 RUB</sale_price>
+    <min_price>2487366 RUB</min_price>
+    <max_price>3216510 RUB</max_price>
+    <state_of_vehicle>new</state_of_vehicle>
+    <description>Автомобиль Haval H3, I Рестайлинг, Премиум, 1.5 AMT (177 л.с.) 4WD, 2026 г.</description>
+    <exterior_color>Черный</exterior_color>
+    <mileage>
+      <value>0</value>
+      <unit>KM</unit>
+    </mileage>
+    <vin>XZGFF05A0TA831640</vin>
+    <availability>в наличии</availability>
+    <vehicle_type>car_truck</vehicle_type>
+  </item>
+  <item>
+    <id>XZGFF05A1TA832909</id>
+    <link>https://haval-ulyanovsk.ru/cars/haval-h3-i-facelift-15-amt-177-hp-4wd-optimum-20t-at-galactic-black-2026/</link>
+    <brand>Haval</brand>
+    <model>H3, I Рестайлинг</model>
+    <year>2026</year>
+    <title>Haval H3, I Рестайлинг Оптимум 2026</title>
+    <image_link>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF05A1TA832909/0/full.webp?v=674d02e7356e</image_link>
+    <price>3068010 RUB</price>
+    <sale_price>2413444 RUB</sale_price>
+    <min_price>2413444 RUB</min_price>
+    <max_price>3068010 RUB</max_price>
+    <state_of_vehicle>new</state_of_vehicle>
+    <description>Автомобиль Haval H3, I Рестайлинг, Оптимум, 1.5 AMT (177 л.с.) 4WD, 2026 г.</description>
+    <exterior_color>Черный</exterior_color>
+    <mileage>
+      <value>0</value>
+      <unit>KM</unit>
+    </mileage>
+    <vin>XZGFF05A1TA832909</vin>
+    <availability>в наличии</availability>
+    <vehicle_type>car_truck</vehicle_type>
+  </item>
+  <item>
+    <id>XZGFF05A2TA831557</id>
+    <link>https://haval-ulyanovsk.ru/cars/haval-h3-i-facelift-15-amt-177-hp-4wd-premium-ashy-anthracite-2026/</link>
+    <brand>Haval</brand>
+    <model>H3, I Рестайлинг</model>
+    <year>2026</year>
+    <title>Haval H3, I Рестайлинг Премиум 2026</title>
+    <image_link>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF05A2TA831557/0/full.webp?v=4fac31e15dde</image_link>
+    <price>3216510 RUB</price>
+    <sale_price>2486536 RUB</sale_price>
+    <min_price>2486536 RUB</min_price>
+    <max_price>3216510 RUB</max_price>
+    <state_of_vehicle>new</state_of_vehicle>
+    <description>Автомобиль Haval H3, I Рестайлинг, Премиум, 1.5 AMT (177 л.с.) 4WD, 2026 г.</description>
+    <exterior_color>Серый</exterior_color>
+    <mileage>
+      <value>0</value>
+      <unit>KM</unit>
+    </mileage>
+    <vin>XZGFF05A2TA831557</vin>
+    <availability>в наличии</availability>
+    <vehicle_type>car_truck</vehicle_type>
+  </item>
+  <item>
+    <id>XZGFF05A2TA831638</id>
+    <link>https://haval-ulyanovsk.ru/cars/haval-h3-i-facelift-15-amt-177-hp-4wd-premium-terracotta-sapphire-2026/</link>
+    <brand>Haval</brand>
+    <model>H3, I Рестайлинг</model>
+    <year>2026</year>
+    <title>Haval H3, I Рестайлинг Премиум 2026</title>
+    <image_link>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF05A2TA831638/0/full.webp?v=e38cf5277dc9</image_link>
+    <price>3216510 RUB</price>
+    <sale_price>2486536 RUB</sale_price>
+    <min_price>2486536 RUB</min_price>
+    <max_price>3216510 RUB</max_price>
+    <state_of_vehicle>new</state_of_vehicle>
+    <description>Автомобиль Haval H3, I Рестайлинг, Премиум, 1.5 AMT (177 л.с.) 4WD, 2026 г.</description>
+    <exterior_color>Оранжевый</exterior_color>
+    <mileage>
+      <value>0</value>
+      <unit>KM</unit>
+    </mileage>
+    <vin>XZGFF05A2TA831638</vin>
+    <availability>в наличии</availability>
+    <vehicle_type>car_truck</vehicle_type>
+  </item>
+  <item>
+    <id>XZGFF05A3TA831289</id>
+    <link>https://haval-ulyanovsk.ru/cars/haval-h3-i-facelift-15-amt-177-hp-4wd-premium-galactic-black-2026/</link>
+    <brand>Haval</brand>
+    <model>H3, I Рестайлинг</model>
+    <year>2026</year>
+    <title>Haval H3, I Рестайлинг Премиум 2026</title>
+    <image_link>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF05A3TA831289/0/full.webp?v=a79cc6dcf6c7</image_link>
+    <price>3216510 RUB</price>
+    <sale_price>2487366 RUB</sale_price>
+    <min_price>2487366 RUB</min_price>
+    <max_price>3216510 RUB</max_price>
+    <state_of_vehicle>new</state_of_vehicle>
+    <description>Автомобиль Haval H3, I Рестайлинг, Премиум, 1.5 AMT (177 л.с.) 4WD, 2026 г.</description>
+    <exterior_color>Черный</exterior_color>
+    <mileage>
+      <value>0</value>
+      <unit>KM</unit>
+    </mileage>
+    <vin>XZGFF05A3TA831289</vin>
+    <availability>в наличии</availability>
+    <vehicle_type>car_truck</vehicle_type>
+  </item>
+  <item>
     <id>XZGFF05A4TA830698</id>
     <link>https://haval-ulyanovsk.ru/cars/haval-h3-i-facelift-15-amt-177-hp-4wd-techno--plus-galactic-black-2026/</link>
     <brand>Haval</brand>
@@ -1359,6 +1934,75 @@
     <vehicle_type>car_truck</vehicle_type>
   </item>
   <item>
+    <id>XZGFF05A6TA831528</id>
+    <link>https://haval-ulyanovsk.ru/cars/haval-h3-i-facelift-15-amt-177-hp-4wd-premium-galactic-black-2026/</link>
+    <brand>Haval</brand>
+    <model>H3, I Рестайлинг</model>
+    <year>2026</year>
+    <title>Haval H3, I Рестайлинг Премиум 2026</title>
+    <image_link>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF05A6TA831528/0/full.webp?v=71eff73ee96b</image_link>
+    <price>3216510 RUB</price>
+    <sale_price>2487366 RUB</sale_price>
+    <min_price>2487366 RUB</min_price>
+    <max_price>3216510 RUB</max_price>
+    <state_of_vehicle>new</state_of_vehicle>
+    <description>Автомобиль Haval H3, I Рестайлинг, Премиум, 1.5 AMT (177 л.с.) 4WD, 2026 г.</description>
+    <exterior_color>Черный</exterior_color>
+    <mileage>
+      <value>0</value>
+      <unit>KM</unit>
+    </mileage>
+    <vin>XZGFF05A6TA831528</vin>
+    <availability>в наличии</availability>
+    <vehicle_type>car_truck</vehicle_type>
+  </item>
+  <item>
+    <id>XZGFF05A6TA831559</id>
+    <link>https://haval-ulyanovsk.ru/cars/haval-h3-i-facelift-15-amt-177-hp-4wd-premium-ashy-anthracite-2026/</link>
+    <brand>Haval</brand>
+    <model>H3, I Рестайлинг</model>
+    <year>2026</year>
+    <title>Haval H3, I Рестайлинг Премиум 2026</title>
+    <image_link>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF05A6TA831559/0/full.webp?v=e16d8ecd3ec5</image_link>
+    <price>3216510 RUB</price>
+    <sale_price>2486536 RUB</sale_price>
+    <min_price>2486536 RUB</min_price>
+    <max_price>3216510 RUB</max_price>
+    <state_of_vehicle>new</state_of_vehicle>
+    <description>Автомобиль Haval H3, I Рестайлинг, Премиум, 1.5 AMT (177 л.с.) 4WD, 2026 г.</description>
+    <exterior_color>Серый</exterior_color>
+    <mileage>
+      <value>0</value>
+      <unit>KM</unit>
+    </mileage>
+    <vin>XZGFF05A6TA831559</vin>
+    <availability>в наличии</availability>
+    <vehicle_type>car_truck</vehicle_type>
+  </item>
+  <item>
+    <id>XZGFF05A6TA831562</id>
+    <link>https://haval-ulyanovsk.ru/cars/haval-h3-i-facelift-15-amt-177-hp-4wd-premium-ashy-anthracite-2026/</link>
+    <brand>Haval</brand>
+    <model>H3, I Рестайлинг</model>
+    <year>2026</year>
+    <title>Haval H3, I Рестайлинг Премиум 2026</title>
+    <image_link>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF05A6TA831562/0/full.webp?v=153f0e237057</image_link>
+    <price>3216510 RUB</price>
+    <sale_price>2486536 RUB</sale_price>
+    <min_price>2486536 RUB</min_price>
+    <max_price>3216510 RUB</max_price>
+    <state_of_vehicle>new</state_of_vehicle>
+    <description>Автомобиль Haval H3, I Рестайлинг, Премиум, 1.5 AMT (177 л.с.) 4WD, 2026 г.</description>
+    <exterior_color>Серый</exterior_color>
+    <mileage>
+      <value>0</value>
+      <unit>KM</unit>
+    </mileage>
+    <vin>XZGFF05A6TA831562</vin>
+    <availability>в наличии</availability>
+    <vehicle_type>car_truck</vehicle_type>
+  </item>
+  <item>
     <id>XZGFF05A7TA829500</id>
     <link>https://haval-ulyanovsk.ru/cars/haval-h3-i-facelift-15-amt-177-hp-4wd-techno--plus-noble-agate-2026/</link>
     <brand>Haval</brand>
@@ -1378,6 +2022,75 @@
       <unit>KM</unit>
     </mileage>
     <vin>XZGFF05A7TA829500</vin>
+    <availability>в наличии</availability>
+    <vehicle_type>car_truck</vehicle_type>
+  </item>
+  <item>
+    <id>XZGFF05A8TA831238</id>
+    <link>https://haval-ulyanovsk.ru/cars/haval-h3-i-facelift-15-amt-177-hp-4wd-premium-galactic-black-2026/</link>
+    <brand>Haval</brand>
+    <model>H3, I Рестайлинг</model>
+    <year>2026</year>
+    <title>Haval H3, I Рестайлинг Премиум 2026</title>
+    <image_link>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF05A8TA831238/0/full.webp?v=a79cc6dcf6c7</image_link>
+    <price>3216510 RUB</price>
+    <sale_price>2488000 RUB</sale_price>
+    <min_price>2488000 RUB</min_price>
+    <max_price>3216510 RUB</max_price>
+    <state_of_vehicle>new</state_of_vehicle>
+    <description>Автомобиль Haval H3, I Рестайлинг, Премиум, 1.5 AMT (177 л.с.) 4WD, 2026 г.</description>
+    <exterior_color>Черный</exterior_color>
+    <mileage>
+      <value>0</value>
+      <unit>KM</unit>
+    </mileage>
+    <vin>XZGFF05A8TA831238</vin>
+    <availability>в наличии</availability>
+    <vehicle_type>car_truck</vehicle_type>
+  </item>
+  <item>
+    <id>XZGFF05A8TA831286</id>
+    <link>https://haval-ulyanovsk.ru/cars/haval-h3-i-facelift-15-amt-177-hp-4wd-premium-galactic-black-2026/</link>
+    <brand>Haval</brand>
+    <model>H3, I Рестайлинг</model>
+    <year>2026</year>
+    <title>Haval H3, I Рестайлинг Премиум 2026</title>
+    <image_link>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF05A8TA831286/0/full.webp?v=1aa8c904c049</image_link>
+    <price>3216510 RUB</price>
+    <sale_price>2488000 RUB</sale_price>
+    <min_price>2488000 RUB</min_price>
+    <max_price>3216510 RUB</max_price>
+    <state_of_vehicle>new</state_of_vehicle>
+    <description>Автомобиль Haval H3, I Рестайлинг, Премиум, 1.5 AMT (177 л.с.) 4WD, 2026 г.</description>
+    <exterior_color>Черный</exterior_color>
+    <mileage>
+      <value>0</value>
+      <unit>KM</unit>
+    </mileage>
+    <vin>XZGFF05A8TA831286</vin>
+    <availability>в наличии</availability>
+    <vehicle_type>car_truck</vehicle_type>
+  </item>
+  <item>
+    <id>XZGFF05A9TA831278</id>
+    <link>https://haval-ulyanovsk.ru/cars/haval-h3-i-facelift-15-amt-177-hp-4wd-premium-galactic-black-2026/</link>
+    <brand>Haval</brand>
+    <model>H3, I Рестайлинг</model>
+    <year>2026</year>
+    <title>Haval H3, I Рестайлинг Премиум 2026</title>
+    <image_link>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF05A9TA831278/0/full.webp?v=71eff73ee96b</image_link>
+    <price>3216510 RUB</price>
+    <sale_price>2488000 RUB</sale_price>
+    <min_price>2488000 RUB</min_price>
+    <max_price>3216510 RUB</max_price>
+    <state_of_vehicle>new</state_of_vehicle>
+    <description>Автомобиль Haval H3, I Рестайлинг, Премиум, 1.5 AMT (177 л.с.) 4WD, 2026 г.</description>
+    <exterior_color>Черный</exterior_color>
+    <mileage>
+      <value>0</value>
+      <unit>KM</unit>
+    </mileage>
+    <vin>XZGFF05A9TA831278</vin>
     <availability>в наличии</availability>
     <vehicle_type>car_truck</vehicle_type>
   </item>
@@ -1635,6 +2348,29 @@
     <vehicle_type>car_truck</vehicle_type>
   </item>
   <item>
+    <id>XZGFF07A0TA713133</id>
+    <link>https://haval-ulyanovsk.ru/cars/haval-h7-i-20-amt-231-hp-4wd-premium-smoky-pearls-2026/</link>
+    <brand>Haval</brand>
+    <model>H7, I</model>
+    <year>2026</year>
+    <title>Haval H7, I Премиум 2026</title>
+    <image_link>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF07A0TA713133/0/full.webp?v=c5c0951af378</image_link>
+    <price>3959010 RUB</price>
+    <sale_price>3093777 RUB</sale_price>
+    <min_price>3093777 RUB</min_price>
+    <max_price>3959010 RUB</max_price>
+    <state_of_vehicle>new</state_of_vehicle>
+    <description>Автомобиль Haval H7, I, Премиум, 2.0 AMT (231 л.с.) 4WD, 2026 г.</description>
+    <exterior_color>Серый</exterior_color>
+    <mileage>
+      <value>0</value>
+      <unit>KM</unit>
+    </mileage>
+    <vin>XZGFF07A0TA713133</vin>
+    <availability>в наличии</availability>
+    <vehicle_type>car_truck</vehicle_type>
+  </item>
+  <item>
     <id>XZGFF07A2TA711500</id>
     <link>https://haval-ulyanovsk.ru/cars/haval-h7-i-20-amt-231-hp-4wd-premium-noble-agate-2026/</link>
     <brand>Haval</brand>
@@ -1723,6 +2459,29 @@
       <unit>KM</unit>
     </mileage>
     <vin>XZGFF07A5TA611164</vin>
+    <availability>в наличии</availability>
+    <vehicle_type>car_truck</vehicle_type>
+  </item>
+  <item>
+    <id>XZGFF07A6TA713377</id>
+    <link>https://haval-ulyanovsk.ru/cars/haval-h7-i-20-amt-231-hp-4wd-cosmo-galactic-black-2026/</link>
+    <brand>Haval</brand>
+    <model>H7, I</model>
+    <year>2026</year>
+    <title>Haval H7, I Космо 2026</title>
+    <image_link>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF07A6TA713377/0/full.webp?v=92b09257dcb6</image_link>
+    <price>4206510 RUB</price>
+    <sale_price>3339232 RUB</sale_price>
+    <min_price>3339232 RUB</min_price>
+    <max_price>4206510 RUB</max_price>
+    <state_of_vehicle>new</state_of_vehicle>
+    <description>Автомобиль Haval H7, I, Космо, 2.0 AMT (231 л.с.) 4WD, 2026 г.</description>
+    <exterior_color>Черный</exterior_color>
+    <mileage>
+      <value>0</value>
+      <unit>KM</unit>
+    </mileage>
+    <vin>XZGFF07A6TA713377</vin>
     <availability>в наличии</availability>
     <vehicle_type>car_truck</vehicle_type>
   </item>
