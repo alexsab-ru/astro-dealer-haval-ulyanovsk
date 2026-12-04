@@ -621,6 +621,8 @@
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/EEYFF7A62TA000324/1/full.webp?v=eb3014fe2f48</image>
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/EEYFF7A62TA000324/2/full.webp?v=238ec18c2c62</image>
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/EEYFF7A62TA000324/3/full.webp?v=6cc373c23c4f</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/EEYFF7A62TA000324/4/full.webp?v=50672520e808</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/EEYFF7A62TA000324/5/full.webp?v=4bbd3d5977d4</image>
       </images>
     </car>
     <car>
@@ -705,6 +707,8 @@
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/EEYFF7A67TA001078/1/full.webp?v=a730d6180863</image>
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/EEYFF7A67TA001078/2/full.webp?v=32288666f747</image>
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/EEYFF7A67TA001078/3/full.webp?v=19f241f8ae85</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/EEYFF7A67TA001078/4/full.webp?v=c439d073d54e</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/EEYFF7A67TA001078/5/full.webp?v=19de6be668a8</image>
       </images>
     </car>
     <car>
@@ -728,6 +732,8 @@
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/EEYFF7A69TA001065/1/full.webp?v=ed7ef6b17293</image>
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/EEYFF7A69TA001065/2/full.webp?v=88a7ceb50a77</image>
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/EEYFF7A69TA001065/3/full.webp?v=1f0cb044e359</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/EEYFF7A69TA001065/4/full.webp?v=2706c8cd9b48</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/EEYFF7A69TA001065/5/full.webp?v=cdce8e0ab92b</image>
       </images>
     </car>
     <car>
@@ -751,6 +757,8 @@
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/EEYFF7A6XTA000510/1/full.webp?v=8ab5b9945b19</image>
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/EEYFF7A6XTA000510/2/full.webp?v=f1c0dab12647</image>
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/EEYFF7A6XTA000510/3/full.webp?v=a43b18521465</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/EEYFF7A6XTA000510/4/full.webp?v=d4d78fe233fa</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/EEYFF7A6XTA000510/5/full.webp?v=fff18b7f161a</image>
       </images>
     </car>
     <car>
@@ -774,6 +782,8 @@
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/EEYFF7A6XTA000586/1/full.webp?v=1f24a15585a5</image>
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/EEYFF7A6XTA000586/2/full.webp?v=680cfc510cb2</image>
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/EEYFF7A6XTA000586/3/full.webp?v=238ec18c2c62</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/EEYFF7A6XTA000586/4/full.webp?v=224b31b43bb1</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/EEYFF7A6XTA000586/5/full.webp?v=50672520e808</image>
       </images>
     </car>
     <car>
@@ -841,6 +851,8 @@
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/LGWFF7A63TJ693835/1/full.webp?v=555ea2ead258</image>
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/LGWFF7A63TJ693835/2/full.webp?v=ffde52651fb1</image>
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/LGWFF7A63TJ693835/3/full.webp?v=6d4d5d1a46c5</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/LGWFF7A63TJ693835/4/full.webp?v=277c1a143ebc</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/LGWFF7A63TJ693835/5/full.webp?v=a0ae11c38559</image>
       </images>
     </car>
     <car>
@@ -916,6 +928,8 @@
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/LGWFG6A88TM619009/1/full.webp?v=fe21ce3a836a</image>
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/LGWFG6A88TM619009/2/full.webp?v=8193534978c6</image>
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/LGWFG6A88TM619009/3/full.webp?v=33d0a0be2dd0</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/LGWFG6A88TM619009/4/full.webp?v=335d4c5ee833</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/LGWFG6A88TM619009/5/full.webp?v=f5af124c3903</image>
       </images>
     </car>
     <car>
@@ -1193,6 +1207,8 @@
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEF04A0TA829903/1/full.webp?v=ca0b67e52fff</image>
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEF04A0TA829903/2/full.webp?v=4b93b49f25d0</image>
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEF04A0TA829903/3/full.webp?v=b6d00a1b50bb</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEF04A0TA829903/4/full.webp?v=f44ac6c0f582</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEF04A0TA829903/5/full.webp?v=25f4ae67a075</image>
       </images>
     </car>
     <car>
@@ -1216,6 +1232,8 @@
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEF04A0TA829996/1/full.webp?v=111dcce6764d</image>
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEF04A0TA829996/2/full.webp?v=1454040b6bf8</image>
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEF04A0TA829996/3/full.webp?v=bd43f8cb7218</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEF04A0TA829996/4/full.webp?v=23b054ac6828</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEF04A0TA829996/5/full.webp?v=1240e9938489</image>
       </images>
     </car>
     <car>
@@ -1237,6 +1255,8 @@
       <images>
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEF04A0TA832090/0/full.webp?v=34609c6fdb44</image>
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEF04A0TA832090/1/full.webp?v=658b0d9b69b9</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEF04A0TA832090/2/full.webp?v=8cc5ac24b5ce</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEF04A0TA832090/3/full.webp?v=10f27d219d97</image>
       </images>
     </car>
     <car>
@@ -1260,6 +1280,8 @@
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEF04A0TA832817/1/full.webp?v=111dcce6764d</image>
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEF04A0TA832817/2/full.webp?v=1bce263b7572</image>
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEF04A0TA832817/3/full.webp?v=bd43f8cb7218</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEF04A0TA832817/4/full.webp?v=23b054ac6828</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEF04A0TA832817/5/full.webp?v=1240e9938489</image>
       </images>
     </car>
     <car>
@@ -1438,6 +1460,8 @@
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEF04A2TA829997/1/full.webp?v=2abb201be371</image>
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEF04A2TA829997/2/full.webp?v=1454040b6bf8</image>
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEF04A2TA829997/3/full.webp?v=bd43f8cb7218</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEF04A2TA829997/4/full.webp?v=23b054ac6828</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEF04A2TA829997/5/full.webp?v=1240e9938489</image>
       </images>
     </car>
     <car>
@@ -1514,6 +1538,8 @@
       <images>
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEF04A2TA832091/0/full.webp?v=b2a4e3eb35a9</image>
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEF04A2TA832091/1/full.webp?v=0adbced43d5b</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEF04A2TA832091/2/full.webp?v=0ea6eb7ffee8</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEF04A2TA832091/3/full.webp?v=10f27d219d97</image>
       </images>
     </car>
     <car>
@@ -1537,6 +1563,8 @@
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEF04A2TA832334/1/full.webp?v=b2a4e3eb35a9</image>
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEF04A2TA832334/2/full.webp?v=0adbced43d5b</image>
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEF04A2TA832334/3/full.webp?v=10f27d219d97</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEF04A2TA832334/4/full.webp?v=d045fc808f6d</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEF04A2TA832334/5/full.webp?v=c2f965882332</image>
       </images>
     </car>
     <car>
@@ -1560,6 +1588,8 @@
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEF04A2TA832849/1/full.webp?v=a29e9d8063e4</image>
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEF04A2TA832849/2/full.webp?v=ca0b67e52fff</image>
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEF04A2TA832849/3/full.webp?v=b6d00a1b50bb</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEF04A2TA832849/4/full.webp?v=f44ac6c0f582</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEF04A2TA832849/5/full.webp?v=25f4ae67a075</image>
       </images>
     </car>
     <car>
@@ -1613,6 +1643,8 @@
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEF04A3TA829961/1/full.webp?v=fa6cdd141aff</image>
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEF04A3TA829961/2/full.webp?v=ca0b67e52fff</image>
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEF04A3TA829961/3/full.webp?v=b6d00a1b50bb</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEF04A3TA829961/4/full.webp?v=f44ac6c0f582</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEF04A3TA829961/5/full.webp?v=25f4ae67a075</image>
       </images>
     </car>
     <car>
@@ -1798,6 +1830,8 @@
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEF04A6TA829906/1/full.webp?v=19e8c84773b3</image>
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEF04A6TA829906/2/full.webp?v=ca0b67e52fff</image>
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEF04A6TA829906/3/full.webp?v=6b1d8c9dde16</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEF04A6TA829906/4/full.webp?v=dbad69d59568</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEF04A6TA829906/5/full.webp?v=74b949d0d695</image>
       </images>
     </car>
     <car>
@@ -1876,6 +1910,8 @@
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEF04A7TA829994/1/full.webp?v=2abb201be371</image>
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEF04A7TA829994/2/full.webp?v=1bce263b7572</image>
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEF04A7TA829994/3/full.webp?v=bd43f8cb7218</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEF04A7TA829994/4/full.webp?v=23b054ac6828</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEF04A7TA829994/5/full.webp?v=1240e9938489</image>
       </images>
     </car>
     <car>
@@ -1981,6 +2017,8 @@
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEF04A8TA829907/1/full.webp?v=a29e9d8063e4</image>
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEF04A8TA829907/2/full.webp?v=ca0b67e52fff</image>
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEF04A8TA829907/3/full.webp?v=b6d00a1b50bb</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEF04A8TA829907/4/full.webp?v=f44ac6c0f582</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEF04A8TA829907/5/full.webp?v=25f4ae67a075</image>
       </images>
     </car>
     <car>
@@ -2004,6 +2042,8 @@
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEF04A8TA830801/1/full.webp?v=a29e9d8063e4</image>
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEF04A8TA830801/2/full.webp?v=ca0b67e52fff</image>
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEF04A8TA830801/3/full.webp?v=b6d00a1b50bb</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEF04A8TA830801/4/full.webp?v=f44ac6c0f582</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEF04A8TA830801/5/full.webp?v=25f4ae67a075</image>
       </images>
     </car>
     <car>
@@ -2514,6 +2554,8 @@
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF05A0TA831637/0/full.webp?v=5d95f22a110f</image>
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF05A0TA831637/2/full.webp?v=a7cbc6ed13a8</image>
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF05A0TA831637/3/full.webp?v=885f6fb0ecd8</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF05A0TA831637/4/full.webp?v=3590012af71e</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF05A0TA831637/5/full.webp?v=55909ca9f02b</image>
       </images>
     </car>
     <car>
@@ -2537,6 +2579,8 @@
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF05A0TA831640/1/full.webp?v=01816222b254</image>
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF05A0TA831640/2/full.webp?v=a79cc6dcf6c7</image>
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF05A0TA831640/3/full.webp?v=c55966947a14</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF05A0TA831640/4/full.webp?v=41ca53c21198</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF05A0TA831640/5/full.webp?v=03f4a36f5cda</image>
       </images>
     </car>
     <car>
@@ -2560,6 +2604,8 @@
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF05A1TA832909/1/full.webp?v=01816222b254</image>
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF05A1TA832909/2/full.webp?v=71eff73ee96b</image>
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF05A1TA832909/3/full.webp?v=c55966947a14</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF05A1TA832909/4/full.webp?v=41ca53c21198</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF05A1TA832909/5/full.webp?v=babf278c9d32</image>
       </images>
     </car>
     <car>
@@ -2583,29 +2629,8 @@
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF05A2TA831557/1/full.webp?v=65738d1ca178</image>
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF05A2TA831557/2/full.webp?v=afbfae2a4559</image>
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF05A2TA831557/3/full.webp?v=6e57b05b2d46</image>
-      </images>
-    </car>
-    <car>
-      <unique_id>XZGFF05A2TA831638</unique_id>
-      <url>https://haval-ulyanovsk.ru/cars/haval-h3-i-facelift-15-amt-177-hp-4wd-premium-terracotta-sapphire-2026/</url>
-      <mark_id>Haval</mark_id>
-      <folder_id>H3, I Рестайлинг</folder_id>
-      <year>2026</year>
-      <vin>XZGFF05A2TA831638</vin>
-      <price>3216510</price>
-      <sale_price>2486536</sale_price>
-      <currency>RUR</currency>
-      <owners_number>Не было владельцев</owners_number>
-      <max_benefit>729974</max_benefit>
-      <color>оранжевый</color>
-      <availability>В наличии</availability>
-      <run>0</run>
-      <description>Автомобиль Haval H3, I Рестайлинг, Премиум, 1.5 AMT (177 л.с.) 4WD, 2026 г., оранжевый</description>
-      <images>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF05A2TA831638/0/full.webp?v=e38cf5277dc9</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF05A2TA831638/1/full.webp?v=9642a5b77e45</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF05A2TA831638/2/full.webp?v=5dde0d4fce71</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF05A2TA831638/3/full.webp?v=3233d286e8fd</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF05A2TA831557/4/full.webp?v=e2503ef36273</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF05A2TA831557/5/full.webp?v=a2fbb8afe1db</image>
       </images>
     </car>
     <car>
@@ -2629,48 +2654,8 @@
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF05A3TA831289/1/full.webp?v=71eff73ee96b</image>
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF05A3TA831289/2/full.webp?v=01816222b254</image>
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF05A3TA831289/3/full.webp?v=95213655f218</image>
-      </images>
-    </car>
-    <car>
-      <unique_id>XZGFF05A4TA830698</unique_id>
-      <url>https://haval-ulyanovsk.ru/cars/haval-h3-i-facelift-15-amt-177-hp-4wd-techno--plus-galactic-black-2026/</url>
-      <mark_id>Haval</mark_id>
-      <folder_id>H3, I Рестайлинг</folder_id>
-      <year>2026</year>
-      <vin>XZGFF05A4TA830698</vin>
-      <price>3513510</price>
-      <sale_price>2789000</sale_price>
-      <currency>RUR</currency>
-      <owners_number>Не было владельцев</owners_number>
-      <max_benefit>724510</max_benefit>
-      <color>черный</color>
-      <availability>В наличии</availability>
-      <run>0</run>
-      <description>Автомобиль Haval H3, I Рестайлинг, Техно +, 1.5 AMT (177 л.с.) 4WD, 2026 г., черный</description>
-      <images>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF05A4TA830698/0/full.webp?v=01816222b254</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF05A4TA830698/1/full.webp?v=a79cc6dcf6c7</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF05A4TA830698/2/full.webp?v=71eff73ee96b</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF05A4TA830698/3/full.webp?v=895a4d7f0d22</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF05A4TA830698/4/full.webp?v=d55a13d9301a</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF05A4TA830698/5/full.webp?v=2b7474b08ac1</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF05A4TA830698/6/full.webp?v=c7ee6879a034</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF05A4TA830698/7/full.webp?v=41ca53c21198</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF05A4TA830698/8/full.webp?v=252ccd4a14a2</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF05A4TA830698/9/full.webp?v=328c436ca089</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF05A4TA830698/10/full.webp?v=c78124d11017</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF05A4TA830698/11/full.webp?v=66de31f2fa62</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF05A4TA830698/12/full.webp?v=e8c1ebc5e61a</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF05A4TA830698/13/full.webp?v=695a6b1bbf1b</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF05A4TA830698/14/full.webp?v=97e7d4c31f5d</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF05A4TA830698/15/full.webp?v=1b2701da6767</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF05A4TA830698/16/full.webp?v=a67e5f71897a</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF05A4TA830698/17/full.webp?v=347fbe5fd126</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF05A4TA830698/18/full.webp?v=502f2036c741</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF05A4TA830698/19/full.webp?v=ce9f38384a3d</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF05A4TA830698/20/full.webp?v=8f5c6cf03eff</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF05A4TA830698/21/full.webp?v=de05648adbe5</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF05A4TA830698/22/full.webp?v=3af28f043f30</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF05A3TA831289/4/full.webp?v=3af28f043f30</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF05A3TA831289/5/full.webp?v=41ca53c21198</image>
       </images>
     </car>
     <car>
@@ -2747,6 +2732,8 @@
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF05A6TA831528/1/full.webp?v=01816222b254</image>
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF05A6TA831528/2/full.webp?v=a79cc6dcf6c7</image>
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF05A6TA831528/3/full.webp?v=c55966947a14</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF05A6TA831528/4/full.webp?v=41ca53c21198</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF05A6TA831528/5/full.webp?v=03f4a36f5cda</image>
       </images>
     </car>
     <car>
@@ -2770,6 +2757,8 @@
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF05A6TA831559/1/full.webp?v=65738d1ca178</image>
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF05A6TA831559/2/full.webp?v=afbfae2a4559</image>
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF05A6TA831559/3/full.webp?v=6e57b05b2d46</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF05A6TA831559/4/full.webp?v=e2503ef36273</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF05A6TA831559/5/full.webp?v=a2fbb8afe1db</image>
       </images>
     </car>
     <car>
@@ -2793,6 +2782,8 @@
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF05A6TA831562/1/full.webp?v=afbfae2a4559</image>
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF05A6TA831562/2/full.webp?v=e16d8ecd3ec5</image>
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF05A6TA831562/3/full.webp?v=6e57b05b2d46</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF05A6TA831562/4/full.webp?v=e2503ef36273</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF05A6TA831562/5/full.webp?v=a2fbb8afe1db</image>
       </images>
     </car>
     <car>
@@ -2853,6 +2844,8 @@
       <images>
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF05A7TA831554/0/full.webp?v=246621aed082</image>
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF05A7TA831554/1/full.webp?v=951877209516</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF05A7TA831554/2/full.webp?v=0da2894e9b9d</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF05A7TA831554/3/full.webp?v=c6fb853dbae5</image>
       </images>
     </car>
     <car>
@@ -2876,6 +2869,8 @@
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF05A8TA831238/1/full.webp?v=95213655f218</image>
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF05A8TA831238/2/full.webp?v=01816222b254</image>
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF05A8TA831238/3/full.webp?v=c55966947a14</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF05A8TA831238/4/full.webp?v=41ca53c21198</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF05A8TA831238/5/full.webp?v=03f4a36f5cda</image>
       </images>
     </car>
     <car>
@@ -2899,6 +2894,8 @@
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF05A8TA831286/1/full.webp?v=71eff73ee96b</image>
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF05A8TA831286/2/full.webp?v=a79cc6dcf6c7</image>
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF05A8TA831286/3/full.webp?v=c55966947a14</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF05A8TA831286/4/full.webp?v=044d02cae4e6</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF05A8TA831286/5/full.webp?v=03f4a36f5cda</image>
       </images>
     </car>
     <car>
@@ -2922,6 +2919,8 @@
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF05A9TA831278/1/full.webp?v=1aa8c904c049</image>
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF05A9TA831278/2/full.webp?v=a79cc6dcf6c7</image>
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF05A9TA831278/3/full.webp?v=c55966947a14</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF05A9TA831278/4/full.webp?v=044d02cae4e6</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF05A9TA831278/5/full.webp?v=03f4a36f5cda</image>
       </images>
     </car>
     <car>
@@ -2943,6 +2942,8 @@
       <images>
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF05AXTA831600/0/full.webp?v=4de1fd5e179f</image>
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF05AXTA831600/1/full.webp?v=951877209516</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF05AXTA831600/2/full.webp?v=617dcdb3e65e</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF05AXTA831600/3/full.webp?v=0da2894e9b9d</image>
       </images>
     </car>
     <car>
@@ -3318,6 +3319,8 @@
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF07A0TA713133/1/full.webp?v=c632e7eb593b</image>
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF07A0TA713133/2/full.webp?v=6b24abadba79</image>
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF07A0TA713133/3/full.webp?v=fa1bae39d11a</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF07A0TA713133/4/full.webp?v=89b4d3c37f23</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF07A0TA713133/5/full.webp?v=12eff5ca1c80</image>
       </images>
     </car>
     <car>
@@ -3407,8 +3410,8 @@
       <run>0</run>
       <description>Автомобиль Haval H7, I, Премиум, 2.0 AMT (231 л.с.) 4WD, 2026 г., черный</description>
       <images>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF07A4TA712132/0/full.webp?v=92b09257dcb6</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF07A4TA712132/1/full.webp?v=dcd24a49e860</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF07A4TA712132/0/full.webp?v=ac8e647344ef</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF07A4TA712132/1/full.webp?v=05c40cbb25f1</image>
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF07A4TA712132/2/full.webp?v=b3a4a1b03323</image>
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF07A4TA712132/3/full.webp?v=45600cb3fbb4</image>
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF07A4TA712132/4/full.webp?v=1f888cb4f876</image>
@@ -3471,8 +3474,8 @@
       <run>0</run>
       <description>Автомобиль Haval H7, I, Космо, 2.0 AMT (231 л.с.) 4WD, 2026 г., черный</description>
       <images>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF07A6TA713377/0/full.webp?v=92b09257dcb6</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF07A6TA713377/1/full.webp?v=85cc3b6a1996</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF07A6TA713377/0/full.webp?v=ac8e647344ef</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF07A6TA713377/1/full.webp?v=78754b8c17f7</image>
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF07A6TA713377/2/full.webp?v=45600cb3fbb4</image>
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF07A6TA713377/3/full.webp?v=b3a4a1b03323</image>
       </images>
