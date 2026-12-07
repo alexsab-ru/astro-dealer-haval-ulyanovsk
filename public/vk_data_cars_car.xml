@@ -34,6 +34,27 @@
       </images>
     </car>
     <car>
+      <unique_id>EC2EF4A50TA034185</unique_id>
+      <url>https://haval-ulyanovsk.ru/cars/haval-m6-ii-15-amt-143-hp-optimum-20t-at-2026-black-2026/</url>
+      <mark_id>Haval</mark_id>
+      <folder_id>M6, II</folder_id>
+      <year>2026</year>
+      <vin>EC2EF4A50TA034185</vin>
+      <price>2325510</price>
+      <sale_price>1999910</sale_price>
+      <currency>RUR</currency>
+      <owners_number>Не было владельцев</owners_number>
+      <max_benefit>325600</max_benefit>
+      <color>черный</color>
+      <availability>В наличии</availability>
+      <run>0</run>
+      <description>Автомобиль Haval M6, II, Оптимум (2026), 1.5 AMT (143 л.с.), 2026 г., черный</description>
+      <images>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/EC2EF4A50TA034185/0/full.webp?v=7b26abef2378</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/EC2EF4A50TA034185/1/full.webp?v=472f0b77e3c5</image>
+      </images>
+    </car>
+    <car>
       <unique_id>EC2EF4A51TA022997</unique_id>
       <url>https://haval-ulyanovsk.ru/cars/haval-m6-ii-15-amt-143-hp-optimum-20t-at-2026-gray-2026/</url>
       <mark_id>Haval</mark_id>
@@ -103,35 +124,24 @@
       </images>
     </car>
     <car>
-      <unique_id>EC2EF4A52TA020708</unique_id>
-      <url>https://haval-ulyanovsk.ru/cars/haval-m6-ii-15-amt-143-hp-optimum-20t-at-2026-white-2026/</url>
+      <unique_id>EC2EF4A51TA034132</unique_id>
+      <url>https://haval-ulyanovsk.ru/cars/haval-m6-ii-15-amt-143-hp-optimum-20t-at-2026-black-2026/</url>
       <mark_id>Haval</mark_id>
       <folder_id>M6, II</folder_id>
       <year>2026</year>
-      <vin>EC2EF4A52TA020708</vin>
+      <vin>EC2EF4A51TA034132</vin>
       <price>2325510</price>
       <sale_price>1999910</sale_price>
       <currency>RUR</currency>
       <owners_number>Не было владельцев</owners_number>
       <max_benefit>325600</max_benefit>
-      <color>белый</color>
+      <color>черный</color>
       <availability>В наличии</availability>
       <run>0</run>
-      <description>Автомобиль Haval M6, II, Оптимум (2026), 1.5 AMT (143 л.с.), 2026 г., белый</description>
+      <description>Автомобиль Haval M6, II, Оптимум (2026), 1.5 AMT (143 л.с.), 2026 г., черный</description>
       <images>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/EC2EF4A52TA020708/0/full.webp?v=4d5b18d71b3b</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/EC2EF4A52TA020708/1/full.webp?v=38d14697dae0</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/EC2EF4A52TA020708/2/full.webp?v=d01ab77bb148</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/EC2EF4A52TA020708/3/full.webp?v=8cf4190d561c</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/EC2EF4A52TA020708/4/full.webp?v=baea3c2cd8aa</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/EC2EF4A52TA020708/5/full.webp?v=de566c26ed17</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/EC2EF4A52TA020708/6/full.webp?v=90961ed7dd1a</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/EC2EF4A52TA020708/7/full.webp?v=79b6debee5aa</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/EC2EF4A52TA020708/8/full.webp?v=842c80dd198b</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/EC2EF4A52TA020708/9/full.webp?v=e9decdff6dd3</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/EC2EF4A52TA020708/10/full.webp?v=d335882698c1</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/EC2EF4A52TA020708/11/full.webp?v=562f8766d717</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/EC2EF4A52TA020708/12/full.webp?v=71a7c6ad1609</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/EC2EF4A51TA034132/0/full.webp?v=23d69e852905</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/EC2EF4A51TA034132/1/full.webp?v=c25fa3eefd4b</image>
       </images>
     </car>
     <car>
@@ -202,12 +212,33 @@
       </images>
     </car>
     <car>
-      <unique_id>EC2EF4A54TA026784</unique_id>
+      <unique_id>EC2EF4A52TA029277</unique_id>
+      <url>https://haval-ulyanovsk.ru/cars/haval-m6-ii-15-mt-143-hp-optimum-20t-at-2026-black-2026/</url>
+      <mark_id>Haval</mark_id>
+      <folder_id>M6, II</folder_id>
+      <year>2026</year>
+      <vin>EC2EF4A52TA029277</vin>
+      <price>2078010</price>
+      <sale_price>1827500</sale_price>
+      <currency>RUR</currency>
+      <owners_number>Не было владельцев</owners_number>
+      <max_benefit>250510</max_benefit>
+      <color>черный</color>
+      <availability>В наличии</availability>
+      <run>0</run>
+      <description>Автомобиль Haval M6, II, Оптимум (2026), 1.5 MT (143 л.с.), 2026 г., черный</description>
+      <images>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/EC2EF4A52TA029277/0/full.webp?v=1b5c00346dfa</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/EC2EF4A52TA029277/1/full.webp?v=8f71e06a13f3</image>
+      </images>
+    </car>
+    <car>
+      <unique_id>EC2EF4A54TA033976</unique_id>
       <url>https://haval-ulyanovsk.ru/cars/haval-m6-ii-15-amt-143-hp-optimum-20t-at-2026-gray-2026/</url>
       <mark_id>Haval</mark_id>
       <folder_id>M6, II</folder_id>
       <year>2026</year>
-      <vin>EC2EF4A54TA026784</vin>
+      <vin>EC2EF4A54TA033976</vin>
       <price>2325510</price>
       <sale_price>1999910</sale_price>
       <currency>RUR</currency>
@@ -218,119 +249,17 @@
       <run>0</run>
       <description>Автомобиль Haval M6, II, Оптимум (2026), 1.5 AMT (143 л.с.), 2026 г., серый</description>
       <images>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/EC2EF4A54TA026784/0/full.webp?v=e27fafa314f7</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/EC2EF4A54TA026784/1/full.webp?v=f3fffa376a46</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/EC2EF4A54TA026784/2/full.webp?v=961a85b6520a</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/EC2EF4A54TA026784/3/full.webp?v=9b8c9781bd32</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/EC2EF4A54TA026784/4/full.webp?v=1c3bc92b67e8</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/EC2EF4A54TA026784/5/full.webp?v=e91affc5a140</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/EC2EF4A54TA026784/6/full.webp?v=9e94de9b9622</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/EC2EF4A54TA026784/7/full.webp?v=8ef33de395ef</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/EC2EF4A54TA026784/8/full.webp?v=582cd9bfe131</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/EC2EF4A54TA026784/9/full.webp?v=e97eb00844a2</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/EC2EF4A54TA026784/10/full.webp?v=c0207bf3b925</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/EC2EF4A54TA026784/11/full.webp?v=1cbd747ddff0</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/EC2EF4A54TA026784/12/full.webp?v=8f84ddd2a648</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/EC2EF4A54TA026784/13/full.webp?v=509b248d3577</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/EC2EF4A54TA026784/14/full.webp?v=924e764870fb</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/EC2EF4A54TA033976/0/full.webp?v=67c984b0a643</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/EC2EF4A54TA033976/1/full.webp?v=c5dd7d849657</image>
       </images>
     </car>
     <car>
-      <unique_id>EC2EF4A55TA022856</unique_id>
-      <url>https://haval-ulyanovsk.ru/cars/haval-m6-ii-15-amt-143-hp-optimum-20t-at-2026-white-2026/</url>
-      <mark_id>Haval</mark_id>
-      <folder_id>M6, II</folder_id>
-      <year>2026</year>
-      <vin>EC2EF4A55TA022856</vin>
-      <price>2325510</price>
-      <sale_price>1999910</sale_price>
-      <currency>RUR</currency>
-      <owners_number>Не было владельцев</owners_number>
-      <max_benefit>325600</max_benefit>
-      <color>белый</color>
-      <availability>В наличии</availability>
-      <run>0</run>
-      <description>Автомобиль Haval M6, II, Оптимум (2026), 1.5 AMT (143 л.с.), 2026 г., белый</description>
-      <images>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/EC2EF4A55TA022856/0/full.webp?v=bced72f4adba</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/EC2EF4A55TA022856/1/full.webp?v=23cc0ccbc953</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/EC2EF4A55TA022856/2/full.webp?v=b7184b1e1809</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/EC2EF4A55TA022856/3/full.webp?v=f5d42c5ced1c</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/EC2EF4A55TA022856/4/full.webp?v=118d47521672</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/EC2EF4A55TA022856/5/full.webp?v=238a3c77479b</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/EC2EF4A55TA022856/6/full.webp?v=950a321715e7</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/EC2EF4A55TA022856/7/full.webp?v=65267d529440</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/EC2EF4A55TA022856/8/full.webp?v=5c2c8c215f75</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/EC2EF4A55TA022856/9/full.webp?v=63fe0a23d3c0</image>
-      </images>
-    </car>
-    <car>
-      <unique_id>EC2EF4A56TA025717</unique_id>
-      <url>https://haval-ulyanovsk.ru/cars/haval-m6-ii-15-amt-143-hp-optimum-20t-at-2026-gray-2026/</url>
-      <mark_id>Haval</mark_id>
-      <folder_id>M6, II</folder_id>
-      <year>2026</year>
-      <vin>EC2EF4A56TA025717</vin>
-      <price>2325510</price>
-      <sale_price>1999910</sale_price>
-      <currency>RUR</currency>
-      <owners_number>Не было владельцев</owners_number>
-      <max_benefit>325600</max_benefit>
-      <color>серый</color>
-      <availability>В наличии</availability>
-      <run>0</run>
-      <description>Автомобиль Haval M6, II, Оптимум (2026), 1.5 AMT (143 л.с.), 2026 г., серый</description>
-      <images>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/EC2EF4A56TA025717/0/full.webp?v=aaa72f16b9de</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/EC2EF4A56TA025717/1/full.webp?v=d877d6e63cfd</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/EC2EF4A56TA025717/2/full.webp?v=3447980fdcf8</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/EC2EF4A56TA025717/3/full.webp?v=2fc70ef9ad6e</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/EC2EF4A56TA025717/4/full.webp?v=989f7a4a9fab</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/EC2EF4A56TA025717/5/full.webp?v=8a0c9f169289</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/EC2EF4A56TA025717/6/full.webp?v=dc1e313f946a</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/EC2EF4A56TA025717/7/full.webp?v=10b5e712d1c6</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/EC2EF4A56TA025717/8/full.webp?v=05d80b187f92</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/EC2EF4A56TA025717/9/full.webp?v=73e08d7c6af0</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/EC2EF4A56TA025717/10/full.webp?v=80a254385038</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/EC2EF4A56TA025717/11/full.webp?v=09711d84775f</image>
-      </images>
-    </car>
-    <car>
-      <unique_id>EC2EF4A58TA022558</unique_id>
-      <url>https://haval-ulyanovsk.ru/cars/haval-m6-ii-15-amt-143-hp-optimum-20t-at-2026-white-2026/</url>
-      <mark_id>Haval</mark_id>
-      <folder_id>M6, II</folder_id>
-      <year>2026</year>
-      <vin>EC2EF4A58TA022558</vin>
-      <price>2325510</price>
-      <sale_price>1999910</sale_price>
-      <currency>RUR</currency>
-      <owners_number>Не было владельцев</owners_number>
-      <max_benefit>325600</max_benefit>
-      <color>белый</color>
-      <availability>В наличии</availability>
-      <run>0</run>
-      <description>Автомобиль Haval M6, II, Оптимум (2026), 1.5 AMT (143 л.с.), 2026 г., белый</description>
-      <images>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/EC2EF4A58TA022558/0/full.webp?v=0603aaea2f14</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/EC2EF4A58TA022558/1/full.webp?v=105c1005ae2e</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/EC2EF4A58TA022558/2/full.webp?v=d655233166b9</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/EC2EF4A58TA022558/3/full.webp?v=23b187dd8f1e</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/EC2EF4A58TA022558/4/full.webp?v=31be97786ee6</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/EC2EF4A58TA022558/5/full.webp?v=ea7003e37fec</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/EC2EF4A58TA022558/6/full.webp?v=b93d9c237274</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/EC2EF4A58TA022558/7/full.webp?v=27df575c1c2f</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/EC2EF4A58TA022558/8/full.webp?v=4eea59ad2c0e</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/EC2EF4A58TA022558/9/full.webp?v=5971d05547ef</image>
-      </images>
-    </car>
-    <car>
-      <unique_id>EC2EF4A58TA024522</unique_id>
+      <unique_id>EC2EF4A54TA034254</unique_id>
       <url>https://haval-ulyanovsk.ru/cars/haval-m6-ii-15-amt-143-hp-optimum-20t-at-2026-black-2026/</url>
       <mark_id>Haval</mark_id>
       <folder_id>M6, II</folder_id>
       <year>2026</year>
-      <vin>EC2EF4A58TA024522</vin>
+      <vin>EC2EF4A54TA034254</vin>
       <price>2325510</price>
       <sale_price>1999910</sale_price>
       <currency>RUR</currency>
@@ -341,22 +270,113 @@
       <run>0</run>
       <description>Автомобиль Haval M6, II, Оптимум (2026), 1.5 AMT (143 л.с.), 2026 г., черный</description>
       <images>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/EC2EF4A58TA024522/0/full.webp?v=5d8f5cc4c81c</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/EC2EF4A58TA024522/1/full.webp?v=21e1657a515f</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/EC2EF4A58TA024522/2/full.webp?v=096a028ed97f</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/EC2EF4A58TA024522/3/full.webp?v=9f0a2208573e</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/EC2EF4A58TA024522/4/full.webp?v=7fd3e28e6af1</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/EC2EF4A58TA024522/5/full.webp?v=a437ae8a56eb</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/EC2EF4A58TA024522/6/full.webp?v=ac4c590efc97</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/EC2EF4A58TA024522/7/full.webp?v=ccdfa03a319e</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/EC2EF4A58TA024522/8/full.webp?v=a9d2369c5c18</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/EC2EF4A58TA024522/9/full.webp?v=d64801fc13a4</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/EC2EF4A58TA024522/10/full.webp?v=12babd4013e5</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/EC2EF4A58TA024522/11/full.webp?v=05fd9f36eb7f</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/EC2EF4A58TA024522/12/full.webp?v=0aa52bdf9b7e</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/EC2EF4A58TA024522/13/full.webp?v=fc1fbc6685cb</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/EC2EF4A58TA024522/14/full.webp?v=46ba613d41e0</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/EC2EF4A58TA024522/15/full.webp?v=0dfa9748941d</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/EC2EF4A54TA034254/0/full.webp?v=7d8325ca33be</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/EC2EF4A54TA034254/1/full.webp?v=0b31f2efdfc1</image>
+      </images>
+    </car>
+    <car>
+      <unique_id>EC2EF4A55TA033971</unique_id>
+      <url>https://haval-ulyanovsk.ru/cars/haval-m6-ii-15-amt-143-hp-optimum-20t-at-2026-gray-2026/</url>
+      <mark_id>Haval</mark_id>
+      <folder_id>M6, II</folder_id>
+      <year>2026</year>
+      <vin>EC2EF4A55TA033971</vin>
+      <price>2325510</price>
+      <sale_price>1999910</sale_price>
+      <currency>RUR</currency>
+      <owners_number>Не было владельцев</owners_number>
+      <max_benefit>325600</max_benefit>
+      <color>серый</color>
+      <availability>В наличии</availability>
+      <run>0</run>
+      <description>Автомобиль Haval M6, II, Оптимум (2026), 1.5 AMT (143 л.с.), 2026 г., серый</description>
+      <images>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/EC2EF4A55TA033971/0/full.webp?v=c2787f0de6c3</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/EC2EF4A55TA033971/1/full.webp?v=2070053652f3</image>
+      </images>
+    </car>
+    <car>
+      <unique_id>EC2EF4A55TA034201</unique_id>
+      <url>https://haval-ulyanovsk.ru/cars/haval-m6-ii-15-amt-143-hp-optimum-20t-at-2026-white-2026/</url>
+      <mark_id>Haval</mark_id>
+      <folder_id>M6, II</folder_id>
+      <year>2026</year>
+      <vin>EC2EF4A55TA034201</vin>
+      <price>2325510</price>
+      <sale_price>1999910</sale_price>
+      <currency>RUR</currency>
+      <owners_number>Не было владельцев</owners_number>
+      <max_benefit>325600</max_benefit>
+      <color>белый</color>
+      <availability>В наличии</availability>
+      <run>0</run>
+      <description>Автомобиль Haval M6, II, Оптимум (2026), 1.5 AMT (143 л.с.), 2026 г., белый</description>
+      <images>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/EC2EF4A55TA034201/0/full.webp?v=0ca46f29f583</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/EC2EF4A55TA034201/1/full.webp?v=26254bf1f53c</image>
+      </images>
+    </car>
+    <car>
+      <unique_id>EC2EF4A55TA034490</unique_id>
+      <url>https://haval-ulyanovsk.ru/cars/haval-m6-ii-15-amt-143-hp-optimum-20t-at-2026-black-2026/</url>
+      <mark_id>Haval</mark_id>
+      <folder_id>M6, II</folder_id>
+      <year>2026</year>
+      <vin>EC2EF4A55TA034490</vin>
+      <price>2325510</price>
+      <sale_price>1999910</sale_price>
+      <currency>RUR</currency>
+      <owners_number>Не было владельцев</owners_number>
+      <max_benefit>325600</max_benefit>
+      <color>черный</color>
+      <availability>В наличии</availability>
+      <run>0</run>
+      <description>Автомобиль Haval M6, II, Оптимум (2026), 1.5 AMT (143 л.с.), 2026 г., черный</description>
+      <images>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/EC2EF4A55TA034490/0/full.webp?v=2cc24d375e52</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/EC2EF4A55TA034490/1/full.webp?v=8a00c935a357</image>
+      </images>
+    </car>
+    <car>
+      <unique_id>EC2EF4A56TA034448</unique_id>
+      <url>https://haval-ulyanovsk.ru/cars/haval-m6-ii-15-amt-143-hp-optimum-20t-at-2026-white-2026/</url>
+      <mark_id>Haval</mark_id>
+      <folder_id>M6, II</folder_id>
+      <year>2026</year>
+      <vin>EC2EF4A56TA034448</vin>
+      <price>2325510</price>
+      <sale_price>1999910</sale_price>
+      <currency>RUR</currency>
+      <owners_number>Не было владельцев</owners_number>
+      <max_benefit>325600</max_benefit>
+      <color>белый</color>
+      <availability>В наличии</availability>
+      <run>0</run>
+      <description>Автомобиль Haval M6, II, Оптимум (2026), 1.5 AMT (143 л.с.), 2026 г., белый</description>
+      <images>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/EC2EF4A56TA034448/0/full.webp?v=2c8d364dc9d1</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/EC2EF4A56TA034448/1/full.webp?v=4c92d92916e4</image>
+      </images>
+    </car>
+    <car>
+      <unique_id>EC2EF4A58TA031633</unique_id>
+      <url>https://haval-ulyanovsk.ru/cars/haval-m6-ii-15-amt-143-hp-optimum-20t-at-2026-gray-2026/</url>
+      <mark_id>Haval</mark_id>
+      <folder_id>M6, II</folder_id>
+      <year>2026</year>
+      <vin>EC2EF4A58TA031633</vin>
+      <price>2325510</price>
+      <sale_price>1999910</sale_price>
+      <currency>RUR</currency>
+      <owners_number>Не было владельцев</owners_number>
+      <max_benefit>325600</max_benefit>
+      <color>серый</color>
+      <availability>В наличии</availability>
+      <run>0</run>
+      <description>Автомобиль Haval M6, II, Оптимум (2026), 1.5 AMT (143 л.с.), 2026 г., серый</description>
+      <images>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/EC2EF4A58TA031633/0/full.webp?v=d539e233ff8e</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/EC2EF4A58TA031633/1/full.webp?v=3b0ba590e356</image>
       </images>
     </car>
     <car>
@@ -391,6 +411,27 @@
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/EC2EF4A59TA020821/12/full.webp?v=2771d3b9520f</image>
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/EC2EF4A59TA020821/13/full.webp?v=0bd92d5ad888</image>
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/EC2EF4A59TA020821/14/full.webp?v=6947be686e90</image>
+      </images>
+    </car>
+    <car>
+      <unique_id>EC2EF4A59TA029342</unique_id>
+      <url>https://haval-ulyanovsk.ru/cars/haval-m6-ii-15-mt-143-hp-optimum-20t-at-2026-white-2026/</url>
+      <mark_id>Haval</mark_id>
+      <folder_id>M6, II</folder_id>
+      <year>2026</year>
+      <vin>EC2EF4A59TA029342</vin>
+      <price>2078010</price>
+      <sale_price>1827500</sale_price>
+      <currency>RUR</currency>
+      <owners_number>Не было владельцев</owners_number>
+      <max_benefit>250510</max_benefit>
+      <color>белый</color>
+      <availability>В наличии</availability>
+      <run>0</run>
+      <description>Автомобиль Haval M6, II, Оптимум (2026), 1.5 MT (143 л.с.), 2026 г., белый</description>
+      <images>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/EC2EF4A59TA029342/0/full.webp?v=57914d232d09</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/EC2EF4A59TA029342/1/full.webp?v=91581b825f2b</image>
       </images>
     </car>
     <car>
@@ -489,6 +530,27 @@
       </images>
     </car>
     <car>
+      <unique_id>EC2EF4A59TA034749</unique_id>
+      <url>https://haval-ulyanovsk.ru/cars/haval-m6-ii-15-amt-143-hp-optimum-20t-at-2026-white-2026/</url>
+      <mark_id>Haval</mark_id>
+      <folder_id>M6, II</folder_id>
+      <year>2026</year>
+      <vin>EC2EF4A59TA034749</vin>
+      <price>2325510</price>
+      <sale_price>1999910</sale_price>
+      <currency>RUR</currency>
+      <owners_number>Не было владельцев</owners_number>
+      <max_benefit>325600</max_benefit>
+      <color>белый</color>
+      <availability>В наличии</availability>
+      <run>0</run>
+      <description>Автомобиль Haval M6, II, Оптимум (2026), 1.5 AMT (143 л.с.), 2026 г., белый</description>
+      <images>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/EC2EF4A59TA034749/0/full.webp?v=28958b3ee64e</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/EC2EF4A59TA034749/1/full.webp?v=ce1cc8171bea</image>
+      </images>
+    </car>
+    <car>
       <unique_id>EC2EF4A5XTA025915</unique_id>
       <url>https://haval-ulyanovsk.ru/cars/haval-m6-ii-15-amt-143-hp-optimum-20t-at-2026-white-2026/</url>
       <mark_id>Haval</mark_id>
@@ -522,29 +584,45 @@
       </images>
     </car>
     <car>
-      <unique_id>EC2EF4A5XTA032251</unique_id>
-      <url>https://haval-ulyanovsk.ru/cars/haval-m6-ii-15-mt-143-hp-optimum-20t-at-2026-gray-2026/</url>
+      <unique_id>EC2EF4A5XTA034324</unique_id>
+      <url>https://haval-ulyanovsk.ru/cars/haval-m6-ii-15-amt-143-hp-optimum-20t-at-2026-white-2026/</url>
       <mark_id>Haval</mark_id>
       <folder_id>M6, II</folder_id>
       <year>2026</year>
-      <vin>EC2EF4A5XTA032251</vin>
-      <price>2078010</price>
-      <sale_price>1827500</sale_price>
+      <vin>EC2EF4A5XTA034324</vin>
+      <price>2325510</price>
+      <sale_price>1999910</sale_price>
       <currency>RUR</currency>
       <owners_number>Не было владельцев</owners_number>
-      <max_benefit>250510</max_benefit>
+      <max_benefit>325600</max_benefit>
+      <color>белый</color>
+      <availability>В наличии</availability>
+      <run>0</run>
+      <description>Автомобиль Haval M6, II, Оптимум (2026), 1.5 AMT (143 л.с.), 2026 г., белый</description>
+      <images>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/EC2EF4A5XTA034324/0/full.webp?v=e2418d32b9e0</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/EC2EF4A5XTA034324/1/full.webp?v=59f8b81b8467</image>
+      </images>
+    </car>
+    <car>
+      <unique_id>EC2EF4A5XTA034632</unique_id>
+      <url>https://haval-ulyanovsk.ru/cars/haval-m6-ii-15-amt-143-hp-optimum-20t-at-2026-gray-2026/</url>
+      <mark_id>Haval</mark_id>
+      <folder_id>M6, II</folder_id>
+      <year>2026</year>
+      <vin>EC2EF4A5XTA034632</vin>
+      <price>2325510</price>
+      <sale_price>1999910</sale_price>
+      <currency>RUR</currency>
+      <owners_number>Не было владельцев</owners_number>
+      <max_benefit>325600</max_benefit>
       <color>серый</color>
       <availability>В наличии</availability>
       <run>0</run>
-      <description>Автомобиль Haval M6, II, Оптимум (2026), 1.5 MT (143 л.с.), 2026 г., серый</description>
+      <description>Автомобиль Haval M6, II, Оптимум (2026), 1.5 AMT (143 л.с.), 2026 г., серый</description>
       <images>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/EC2EF4A5XTA032251/0/full.webp?v=a76ae12aba9e</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/EC2EF4A5XTA032251/1/full.webp?v=6015c0194c52</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/EC2EF4A5XTA032251/2/full.webp?v=0049d023115d</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/EC2EF4A5XTA032251/3/full.webp?v=9ffd1b7d31e5</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/EC2EF4A5XTA032251/4/full.webp?v=6275f6bec96d</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/EC2EF4A5XTA032251/5/full.webp?v=6813be3fafee</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/EC2EF4A5XTA032251/6/full.webp?v=78d9d24ce7c6</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/EC2EF4A5XTA034632/0/full.webp?v=3a9176931f49</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/EC2EF4A5XTA034632/1/full.webp?v=838528f45379</image>
       </images>
     </car>
     <car>
@@ -633,6 +711,8 @@
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/EEYFF7A62TA000324/13/full.webp?v=110b55da8840</image>
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/EEYFF7A62TA000324/14/full.webp?v=febe30409685</image>
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/EEYFF7A62TA000324/15/full.webp?v=e5f5f33b69a7</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/EEYFF7A62TA000324/16/full.webp?v=b8aba4794841</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/EEYFF7A62TA000324/17/full.webp?v=75cb3a1095aa</image>
       </images>
     </car>
     <car>
@@ -731,6 +811,8 @@
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/EEYFF7A67TA001078/15/full.webp?v=a5c4bc993e77</image>
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/EEYFF7A67TA001078/16/full.webp?v=6bd2ee5a1043</image>
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/EEYFF7A67TA001078/17/full.webp?v=91134ca29d8b</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/EEYFF7A67TA001078/18/full.webp?v=74c7b4b00a1d</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/EEYFF7A67TA001078/19/full.webp?v=56a1e85265c4</image>
       </images>
     </car>
     <car>
@@ -768,6 +850,8 @@
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/EEYFF7A69TA001065/15/full.webp?v=d7e2fb5a557e</image>
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/EEYFF7A69TA001065/16/full.webp?v=8b5dd2d16bfb</image>
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/EEYFF7A69TA001065/17/full.webp?v=09b5ae3cc6cb</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/EEYFF7A69TA001065/18/full.webp?v=bf693a29204f</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/EEYFF7A69TA001065/19/full.webp?v=d891420846c0</image>
       </images>
     </car>
     <car>
@@ -805,6 +889,8 @@
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/EEYFF7A6XTA000510/15/full.webp?v=eb0b8a7294e7</image>
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/EEYFF7A6XTA000510/16/full.webp?v=91a75b3e82c6</image>
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/EEYFF7A6XTA000510/17/full.webp?v=08a6442ec275</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/EEYFF7A6XTA000510/18/full.webp?v=2192accb3dfa</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/EEYFF7A6XTA000510/19/full.webp?v=5c03f0ab1d4c</image>
       </images>
     </car>
     <car>
@@ -840,6 +926,8 @@
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/EEYFF7A6XTA000586/13/full.webp?v=e12ecee26ec6</image>
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/EEYFF7A6XTA000586/14/full.webp?v=110b55da8840</image>
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/EEYFF7A6XTA000586/15/full.webp?v=e5f5f33b69a7</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/EEYFF7A6XTA000586/16/full.webp?v=b8aba4794841</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/EEYFF7A6XTA000586/17/full.webp?v=75cb3a1095aa</image>
       </images>
     </car>
     <car>
@@ -921,6 +1009,8 @@
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/LGWFF7A63TJ693835/15/full.webp?v=2cbb4170de9f</image>
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/LGWFF7A63TJ693835/16/full.webp?v=d50ecb24fc24</image>
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/LGWFF7A63TJ693835/17/full.webp?v=b6dfd2a1195d</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/LGWFF7A63TJ693835/18/full.webp?v=4077753c147d</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/LGWFF7A63TJ693835/19/full.webp?v=45d078f87fcc</image>
       </images>
     </car>
     <car>
@@ -1010,6 +1100,8 @@
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/LGWFG6A88TM619009/15/full.webp?v=ccd5c0bf317b</image>
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/LGWFG6A88TM619009/16/full.webp?v=c1b11d765d3c</image>
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/LGWFG6A88TM619009/17/full.webp?v=aa83322565dd</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/LGWFG6A88TM619009/18/full.webp?v=9c6fda0e786a</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/LGWFG6A88TM619009/19/full.webp?v=d0d153c36e4f</image>
       </images>
     </car>
     <car>
@@ -1029,40 +1121,71 @@
       <run>0</run>
       <description>Автомобиль Haval H5, II, Оптимум, 2.0 AT (200 л.с.) 4WD, 2026 г., серый</description>
       <images>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/LGWFG6A8XTM621957/0/full.webp?v=862c54351d3c</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/LGWFG6A8XTM621957/1/full.webp?v=42e904e3ee0f</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/LGWFG6A8XTM621957/2/full.webp?v=a5c16983043b</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/LGWFG6A8XTM621957/3/full.webp?v=cfdb9ded0a11</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/LGWFG6A8XTM621957/4/full.webp?v=1413fa234f3a</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/LGWFG6A8XTM621957/5/full.webp?v=61129945c728</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/LGWFG6A8XTM621957/6/full.webp?v=7df5a28dfe22</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/LGWFG6A8XTM621957/7/full.webp?v=0f5ddabcfb0b</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/LGWFG6A8XTM621957/8/full.webp?v=871acfec2474</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/LGWFG6A8XTM621957/9/full.webp?v=d5b066f705ea</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/LGWFG6A8XTM621957/10/full.webp?v=2ce458efaedc</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/LGWFG6A8XTM621957/11/full.webp?v=980e34ab8cf0</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/LGWFG6A8XTM621957/12/full.webp?v=24b3756bfb82</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/LGWFG6A8XTM621957/13/full.webp?v=4f1a36ec9f85</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/LGWFG6A8XTM621957/14/full.webp?v=efe15ec0e9a9</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/LGWFG6A8XTM621957/15/full.webp?v=23fa8c14f1b9</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/LGWFG6A8XTM621957/16/full.webp?v=59b45f82ec08</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/LGWFG6A8XTM621957/17/full.webp?v=a97077497e09</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/LGWFG6A8XTM621957/18/full.webp?v=1ab37083d031</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/LGWFG6A8XTM621957/19/full.webp?v=60e7796abcd3</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/LGWFG6A8XTM621957/20/full.webp?v=32fa27138a3d</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/LGWFG6A8XTM621957/21/full.webp?v=b575ec10f084</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/LGWFG6A8XTM621957/22/full.webp?v=acef91352cfa</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/LGWFG6A8XTM621957/23/full.webp?v=46c8d0646a81</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/LGWFG6A8XTM621957/24/full.webp?v=b2fcc4300c03</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/LGWFG6A8XTM621957/25/full.webp?v=d841042127b9</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/LGWFG6A8XTM621957/26/full.webp?v=fc7e45f50099</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/LGWFG6A8XTM621957/27/full.webp?v=baa64cff94e2</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/LGWFG6A8XTM621957/28/full.webp?v=252c786cc669</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/LGWFG6A8XTM621957/29/full.webp?v=a59a2d19317f</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/LGWFG6A8XTM621957/30/full.webp?v=b604c2c1b8ec</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/LGWFG6A8XTM621957/31/full.webp?v=e5e1a2f6bee8</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/LGWFG6A8XTM621957/32/full.webp?v=e8d4cd389ddd</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/LGWFG6A8XTM621957/33/full.webp?v=63f8d3dbe14a</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/LGWFG6A8XTM621957/0/full.webp?v=c7fea74c54d2</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/LGWFG6A8XTM621957/1/full.webp?v=8486ece64de2</image>
+      </images>
+    </car>
+    <car>
+      <unique_id>LGWWG6A81TM618381</unique_id>
+      <url>https://haval-ulyanovsk.ru/cars/haval-h5-ii-20-at-200-hp-4wd-premium-black-jade-2026/</url>
+      <mark_id>Haval</mark_id>
+      <folder_id>H5, II</folder_id>
+      <year>2026</year>
+      <vin>LGWWG6A81TM618381</vin>
+      <price>4305510</price>
+      <sale_price>3653753</sale_price>
+      <currency>RUR</currency>
+      <owners_number>Не было владельцев</owners_number>
+      <max_benefit>651757</max_benefit>
+      <color>черный</color>
+      <availability>В наличии</availability>
+      <run>0</run>
+      <description>Автомобиль Haval H5, II, Премиум, 2.0 AT (200 л.с.) 4WD, 2026 г., черный</description>
+      <images>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/LGWWG6A81TM618381/0/full.webp?v=16f0678903ce</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/LGWWG6A81TM618381/1/full.webp?v=fe21ce3a836a</image>
+      </images>
+    </car>
+    <car>
+      <unique_id>XZGEE04A0TA504381</unique_id>
+      <url>https://haval-ulyanovsk.ru/cars/haval-jolion-i-facelift-2-15-amt-143-hp-optimum-20t-at-heavenly-topaz-2026/</url>
+      <mark_id>Haval</mark_id>
+      <folder_id>Jolion, I Рестайлинг 2</folder_id>
+      <year>2026</year>
+      <vin>XZGEE04A0TA504381</vin>
+      <price>2474010</price>
+      <sale_price>2175500</sale_price>
+      <currency>RUR</currency>
+      <owners_number>Не было владельцев</owners_number>
+      <max_benefit>298510</max_benefit>
+      <color>голубой</color>
+      <availability>В наличии</availability>
+      <run>0</run>
+      <description>Автомобиль Haval Jolion, I Рестайлинг 2, Оптимум, 1.5 AMT (143 л.с.), 2026 г., голубой</description>
+      <images>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEE04A0TA504381/0/full.webp?v=dda7615a5208</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEE04A0TA504381/1/full.webp?v=be9c4fc30051</image>
+      </images>
+    </car>
+    <car>
+      <unique_id>XZGEE04A0TA504543</unique_id>
+      <url>https://haval-ulyanovsk.ru/cars/haval-jolion-i-facelift-2-15-amt-143-hp-optimum-20t-at-noble-agate-2026/</url>
+      <mark_id>Haval</mark_id>
+      <folder_id>Jolion, I Рестайлинг 2</folder_id>
+      <year>2026</year>
+      <vin>XZGEE04A0TA504543</vin>
+      <price>2474010</price>
+      <sale_price>2175500</sale_price>
+      <currency>RUR</currency>
+      <owners_number>Не было владельцев</owners_number>
+      <max_benefit>298510</max_benefit>
+      <color>белый</color>
+      <availability>В наличии</availability>
+      <run>0</run>
+      <description>Автомобиль Haval Jolion, I Рестайлинг 2, Оптимум, 1.5 AMT (143 л.с.), 2026 г., белый</description>
+      <images>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEE04A0TA504543/0/full.webp?v=5260f4442cd2</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEE04A0TA504543/1/full.webp?v=c0335bf1c039</image>
       </images>
     </car>
     <car>
@@ -1095,12 +1218,33 @@
       </images>
     </car>
     <car>
-      <unique_id>XZGEE04A4TA594506</unique_id>
+      <unique_id>XZGEE04A2TA501255</unique_id>
+      <url>https://haval-ulyanovsk.ru/cars/haval-jolion-i-facelift-2-15-mt-143-hp-comfort-noble-agate-2026/</url>
+      <mark_id>Haval</mark_id>
+      <folder_id>Jolion, I Рестайлинг 2</folder_id>
+      <year>2026</year>
+      <vin>XZGEE04A2TA501255</vin>
+      <price>2078010</price>
+      <sale_price>1778500</sale_price>
+      <currency>RUR</currency>
+      <owners_number>Не было владельцев</owners_number>
+      <max_benefit>299510</max_benefit>
+      <color>белый</color>
+      <availability>В наличии</availability>
+      <run>0</run>
+      <description>Автомобиль Haval Jolion, I Рестайлинг 2, Комфорт, 1.5 MT (143 л.с.), 2026 г., белый</description>
+      <images>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEE04A2TA501255/0/full.webp?v=d513c33b381a</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEE04A2TA501255/1/full.webp?v=864f26526e28</image>
+      </images>
+    </car>
+    <car>
+      <unique_id>XZGEE04A3TA503225</unique_id>
       <url>https://haval-ulyanovsk.ru/cars/haval-jolion-i-facelift-2-15-amt-143-hp-optimum-20t-at-galactic-black-2026/</url>
       <mark_id>Haval</mark_id>
       <folder_id>Jolion, I Рестайлинг 2</folder_id>
       <year>2026</year>
-      <vin>XZGEE04A4TA594506</vin>
+      <vin>XZGEE04A3TA503225</vin>
       <price>2474010</price>
       <sale_price>2175500</sale_price>
       <currency>RUR</currency>
@@ -1111,13 +1255,29 @@
       <run>0</run>
       <description>Автомобиль Haval Jolion, I Рестайлинг 2, Оптимум, 1.5 AMT (143 л.с.), 2026 г., черный</description>
       <images>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEE04A4TA594506/0/full.webp?v=71d2ba4e0037</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEE04A4TA594506/1/full.webp?v=2f4ded54148c</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEE04A4TA594506/2/full.webp?v=0bb07bb2b74c</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEE04A4TA594506/3/full.webp?v=b063387e3770</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEE04A4TA594506/4/full.webp?v=6fe07335f94d</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEE04A4TA594506/5/full.webp?v=7f0dc12368b0</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEE04A4TA594506/6/full.webp?v=83f5d184e407</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEE04A3TA503225/0/full.webp?v=c647600ef8a7</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEE04A3TA503225/1/full.webp?v=f8301822aee8</image>
+      </images>
+    </car>
+    <car>
+      <unique_id>XZGEE04A4TA504559</unique_id>
+      <url>https://haval-ulyanovsk.ru/cars/haval-jolion-i-facelift-2-15-amt-143-hp-optimum-20t-at-noble-agate-2026/</url>
+      <mark_id>Haval</mark_id>
+      <folder_id>Jolion, I Рестайлинг 2</folder_id>
+      <year>2026</year>
+      <vin>XZGEE04A4TA504559</vin>
+      <price>2474010</price>
+      <sale_price>2175500</sale_price>
+      <currency>RUR</currency>
+      <owners_number>Не было владельцев</owners_number>
+      <max_benefit>298510</max_benefit>
+      <color>белый</color>
+      <availability>В наличии</availability>
+      <run>0</run>
+      <description>Автомобиль Haval Jolion, I Рестайлинг 2, Оптимум, 1.5 AMT (143 л.с.), 2026 г., белый</description>
+      <images>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEE04A4TA504559/0/full.webp?v=e609031a80d8</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEE04A4TA504559/1/full.webp?v=c1b689763750</image>
       </images>
     </car>
     <car>
@@ -1150,12 +1310,12 @@
       </images>
     </car>
     <car>
-      <unique_id>XZGEE04A7TA594516</unique_id>
+      <unique_id>XZGEE04A7TA502367</unique_id>
       <url>https://haval-ulyanovsk.ru/cars/haval-jolion-i-facelift-2-15-amt-143-hp-optimum-20t-at-galactic-black-2026/</url>
       <mark_id>Haval</mark_id>
       <folder_id>Jolion, I Рестайлинг 2</folder_id>
       <year>2026</year>
-      <vin>XZGEE04A7TA594516</vin>
+      <vin>XZGEE04A7TA502367</vin>
       <price>2474010</price>
       <sale_price>2175500</sale_price>
       <currency>RUR</currency>
@@ -1166,13 +1326,29 @@
       <run>0</run>
       <description>Автомобиль Haval Jolion, I Рестайлинг 2, Оптимум, 1.5 AMT (143 л.с.), 2026 г., черный</description>
       <images>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEE04A7TA594516/0/full.webp?v=e12f11b84794</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEE04A7TA594516/1/full.webp?v=eeaa539fbfc9</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEE04A7TA594516/2/full.webp?v=a70e45551069</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEE04A7TA594516/3/full.webp?v=c55162e635ee</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEE04A7TA594516/4/full.webp?v=f5e2a7f6347e</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEE04A7TA594516/5/full.webp?v=f3385686e560</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEE04A7TA594516/6/full.webp?v=88140c147b26</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEE04A7TA502367/0/full.webp?v=a36002bf9fac</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEE04A7TA502367/1/full.webp?v=75d5e93e463a</image>
+      </images>
+    </car>
+    <car>
+      <unique_id>XZGEE04A8TA503091</unique_id>
+      <url>https://haval-ulyanovsk.ru/cars/haval-jolion-i-facelift-2-15-amt-143-hp-optimum-20t-at-smoky-pearls-2026/</url>
+      <mark_id>Haval</mark_id>
+      <folder_id>Jolion, I Рестайлинг 2</folder_id>
+      <year>2026</year>
+      <vin>XZGEE04A8TA503091</vin>
+      <price>2474010</price>
+      <sale_price>2175500</sale_price>
+      <currency>RUR</currency>
+      <owners_number>Не было владельцев</owners_number>
+      <max_benefit>298510</max_benefit>
+      <color>серый</color>
+      <availability>В наличии</availability>
+      <run>0</run>
+      <description>Автомобиль Haval Jolion, I Рестайлинг 2, Оптимум, 1.5 AMT (143 л.с.), 2026 г., серый</description>
+      <images>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEE04A8TA503091/0/full.webp?v=96b86ce29899</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEE04A8TA503091/1/full.webp?v=a61c844dd1a1</image>
       </images>
     </car>
     <car>
@@ -1207,6 +1383,48 @@
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEE04A8TA591964/12/full.webp?v=97790a4bfbef</image>
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEE04A8TA591964/13/full.webp?v=129373ff50a6</image>
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEE04A8TA591964/14/full.webp?v=3a75e2427aa2</image>
+      </images>
+    </car>
+    <car>
+      <unique_id>XZGEE04A9TA500961</unique_id>
+      <url>https://haval-ulyanovsk.ru/cars/haval-jolion-i-facelift-2-15-mt-143-hp-comfort-galactic-black-2026/</url>
+      <mark_id>Haval</mark_id>
+      <folder_id>Jolion, I Рестайлинг 2</folder_id>
+      <year>2026</year>
+      <vin>XZGEE04A9TA500961</vin>
+      <price>2078010</price>
+      <sale_price>1778500</sale_price>
+      <currency>RUR</currency>
+      <owners_number>Не было владельцев</owners_number>
+      <max_benefit>299510</max_benefit>
+      <color>черный</color>
+      <availability>В наличии</availability>
+      <run>0</run>
+      <description>Автомобиль Haval Jolion, I Рестайлинг 2, Комфорт, 1.5 MT (143 л.с.), 2026 г., черный</description>
+      <images>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEE04A9TA500961/0/full.webp?v=1c6eef7cf605</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEE04A9TA500961/1/full.webp?v=78476548d9ba</image>
+      </images>
+    </car>
+    <car>
+      <unique_id>XZGEE04AXTA500905</unique_id>
+      <url>https://haval-ulyanovsk.ru/cars/haval-jolion-i-facelift-2-15-mt-143-hp-comfort-noble-agate-2026/</url>
+      <mark_id>Haval</mark_id>
+      <folder_id>Jolion, I Рестайлинг 2</folder_id>
+      <year>2026</year>
+      <vin>XZGEE04AXTA500905</vin>
+      <price>2078010</price>
+      <sale_price>1778500</sale_price>
+      <currency>RUR</currency>
+      <owners_number>Не было владельцев</owners_number>
+      <max_benefit>299510</max_benefit>
+      <color>белый</color>
+      <availability>В наличии</availability>
+      <run>0</run>
+      <description>Автомобиль Haval Jolion, I Рестайлинг 2, Комфорт, 1.5 MT (143 л.с.), 2026 г., белый</description>
+      <images>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEE04AXTA500905/0/full.webp?v=b0d8461d98aa</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEE04AXTA500905/1/full.webp?v=4f18e476ccff</image>
       </images>
     </car>
     <car>
@@ -1301,6 +1519,8 @@
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEF04A0TA829903/15/full.webp?v=a3e6d6b34182</image>
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEF04A0TA829903/16/full.webp?v=3395be89c03a</image>
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEF04A0TA829903/17/full.webp?v=53a674bd83db</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEF04A0TA829903/18/full.webp?v=28a08bd60a17</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEF04A0TA829903/19/full.webp?v=f5ec078cdd39</image>
       </images>
     </car>
     <car>
@@ -1338,6 +1558,8 @@
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEF04A0TA829996/15/full.webp?v=51139c8f54c9</image>
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEF04A0TA829996/16/full.webp?v=bad90e0e7b95</image>
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEF04A0TA829996/17/full.webp?v=083748c9b3d3</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEF04A0TA829996/18/full.webp?v=107e83033743</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEF04A0TA829996/19/full.webp?v=243d73036378</image>
       </images>
     </car>
     <car>
@@ -1373,6 +1595,8 @@
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEF04A0TA832090/13/full.webp?v=ab6b304938bc</image>
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEF04A0TA832090/14/full.webp?v=6a7dc323ddef</image>
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEF04A0TA832090/15/full.webp?v=dffc8235aaa0</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEF04A0TA832090/16/full.webp?v=6ff82e4238cc</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEF04A0TA832090/17/full.webp?v=44525ec95cdf</image>
       </images>
     </car>
     <car>
@@ -1410,6 +1634,8 @@
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEF04A0TA832817/15/full.webp?v=5d92ae48e3b2</image>
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEF04A0TA832817/16/full.webp?v=51139c8f54c9</image>
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEF04A0TA832817/17/full.webp?v=bad90e0e7b95</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEF04A0TA832817/18/full.webp?v=107e83033743</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEF04A0TA832817/19/full.webp?v=243d73036378</image>
       </images>
     </car>
     <car>
@@ -1602,6 +1828,8 @@
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEF04A2TA829997/15/full.webp?v=51139c8f54c9</image>
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEF04A2TA829997/16/full.webp?v=bad90e0e7b95</image>
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEF04A2TA829997/17/full.webp?v=083748c9b3d3</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEF04A2TA829997/18/full.webp?v=107e83033743</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEF04A2TA829997/19/full.webp?v=243d73036378</image>
       </images>
     </car>
     <car>
@@ -1692,6 +1920,8 @@
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEF04A2TA832091/13/full.webp?v=b68224a80943</image>
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEF04A2TA832091/14/full.webp?v=6a7dc323ddef</image>
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEF04A2TA832091/15/full.webp?v=dffc8235aaa0</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEF04A2TA832091/16/full.webp?v=6ff82e4238cc</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEF04A2TA832091/17/full.webp?v=36188e4d15c9</image>
       </images>
     </car>
     <car>
@@ -1729,6 +1959,8 @@
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEF04A2TA832334/15/full.webp?v=dffc8235aaa0</image>
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEF04A2TA832334/16/full.webp?v=6ff82e4238cc</image>
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEF04A2TA832334/17/full.webp?v=44525ec95cdf</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEF04A2TA832334/18/full.webp?v=36188e4d15c9</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEF04A2TA832334/19/full.webp?v=bc0144589345</image>
       </images>
     </car>
     <car>
@@ -1766,6 +1998,8 @@
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEF04A2TA832849/15/full.webp?v=e73dcc41b17f</image>
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEF04A2TA832849/16/full.webp?v=a3e6d6b34182</image>
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEF04A2TA832849/17/full.webp?v=3395be89c03a</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEF04A2TA832849/18/full.webp?v=53a674bd83db</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEF04A2TA832849/19/full.webp?v=28a08bd60a17</image>
       </images>
     </car>
     <car>
@@ -1796,6 +2030,27 @@
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEF04A3TA318332/8/full.webp?v=9cc11f4a60be</image>
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEF04A3TA318332/9/full.webp?v=406f9b76360d</image>
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEF04A3TA318332/10/full.webp?v=b012388cd13d</image>
+      </images>
+    </car>
+    <car>
+      <unique_id>XZGEF04A3TA320839</unique_id>
+      <url>https://haval-ulyanovsk.ru/cars/haval-f7-ii-15-amt-150-hp-premium-2026-smoky-pearls-2026/</url>
+      <mark_id>Haval</mark_id>
+      <folder_id>F7, II</folder_id>
+      <year>2026</year>
+      <vin>XZGEF04A3TA320839</vin>
+      <price>3167010</price>
+      <sale_price>2812510</sale_price>
+      <currency>RUR</currency>
+      <owners_number>Не было владельцев</owners_number>
+      <max_benefit>354500</max_benefit>
+      <color>серый</color>
+      <availability>В наличии</availability>
+      <run>0</run>
+      <description>Автомобиль Haval F7, II, Премиум (2026), 1.5 AMT (150 л.с.), 2026 г., серый</description>
+      <images>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEF04A3TA320839/0/full.webp?v=9e564b411f5e</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEF04A3TA320839/1/full.webp?v=b0d2bd008ccb</image>
       </images>
     </car>
     <car>
@@ -1833,6 +2088,29 @@
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEF04A3TA829961/15/full.webp?v=e73dcc41b17f</image>
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEF04A3TA829961/16/full.webp?v=a3e6d6b34182</image>
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEF04A3TA829961/17/full.webp?v=3395be89c03a</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEF04A3TA829961/18/full.webp?v=53a674bd83db</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEF04A3TA829961/19/full.webp?v=28a08bd60a17</image>
+      </images>
+    </car>
+    <car>
+      <unique_id>XZGEF04A4TA319828</unique_id>
+      <url>https://haval-ulyanovsk.ru/cars/haval-f7-ii-15-amt-150-hp-optimum-20t-at-2026-galactic-black-2026/</url>
+      <mark_id>Haval</mark_id>
+      <folder_id>F7, II</folder_id>
+      <year>2026</year>
+      <vin>XZGEF04A4TA319828</vin>
+      <price>2969010</price>
+      <sale_price>2699000</sale_price>
+      <currency>RUR</currency>
+      <owners_number>Не было владельцев</owners_number>
+      <max_benefit>270010</max_benefit>
+      <color>черный</color>
+      <availability>В наличии</availability>
+      <run>0</run>
+      <description>Автомобиль Haval F7, II, Оптимум (2026), 1.5 AMT (150 л.с.), 2026 г., черный</description>
+      <images>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEF04A4TA319828/0/full.webp?v=99fb85ecd59e</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEF04A4TA319828/1/full.webp?v=0fa54f15c68e</image>
       </images>
     </car>
     <car>
@@ -2032,6 +2310,8 @@
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEF04A6TA829906/15/full.webp?v=25257a3ec161</image>
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEF04A6TA829906/16/full.webp?v=45a39953ddec</image>
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEF04A6TA829906/17/full.webp?v=a3e6d6b34182</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEF04A6TA829906/18/full.webp?v=3395be89c03a</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEF04A6TA829906/19/full.webp?v=53a674bd83db</image>
       </images>
     </car>
     <car>
@@ -2124,33 +2404,8 @@
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEF04A7TA829994/15/full.webp?v=5d92ae48e3b2</image>
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEF04A7TA829994/16/full.webp?v=51139c8f54c9</image>
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEF04A7TA829994/17/full.webp?v=bad90e0e7b95</image>
-      </images>
-    </car>
-    <car>
-      <unique_id>XZGEF04A8TA317077</unique_id>
-      <url>https://haval-ulyanovsk.ru/cars/haval-f7-ii-15-amt-150-hp-optimum-20t-at-2026-galactic-black-2026/</url>
-      <mark_id>Haval</mark_id>
-      <folder_id>F7, II</folder_id>
-      <year>2026</year>
-      <vin>XZGEF04A8TA317077</vin>
-      <price>2969010</price>
-      <sale_price>2699000</sale_price>
-      <currency>RUR</currency>
-      <owners_number>Не было владельцев</owners_number>
-      <max_benefit>270010</max_benefit>
-      <color>черный</color>
-      <availability>В наличии</availability>
-      <run>0</run>
-      <description>Автомобиль Haval F7, II, Оптимум (2026), 1.5 AMT (150 л.с.), 2026 г., черный</description>
-      <images>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEF04A8TA317077/0/full.webp?v=8c557f2bc964</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEF04A8TA317077/1/full.webp?v=f3be086c3cf5</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEF04A8TA317077/2/full.webp?v=4d3d207bef26</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEF04A8TA317077/3/full.webp?v=147f09c06534</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEF04A8TA317077/4/full.webp?v=3a97a0e45b61</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEF04A8TA317077/5/full.webp?v=3df349a97db1</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEF04A8TA317077/6/full.webp?v=92186745abac</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEF04A8TA317077/7/full.webp?v=35754003765d</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEF04A7TA829994/18/full.webp?v=107e83033743</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEF04A7TA829994/19/full.webp?v=243d73036378</image>
       </images>
     </car>
     <car>
@@ -2243,6 +2498,8 @@
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEF04A8TA829907/15/full.webp?v=e73dcc41b17f</image>
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEF04A8TA829907/16/full.webp?v=a3e6d6b34182</image>
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEF04A8TA829907/17/full.webp?v=3395be89c03a</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEF04A8TA829907/18/full.webp?v=53a674bd83db</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEF04A8TA829907/19/full.webp?v=28a08bd60a17</image>
       </images>
     </car>
     <car>
@@ -2280,6 +2537,8 @@
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEF04A8TA830801/15/full.webp?v=e73dcc41b17f</image>
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEF04A8TA830801/16/full.webp?v=a3e6d6b34182</image>
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEF04A8TA830801/17/full.webp?v=3395be89c03a</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEF04A8TA830801/18/full.webp?v=53a674bd83db</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEF04A8TA830801/19/full.webp?v=28a08bd60a17</image>
       </images>
     </car>
     <car>
@@ -2308,26 +2567,24 @@
       </images>
     </car>
     <car>
-      <unique_id>XZGEF04AXTA318392</unique_id>
-      <url>https://haval-ulyanovsk.ru/cars/haval-f7-ii-15-amt-150-hp-optimum-20t-at-2026-galactic-black-2026/</url>
+      <unique_id>XZGEF04AXTA321194</unique_id>
+      <url>https://haval-ulyanovsk.ru/cars/haval-f7-ii-15-amt-150-hp-premium-2026-smoky-pearls-2026/</url>
       <mark_id>Haval</mark_id>
       <folder_id>F7, II</folder_id>
       <year>2026</year>
-      <vin>XZGEF04AXTA318392</vin>
-      <price>2969010</price>
-      <sale_price>2699000</sale_price>
+      <vin>XZGEF04AXTA321194</vin>
+      <price>3167010</price>
+      <sale_price>2812510</sale_price>
       <currency>RUR</currency>
       <owners_number>Не было владельцев</owners_number>
-      <max_benefit>270010</max_benefit>
-      <color>черный</color>
+      <max_benefit>354500</max_benefit>
+      <color>серый</color>
       <availability>В наличии</availability>
       <run>0</run>
-      <description>Автомобиль Haval F7, II, Оптимум (2026), 1.5 AMT (150 л.с.), 2026 г., черный</description>
+      <description>Автомобиль Haval F7, II, Премиум (2026), 1.5 AMT (150 л.с.), 2026 г., серый</description>
       <images>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEF04AXTA318392/0/full.webp?v=01ee262a8177</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEF04AXTA318392/1/full.webp?v=2afaea22fd15</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEF04AXTA318392/2/full.webp?v=943b48bec083</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEF04AXTA318392/3/full.webp?v=1629d7b73f1f</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEF04AXTA321194/0/full.webp?v=c9be89e11f0a</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEF04AXTA321194/1/full.webp?v=58ed2b582c5c</image>
       </images>
     </car>
     <car>
@@ -2383,6 +2640,27 @@
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEF04AXTA828953/33/full.webp?v=ae53141e3bcd</image>
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEF04AXTA828953/34/full.webp?v=b48e1208fcb3</image>
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEF04AXTA828953/35/full.webp?v=e534e564fe6e</image>
+      </images>
+    </car>
+    <car>
+      <unique_id>XZGFE04A0TA501629</unique_id>
+      <url>https://haval-ulyanovsk.ru/cars/haval-jolion-i-facelift-2-15-amt-150-hp-4wd-techno-plus-magmatic-red-2026/</url>
+      <mark_id>Haval</mark_id>
+      <folder_id>Jolion, I Рестайлинг 2</folder_id>
+      <year>2026</year>
+      <vin>XZGFE04A0TA501629</vin>
+      <price>2919510</price>
+      <sale_price>2618500</sale_price>
+      <currency>RUR</currency>
+      <owners_number>Не было владельцев</owners_number>
+      <max_benefit>301010</max_benefit>
+      <color>красный</color>
+      <availability>В наличии</availability>
+      <run>0</run>
+      <description>Автомобиль Haval Jolion, I Рестайлинг 2, Техно+, 1.5 AMT (150 л.с.) 4WD, 2026 г., красный</description>
+      <images>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFE04A0TA501629/0/full.webp?v=928cd9794473</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFE04A0TA501629/1/full.webp?v=aed5b1c14095</image>
       </images>
     </car>
     <car>
@@ -2521,6 +2799,111 @@
       </images>
     </car>
     <car>
+      <unique_id>XZGFE04A3TA598745</unique_id>
+      <url>https://haval-ulyanovsk.ru/cars/haval-jolion-i-facelift-2-15-amt-150-hp-4wd-premium-noble-agate-2026/</url>
+      <mark_id>Haval</mark_id>
+      <folder_id>Jolion, I Рестайлинг 2</folder_id>
+      <year>2026</year>
+      <vin>XZGFE04A3TA598745</vin>
+      <price>2820510</price>
+      <sale_price>2419500</sale_price>
+      <currency>RUR</currency>
+      <owners_number>Не было владельцев</owners_number>
+      <max_benefit>401010</max_benefit>
+      <color>белый</color>
+      <availability>В наличии</availability>
+      <run>0</run>
+      <description>Автомобиль Haval Jolion, I Рестайлинг 2, Премиум, 1.5 AMT (150 л.с.) 4WD, 2026 г., белый</description>
+      <images>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFE04A3TA598745/0/full.webp?v=fc4a92f3b712</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFE04A3TA598745/1/full.webp?v=3762f6416cc3</image>
+      </images>
+    </car>
+    <car>
+      <unique_id>XZGFE04A4TA502489</unique_id>
+      <url>https://haval-ulyanovsk.ru/cars/haval-jolion-i-facelift-2-15-amt-143-hp-optimum-20t-at-galactic-black-2026/</url>
+      <mark_id>Haval</mark_id>
+      <folder_id>Jolion, I Рестайлинг 2</folder_id>
+      <year>2026</year>
+      <vin>XZGFE04A4TA502489</vin>
+      <price>2474010</price>
+      <sale_price>2175500</sale_price>
+      <currency>RUR</currency>
+      <owners_number>Не было владельцев</owners_number>
+      <max_benefit>298510</max_benefit>
+      <color>черный</color>
+      <availability>В наличии</availability>
+      <run>0</run>
+      <description>Автомобиль Haval Jolion, I Рестайлинг 2, Оптимум, 1.5 AMT (143 л.с.), 2026 г., черный</description>
+      <images>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFE04A4TA502489/0/full.webp?v=9a8ea4a9ca8c</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFE04A4TA502489/1/full.webp?v=5238c2f1abc6</image>
+      </images>
+    </car>
+    <car>
+      <unique_id>XZGFE04A5TA502744</unique_id>
+      <url>https://haval-ulyanovsk.ru/cars/haval-jolion-i-facelift-2-15-amt-150-hp-4wd-premium-magmatic-red-2026/</url>
+      <mark_id>Haval</mark_id>
+      <folder_id>Jolion, I Рестайлинг 2</folder_id>
+      <year>2026</year>
+      <vin>XZGFE04A5TA502744</vin>
+      <price>2820510</price>
+      <sale_price>2419500</sale_price>
+      <currency>RUR</currency>
+      <owners_number>Не было владельцев</owners_number>
+      <max_benefit>401010</max_benefit>
+      <color>красный</color>
+      <availability>В наличии</availability>
+      <run>0</run>
+      <description>Автомобиль Haval Jolion, I Рестайлинг 2, Премиум, 1.5 AMT (150 л.с.) 4WD, 2026 г., красный</description>
+      <images>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFE04A5TA502744/0/full.webp?v=28330fd6be90</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFE04A5TA502744/1/full.webp?v=54c06d92ba83</image>
+      </images>
+    </car>
+    <car>
+      <unique_id>XZGFE04A5TA586550</unique_id>
+      <url>https://haval-ulyanovsk.ru/cars/haval-jolion-i-facelift-2-15-amt-150-hp-4wd-premium-noble-agate-2026/</url>
+      <mark_id>Haval</mark_id>
+      <folder_id>Jolion, I Рестайлинг 2</folder_id>
+      <year>2026</year>
+      <vin>XZGFE04A5TA586550</vin>
+      <price>2820510</price>
+      <sale_price>2419500</sale_price>
+      <currency>RUR</currency>
+      <owners_number>Не было владельцев</owners_number>
+      <max_benefit>401010</max_benefit>
+      <color>белый</color>
+      <availability>В наличии</availability>
+      <run>0</run>
+      <description>Автомобиль Haval Jolion, I Рестайлинг 2, Премиум, 1.5 AMT (150 л.с.) 4WD, 2026 г., белый</description>
+      <images>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFE04A5TA586550/0/full.webp?v=8cbbbf9054e9</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFE04A5TA586550/1/full.webp?v=478594d40a51</image>
+      </images>
+    </car>
+    <car>
+      <unique_id>XZGFE04A5TA596768</unique_id>
+      <url>https://haval-ulyanovsk.ru/cars/haval-jolion-i-facelift-2-15-amt-150-hp-4wd-optimum-20t-at-noble-agate-2026/</url>
+      <mark_id>Haval</mark_id>
+      <folder_id>Jolion, I Рестайлинг 2</folder_id>
+      <year>2026</year>
+      <vin>XZGFE04A5TA596768</vin>
+      <price>2622510</price>
+      <sale_price>2269000</sale_price>
+      <currency>RUR</currency>
+      <owners_number>Не было владельцев</owners_number>
+      <max_benefit>353510</max_benefit>
+      <color>белый</color>
+      <availability>В наличии</availability>
+      <run>0</run>
+      <description>Автомобиль Haval Jolion, I Рестайлинг 2, Оптимум, 1.5 AMT (150 л.с.) 4WD, 2026 г., белый</description>
+      <images>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFE04A5TA596768/0/full.webp?v=b2d49279fcb0</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFE04A5TA596768/1/full.webp?v=e4cac412b485</image>
+      </images>
+    </car>
+    <car>
       <unique_id>XZGFE04A5TA597628</unique_id>
       <url>https://haval-ulyanovsk.ru/cars/haval-jolion-i-facelift-2-15-amt-150-hp-4wd-premium-noble-agate-2026/</url>
       <mark_id>Haval</mark_id>
@@ -2604,29 +2987,87 @@
       </images>
     </car>
     <car>
-      <unique_id>XZGFE04A6TA598478</unique_id>
-      <url>https://haval-ulyanovsk.ru/cars/haval-jolion-i-facelift-2-15-amt-150-hp-4wd-optimum-20t-at-noble-agate-2026/</url>
+      <unique_id>XZGFE04A7TA500171</unique_id>
+      <url>https://haval-ulyanovsk.ru/cars/haval-jolion-i-facelift-2-15-amt-150-hp-4wd-optimum-20t-at-heavenly-topaz-2026/</url>
       <mark_id>Haval</mark_id>
       <folder_id>Jolion, I Рестайлинг 2</folder_id>
       <year>2026</year>
-      <vin>XZGFE04A6TA598478</vin>
+      <vin>XZGFE04A7TA500171</vin>
       <price>2622510</price>
       <sale_price>2269000</sale_price>
       <currency>RUR</currency>
       <owners_number>Не было владельцев</owners_number>
       <max_benefit>353510</max_benefit>
-      <color>белый</color>
+      <color>голубой</color>
       <availability>В наличии</availability>
       <run>0</run>
-      <description>Автомобиль Haval Jolion, I Рестайлинг 2, Оптимум, 1.5 AMT (150 л.с.) 4WD, 2026 г., белый</description>
+      <description>Автомобиль Haval Jolion, I Рестайлинг 2, Оптимум, 1.5 AMT (150 л.с.) 4WD, 2026 г., голубой</description>
       <images>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFE04A6TA598478/0/full.webp?v=b757dfcc56ad</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFE04A6TA598478/1/full.webp?v=ea58a8097a46</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFE04A6TA598478/2/full.webp?v=84b8cd5a86fb</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFE04A6TA598478/3/full.webp?v=13067488c388</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFE04A6TA598478/4/full.webp?v=edabc7179c07</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFE04A6TA598478/5/full.webp?v=c9fa90ff982b</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFE04A6TA598478/6/full.webp?v=d834504c759f</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFE04A7TA500171/0/full.webp?v=5940e524ff68</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFE04A7TA500171/1/full.webp?v=81362cfd0eb3</image>
+      </images>
+    </car>
+    <car>
+      <unique_id>XZGFE04A7TA504155</unique_id>
+      <url>https://haval-ulyanovsk.ru/cars/haval-jolion-i-facelift-2-15-amt-150-hp-4wd-premium-magmatic-red-2026/</url>
+      <mark_id>Haval</mark_id>
+      <folder_id>Jolion, I Рестайлинг 2</folder_id>
+      <year>2026</year>
+      <vin>XZGFE04A7TA504155</vin>
+      <price>2820510</price>
+      <sale_price>2419500</sale_price>
+      <currency>RUR</currency>
+      <owners_number>Не было владельцев</owners_number>
+      <max_benefit>401010</max_benefit>
+      <color>красный</color>
+      <availability>В наличии</availability>
+      <run>0</run>
+      <description>Автомобиль Haval Jolion, I Рестайлинг 2, Премиум, 1.5 AMT (150 л.с.) 4WD, 2026 г., красный</description>
+      <images>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFE04A7TA504155/0/full.webp?v=f367e2457287</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFE04A7TA504155/1/full.webp?v=f3b06ee32668</image>
+      </images>
+    </car>
+    <car>
+      <unique_id>XZGFE04A8TA502561</unique_id>
+      <url>https://haval-ulyanovsk.ru/cars/haval-jolion-i-facelift-2-15-amt-143-hp-optimum-20t-at-galactic-black-2026/</url>
+      <mark_id>Haval</mark_id>
+      <folder_id>Jolion, I Рестайлинг 2</folder_id>
+      <year>2026</year>
+      <vin>XZGFE04A8TA502561</vin>
+      <price>2474010</price>
+      <sale_price>2175500</sale_price>
+      <currency>RUR</currency>
+      <owners_number>Не было владельцев</owners_number>
+      <max_benefit>298510</max_benefit>
+      <color>черный</color>
+      <availability>В наличии</availability>
+      <run>0</run>
+      <description>Автомобиль Haval Jolion, I Рестайлинг 2, Оптимум, 1.5 AMT (143 л.с.), 2026 г., черный</description>
+      <images>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFE04A8TA502561/0/full.webp?v=215cd551056c</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFE04A8TA502561/1/full.webp?v=770a424abf3a</image>
+      </images>
+    </car>
+    <car>
+      <unique_id>XZGFE04A9TA502679</unique_id>
+      <url>https://haval-ulyanovsk.ru/cars/haval-jolion-i-facelift-2-15-amt-150-hp-4wd-premium-galactic-black-2026/</url>
+      <mark_id>Haval</mark_id>
+      <folder_id>Jolion, I Рестайлинг 2</folder_id>
+      <year>2026</year>
+      <vin>XZGFE04A9TA502679</vin>
+      <price>2820510</price>
+      <sale_price>2419500</sale_price>
+      <currency>RUR</currency>
+      <owners_number>Не было владельцев</owners_number>
+      <max_benefit>401010</max_benefit>
+      <color>черный</color>
+      <availability>В наличии</availability>
+      <run>0</run>
+      <description>Автомобиль Haval Jolion, I Рестайлинг 2, Премиум, 1.5 AMT (150 л.с.) 4WD, 2026 г., черный</description>
+      <images>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFE04A9TA502679/0/full.webp?v=08b2ab72d10e</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFE04A9TA502679/1/full.webp?v=0a0486711f89</image>
       </images>
     </car>
     <car>
@@ -2693,28 +3134,45 @@
       </images>
     </car>
     <car>
-      <unique_id>XZGFE04AXTA583045</unique_id>
-      <url>https://haval-ulyanovsk.ru/cars/haval-jolion-i-facelift-2-15-amt-150-hp-4wd-optimum-20t-at-galactic-black-2026/</url>
+      <unique_id>XZGFE04AXTA506725</unique_id>
+      <url>https://haval-ulyanovsk.ru/cars/haval-jolion-i-facelift-2-15-amt-150-hp-4wd-techno-plus-galactic-black-2026/</url>
       <mark_id>Haval</mark_id>
       <folder_id>Jolion, I Рестайлинг 2</folder_id>
       <year>2026</year>
-      <vin>XZGFE04AXTA583045</vin>
-      <price>2622510</price>
-      <sale_price>2269000</sale_price>
+      <vin>XZGFE04AXTA506725</vin>
+      <price>2919510</price>
+      <sale_price>2618500</sale_price>
       <currency>RUR</currency>
       <owners_number>Не было владельцев</owners_number>
-      <max_benefit>353510</max_benefit>
+      <max_benefit>301010</max_benefit>
       <color>черный</color>
       <availability>В наличии</availability>
       <run>0</run>
-      <description>Автомобиль Haval Jolion, I Рестайлинг 2, Оптимум, 1.5 AMT (150 л.с.) 4WD, 2026 г., черный</description>
+      <description>Автомобиль Haval Jolion, I Рестайлинг 2, Техно+, 1.5 AMT (150 л.с.) 4WD, 2026 г., черный</description>
       <images>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFE04AXTA583045/0/full.webp?v=d0ca1c903b98</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFE04AXTA583045/1/full.webp?v=dd13c3e2dd34</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFE04AXTA583045/2/full.webp?v=2ce382c1e7ee</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFE04AXTA583045/3/full.webp?v=f1e675d76971</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFE04AXTA583045/4/full.webp?v=117e732dea00</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFE04AXTA583045/5/full.webp?v=06672ff2fbb0</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFE04AXTA506725/0/full.webp?v=a414771b2321</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFE04AXTA506725/1/full.webp?v=5f8ba9759ba0</image>
+      </images>
+    </car>
+    <car>
+      <unique_id>XZGFE04AXTA593753</unique_id>
+      <url>https://haval-ulyanovsk.ru/cars/haval-jolion-i-facelift-2-15-amt-150-hp-4wd-premium-smoky-pearls-2026/</url>
+      <mark_id>Haval</mark_id>
+      <folder_id>Jolion, I Рестайлинг 2</folder_id>
+      <year>2026</year>
+      <vin>XZGFE04AXTA593753</vin>
+      <price>2820510</price>
+      <sale_price>2419500</sale_price>
+      <currency>RUR</currency>
+      <owners_number>Не было владельцев</owners_number>
+      <max_benefit>401010</max_benefit>
+      <color>серый</color>
+      <availability>В наличии</availability>
+      <run>0</run>
+      <description>Автомобиль Haval Jolion, I Рестайлинг 2, Премиум, 1.5 AMT (150 л.с.) 4WD, 2026 г., серый</description>
+      <images>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFE04AXTA593753/0/full.webp?v=0402ef0a522f</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFE04AXTA593753/1/full.webp?v=025a6af643b5</image>
       </images>
     </car>
     <car>
@@ -2770,6 +3228,27 @@
       </images>
     </car>
     <car>
+      <unique_id>XZGFE04AXTA598418</unique_id>
+      <url>https://haval-ulyanovsk.ru/cars/haval-jolion-i-facelift-2-15-amt-150-hp-4wd-optimum-20t-at-noble-agate-2026/</url>
+      <mark_id>Haval</mark_id>
+      <folder_id>Jolion, I Рестайлинг 2</folder_id>
+      <year>2026</year>
+      <vin>XZGFE04AXTA598418</vin>
+      <price>2622510</price>
+      <sale_price>2269000</sale_price>
+      <currency>RUR</currency>
+      <owners_number>Не было владельцев</owners_number>
+      <max_benefit>353510</max_benefit>
+      <color>белый</color>
+      <availability>В наличии</availability>
+      <run>0</run>
+      <description>Автомобиль Haval Jolion, I Рестайлинг 2, Оптимум, 1.5 AMT (150 л.с.) 4WD, 2026 г., белый</description>
+      <images>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFE04AXTA598418/0/full.webp?v=e93f230830bd</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFE04AXTA598418/1/full.webp?v=bdd1dd729e6d</image>
+      </images>
+    </car>
+    <car>
       <unique_id>XZGFF05A0TA831637</unique_id>
       <url>https://haval-ulyanovsk.ru/cars/haval-h3-i-facelift-15-amt-177-hp-4wd-premium-terracotta-sapphire-2026/</url>
       <mark_id>Haval</mark_id>
@@ -2804,6 +3283,8 @@
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF05A0TA831637/15/full.webp?v=b675fcd056bc</image>
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF05A0TA831637/16/full.webp?v=ee0c1bec0b54</image>
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF05A0TA831637/17/full.webp?v=0c6d35952507</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF05A0TA831637/18/full.webp?v=704def17dbf2</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF05A0TA831637/19/full.webp?v=69c06cbafe4a</image>
       </images>
     </car>
     <car>
@@ -2841,6 +3322,8 @@
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF05A0TA831640/15/full.webp?v=97e7d4c31f5d</image>
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF05A0TA831640/16/full.webp?v=1b2701da6767</image>
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF05A0TA831640/17/full.webp?v=a67e5f71897a</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF05A0TA831640/18/full.webp?v=347fbe5fd126</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF05A0TA831640/19/full.webp?v=502f2036c741</image>
       </images>
     </car>
     <car>
@@ -2878,6 +3361,8 @@
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF05A1TA832909/15/full.webp?v=97e7d4c31f5d</image>
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF05A1TA832909/16/full.webp?v=1b2701da6767</image>
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF05A1TA832909/17/full.webp?v=a67e5f71897a</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF05A1TA832909/18/full.webp?v=347fbe5fd126</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF05A1TA832909/19/full.webp?v=502f2036c741</image>
       </images>
     </car>
     <car>
@@ -2915,6 +3400,8 @@
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF05A2TA831557/15/full.webp?v=95e4ed44a6ee</image>
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF05A2TA831557/16/full.webp?v=b19441a7618e</image>
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF05A2TA831557/17/full.webp?v=0b7460af383e</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF05A2TA831557/18/full.webp?v=803364be3fa1</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF05A2TA831557/19/full.webp?v=349c505aa633</image>
       </images>
     </car>
     <car>
@@ -2952,6 +3439,8 @@
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF05A3TA831289/15/full.webp?v=695a6b1bbf1b</image>
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF05A3TA831289/16/full.webp?v=97e7d4c31f5d</image>
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF05A3TA831289/17/full.webp?v=1b2701da6767</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF05A3TA831289/18/full.webp?v=a67e5f71897a</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF05A3TA831289/19/full.webp?v=347fbe5fd126</image>
       </images>
     </car>
     <car>
@@ -3042,6 +3531,8 @@
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF05A6TA831528/15/full.webp?v=97e7d4c31f5d</image>
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF05A6TA831528/16/full.webp?v=1b2701da6767</image>
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF05A6TA831528/17/full.webp?v=a67e5f71897a</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF05A6TA831528/18/full.webp?v=347fbe5fd126</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF05A6TA831528/19/full.webp?v=502f2036c741</image>
       </images>
     </car>
     <car>
@@ -3079,6 +3570,8 @@
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF05A6TA831559/15/full.webp?v=b19441a7618e</image>
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF05A6TA831559/16/full.webp?v=0b7460af383e</image>
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF05A6TA831559/17/full.webp?v=803364be3fa1</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF05A6TA831559/18/full.webp?v=349c505aa633</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF05A6TA831559/19/full.webp?v=77f1b4032351</image>
       </images>
     </car>
     <car>
@@ -3116,6 +3609,8 @@
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF05A6TA831562/15/full.webp?v=b19441a7618e</image>
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF05A6TA831562/16/full.webp?v=0b7460af383e</image>
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF05A6TA831562/17/full.webp?v=803364be3fa1</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF05A6TA831562/18/full.webp?v=349c505aa633</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF05A6TA831562/19/full.webp?v=77f1b4032351</image>
       </images>
     </car>
     <car>
@@ -3190,6 +3685,8 @@
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF05A7TA831554/13/full.webp?v=2fefb86aaf8f</image>
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF05A7TA831554/14/full.webp?v=229812e35423</image>
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF05A7TA831554/15/full.webp?v=509ff0ab144c</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF05A7TA831554/16/full.webp?v=798ec24ef921</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF05A7TA831554/17/full.webp?v=8ddf0110132c</image>
       </images>
     </car>
     <car>
@@ -3227,6 +3724,8 @@
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF05A8TA831238/15/full.webp?v=97e7d4c31f5d</image>
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF05A8TA831238/16/full.webp?v=1b2701da6767</image>
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF05A8TA831238/17/full.webp?v=a67e5f71897a</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF05A8TA831238/18/full.webp?v=347fbe5fd126</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF05A8TA831238/19/full.webp?v=502f2036c741</image>
       </images>
     </car>
     <car>
@@ -3264,6 +3763,8 @@
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF05A8TA831286/15/full.webp?v=97e7d4c31f5d</image>
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF05A8TA831286/16/full.webp?v=1b2701da6767</image>
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF05A8TA831286/17/full.webp?v=a67e5f71897a</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF05A8TA831286/18/full.webp?v=347fbe5fd126</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF05A8TA831286/19/full.webp?v=502f2036c741</image>
       </images>
     </car>
     <car>
@@ -3301,6 +3802,8 @@
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF05A9TA831278/15/full.webp?v=97e7d4c31f5d</image>
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF05A9TA831278/16/full.webp?v=1b2701da6767</image>
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF05A9TA831278/17/full.webp?v=a67e5f71897a</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF05A9TA831278/18/full.webp?v=347fbe5fd126</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF05A9TA831278/19/full.webp?v=502f2036c741</image>
       </images>
     </car>
     <car>
@@ -3336,47 +3839,101 @@
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF05AXTA831600/13/full.webp?v=2fefb86aaf8f</image>
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF05AXTA831600/14/full.webp?v=229812e35423</image>
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF05AXTA831600/15/full.webp?v=bc48c1a135fe</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF05AXTA831600/16/full.webp?v=509ff0ab144c</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF05AXTA831600/17/full.webp?v=798ec24ef921</image>
       </images>
     </car>
     <car>
-      <unique_id>XZGFF06A1TA944608</unique_id>
-      <url>https://haval-ulyanovsk.ru/cars/haval-dargo-i-facelift-20-amt-200-hp-4wd-premium-galactic-black-2026/</url>
+      <unique_id>XZGFF06A2TA320610</unique_id>
+      <url>https://haval-ulyanovsk.ru/cars/haval-f7-ii-20-amt-200-hp-4wd-optimum-20t-at-2026-smoky-pearls-2026/</url>
       <mark_id>Haval</mark_id>
-      <folder_id>Dargo, I Рестайлинг</folder_id>
+      <folder_id>F7, II</folder_id>
       <year>2026</year>
-      <vin>XZGFF06A1TA944608</vin>
-      <price>3662010</price>
-      <sale_price>3286500</sale_price>
+      <vin>XZGFF06A2TA320610</vin>
+      <price>3365010</price>
+      <sale_price>3057500</sale_price>
       <currency>RUR</currency>
       <owners_number>Не было владельцев</owners_number>
-      <max_benefit>375510</max_benefit>
+      <max_benefit>307510</max_benefit>
+      <color>серый</color>
+      <availability>В наличии</availability>
+      <run>0</run>
+      <description>Автомобиль Haval F7, II, Оптимум (2026), 2.0 AMT (200 л.с.) 4WD, 2026 г., серый</description>
+      <images>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF06A2TA320610/0/full.webp?v=5edc0111ef43</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF06A2TA320610/1/full.webp?v=c496d64d6ba9</image>
+      </images>
+    </car>
+    <car>
+      <unique_id>XZGFF06A2TA321983</unique_id>
+      <url>https://haval-ulyanovsk.ru/cars/haval-f7-ii-20-amt-200-hp-4wd-optimum-20t-at-2026-galactic-black-2026/</url>
+      <mark_id>Haval</mark_id>
+      <folder_id>F7, II</folder_id>
+      <year>2026</year>
+      <vin>XZGFF06A2TA321983</vin>
+      <price>3365010</price>
+      <sale_price>3057500</sale_price>
+      <currency>RUR</currency>
+      <owners_number>Не было владельцев</owners_number>
+      <max_benefit>307510</max_benefit>
       <color>черный</color>
       <availability>В наличии</availability>
       <run>0</run>
-      <description>Автомобиль Haval Dargo, I Рестайлинг, Премиум, 2.0 AMT (200 л.с.) 4WD, 2026 г., черный</description>
+      <description>Автомобиль Haval F7, II, Оптимум (2026), 2.0 AMT (200 л.с.) 4WD, 2026 г., черный</description>
       <images>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF06A1TA944608/0/full.webp?v=4527d5e1dc1e</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF06A1TA944608/1/full.webp?v=9b7cd07a338b</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF06A1TA944608/2/full.webp?v=f732b02cb889</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF06A1TA944608/3/full.webp?v=d426ed5736a0</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF06A1TA944608/4/full.webp?v=8e5ad26a0d21</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF06A1TA944608/5/full.webp?v=14ccb2e3c960</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF06A1TA944608/6/full.webp?v=751d99b08c05</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF06A1TA944608/7/full.webp?v=035fc3d2872d</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF06A1TA944608/8/full.webp?v=222d24f49478</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF06A1TA944608/9/full.webp?v=4430cded2f1a</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF06A1TA944608/10/full.webp?v=6b3ced39dbaf</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF06A1TA944608/11/full.webp?v=e4093292fa0a</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF06A1TA944608/12/full.webp?v=68e7e478b61f</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF06A2TA321983/0/full.webp?v=ebc1e76cba84</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF06A2TA321983/1/full.webp?v=144217777fb9</image>
       </images>
     </car>
     <car>
-      <unique_id>XZGFF06A2TA315813</unique_id>
+      <unique_id>XZGFF06A2TA322051</unique_id>
+      <url>https://haval-ulyanovsk.ru/cars/haval-f7-ii-20-amt-200-hp-4wd-optimum-20t-at-2026-smoky-pearls-2026/</url>
+      <mark_id>Haval</mark_id>
+      <folder_id>F7, II</folder_id>
+      <year>2026</year>
+      <vin>XZGFF06A2TA322051</vin>
+      <price>3365010</price>
+      <sale_price>3057500</sale_price>
+      <currency>RUR</currency>
+      <owners_number>Не было владельцев</owners_number>
+      <max_benefit>307510</max_benefit>
+      <color>серый</color>
+      <availability>В наличии</availability>
+      <run>0</run>
+      <description>Автомобиль Haval F7, II, Оптимум (2026), 2.0 AMT (200 л.с.) 4WD, 2026 г., серый</description>
+      <images>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF06A2TA322051/0/full.webp?v=79e0c2957298</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF06A2TA322051/1/full.webp?v=5e7fb6ffbb39</image>
+      </images>
+    </car>
+    <car>
+      <unique_id>XZGFF06A3TA321992</unique_id>
+      <url>https://haval-ulyanovsk.ru/cars/haval-f7-ii-20-amt-200-hp-4wd-optimum-20t-at-2026-galactic-black-2026/</url>
+      <mark_id>Haval</mark_id>
+      <folder_id>F7, II</folder_id>
+      <year>2026</year>
+      <vin>XZGFF06A3TA321992</vin>
+      <price>3365010</price>
+      <sale_price>3057500</sale_price>
+      <currency>RUR</currency>
+      <owners_number>Не было владельцев</owners_number>
+      <max_benefit>307510</max_benefit>
+      <color>черный</color>
+      <availability>В наличии</availability>
+      <run>0</run>
+      <description>Автомобиль Haval F7, II, Оптимум (2026), 2.0 AMT (200 л.с.) 4WD, 2026 г., черный</description>
+      <images>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF06A3TA321992/0/full.webp?v=ebc1e76cba84</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF06A3TA321992/1/full.webp?v=144217777fb9</image>
+      </images>
+    </car>
+    <car>
+      <unique_id>XZGFF06A4TA320981</unique_id>
       <url>https://haval-ulyanovsk.ru/cars/haval-f7-ii-20-amt-200-hp-4wd-premium-2026-smoky-pearls-2026/</url>
       <mark_id>Haval</mark_id>
       <folder_id>F7, II</folder_id>
       <year>2026</year>
-      <vin>XZGFF06A2TA315813</vin>
+      <vin>XZGFF06A4TA320981</vin>
       <price>3563010</price>
       <sale_price>3262500</sale_price>
       <currency>RUR</currency>
@@ -3387,42 +3944,8 @@
       <run>0</run>
       <description>Автомобиль Haval F7, II, Премиум (2026), 2.0 AMT (200 л.с.) 4WD, 2026 г., серый</description>
       <images>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF06A2TA315813/0/full.webp?v=88a2e4492799</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF06A2TA315813/1/full.webp?v=ea181eaf1f4a</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF06A2TA315813/2/full.webp?v=b099352c37dc</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF06A2TA315813/3/full.webp?v=89f500245098</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF06A2TA315813/4/full.webp?v=23de6cf97120</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF06A2TA315813/5/full.webp?v=768200a1dbc6</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF06A2TA315813/6/full.webp?v=f9023efa9df4</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF06A2TA315813/7/full.webp?v=67ef970bafd4</image>
-      </images>
-    </car>
-    <car>
-      <unique_id>XZGFF06A4TA320317</unique_id>
-      <url>https://haval-ulyanovsk.ru/cars/haval-f7-ii-20-amt-200-hp-4wd-techno--plus-2026-noble-agate-2026/</url>
-      <mark_id>Haval</mark_id>
-      <folder_id>F7, II</folder_id>
-      <year>2026</year>
-      <vin>XZGFF06A4TA320317</vin>
-      <price>3761010</price>
-      <sale_price>3448500</sale_price>
-      <currency>RUR</currency>
-      <owners_number>Не было владельцев</owners_number>
-      <max_benefit>312510</max_benefit>
-      <color>белый</color>
-      <availability>В наличии</availability>
-      <run>0</run>
-      <description>Автомобиль Haval F7, II, Техно + (2026), 2.0 AMT (200 л.с.) 4WD, 2026 г., белый</description>
-      <images>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF06A4TA320317/0/full.webp?v=b78720f23e30</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF06A4TA320317/1/full.webp?v=65067b6edf32</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF06A4TA320317/2/full.webp?v=241764b15f2c</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF06A4TA320317/3/full.webp?v=834e4da6f86f</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF06A4TA320317/4/full.webp?v=cd0d52a8b07e</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF06A4TA320317/5/full.webp?v=742377d1482a</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF06A4TA320317/6/full.webp?v=bb5688a04086</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF06A4TA320317/7/full.webp?v=1c7f5430ca08</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF06A4TA320317/8/full.webp?v=d0ac78e03255</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF06A4TA320981/0/full.webp?v=e1e269b71915</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF06A4TA320981/1/full.webp?v=4947b8e4f0e7</image>
       </images>
     </car>
     <car>
@@ -3459,67 +3982,45 @@
       </images>
     </car>
     <car>
-      <unique_id>XZGFF06A5TA944420</unique_id>
-      <url>https://haval-ulyanovsk.ru/cars/haval-dargo-i-facelift-20-amt-200-hp-4wd-premium-graphite-quartz-2026/</url>
-      <mark_id>Haval</mark_id>
-      <folder_id>Dargo, I Рестайлинг</folder_id>
-      <year>2026</year>
-      <vin>XZGFF06A5TA944420</vin>
-      <price>3662010</price>
-      <sale_price>3286500</sale_price>
-      <currency>RUR</currency>
-      <owners_number>Не было владельцев</owners_number>
-      <max_benefit>375510</max_benefit>
-      <color>серый</color>
-      <availability>В наличии</availability>
-      <run>0</run>
-      <description>Автомобиль Haval Dargo, I Рестайлинг, Премиум, 2.0 AMT (200 л.с.) 4WD, 2026 г., серый</description>
-      <images>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF06A5TA944420/0/full.webp?v=94255464aade</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF06A5TA944420/1/full.webp?v=8b6a7ab8377a</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF06A5TA944420/2/full.webp?v=ab08206e4bec</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF06A5TA944420/3/full.webp?v=e337ddb10c19</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF06A5TA944420/4/full.webp?v=223b89716041</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF06A5TA944420/5/full.webp?v=017a001d29b2</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF06A5TA944420/6/full.webp?v=5c1e41757750</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF06A5TA944420/7/full.webp?v=42f1f107691d</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF06A5TA944420/8/full.webp?v=da43b77f8b1b</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF06A5TA944420/9/full.webp?v=98174110d768</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF06A5TA944420/10/full.webp?v=faaa46fee45b</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF06A5TA944420/11/full.webp?v=e45365ca5317</image>
-      </images>
-    </car>
-    <car>
-      <unique_id>XZGFF06A7TA320389</unique_id>
-      <url>https://haval-ulyanovsk.ru/cars/haval-f7-ii-20-amt-200-hp-4wd-techno--plus-2026-oceanic-lapis-lazuli-2026/</url>
+      <unique_id>XZGFF06A7TA321865</unique_id>
+      <url>https://haval-ulyanovsk.ru/cars/haval-f7-ii-20-amt-200-hp-4wd-techno--plus-2026-galactic-black-2026/</url>
       <mark_id>Haval</mark_id>
       <folder_id>F7, II</folder_id>
       <year>2026</year>
-      <vin>XZGFF06A7TA320389</vin>
+      <vin>XZGFF06A7TA321865</vin>
       <price>3761010</price>
       <sale_price>3448500</sale_price>
       <currency>RUR</currency>
       <owners_number>Не было владельцев</owners_number>
       <max_benefit>312510</max_benefit>
-      <color>синий</color>
+      <color>черный</color>
       <availability>В наличии</availability>
       <run>0</run>
-      <description>Автомобиль Haval F7, II, Техно + (2026), 2.0 AMT (200 л.с.) 4WD, 2026 г., синий</description>
+      <description>Автомобиль Haval F7, II, Техно + (2026), 2.0 AMT (200 л.с.) 4WD, 2026 г., черный</description>
       <images>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF06A7TA320389/0/full.webp?v=82b75abdd742</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF06A7TA320389/1/full.webp?v=63aeadd7b2ce</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF06A7TA320389/2/full.webp?v=70943b40942b</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF06A7TA320389/3/full.webp?v=b213ba1a9650</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF06A7TA320389/4/full.webp?v=9066876b04c2</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF06A7TA320389/5/full.webp?v=bb2f2c0ceb77</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF06A7TA320389/6/full.webp?v=1727892f93f9</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF06A7TA320389/7/full.webp?v=b2e3d67f2220</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF06A7TA320389/8/full.webp?v=45036930b737</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF06A7TA320389/9/full.webp?v=6f0d0bac8e19</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF06A7TA320389/10/full.webp?v=87a0b4f5ec31</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF06A7TA320389/11/full.webp?v=f4f64bc033aa</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF06A7TA320389/12/full.webp?v=5aa03a40adc7</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF06A7TA320389/13/full.webp?v=f71c1f116d63</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF06A7TA321865/0/full.webp?v=05d0c38b6740</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF06A7TA321865/1/full.webp?v=c5789acf9868</image>
+      </images>
+    </car>
+    <car>
+      <unique_id>XZGFF06A8TA320529</unique_id>
+      <url>https://haval-ulyanovsk.ru/cars/haval-f7-ii-20-amt-200-hp-4wd-optimum-20t-at-2026-galactic-black-2026/</url>
+      <mark_id>Haval</mark_id>
+      <folder_id>F7, II</folder_id>
+      <year>2026</year>
+      <vin>XZGFF06A8TA320529</vin>
+      <price>3365010</price>
+      <sale_price>3057500</sale_price>
+      <currency>RUR</currency>
+      <owners_number>Не было владельцев</owners_number>
+      <max_benefit>307510</max_benefit>
+      <color>черный</color>
+      <availability>В наличии</availability>
+      <run>0</run>
+      <description>Автомобиль Haval F7, II, Оптимум (2026), 2.0 AMT (200 л.с.) 4WD, 2026 г., черный</description>
+      <images>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF06A8TA320529/0/full.webp?v=4f59514987fa</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF06A8TA320529/1/full.webp?v=9a479bc8978d</image>
       </images>
     </car>
     <car>
@@ -3586,6 +4087,27 @@
       </images>
     </car>
     <car>
+      <unique_id>XZGFF06A9TA322029</unique_id>
+      <url>https://haval-ulyanovsk.ru/cars/haval-f7-ii-20-amt-200-hp-4wd-optimum-20t-at-2026-smoky-pearls-2026/</url>
+      <mark_id>Haval</mark_id>
+      <folder_id>F7, II</folder_id>
+      <year>2026</year>
+      <vin>XZGFF06A9TA322029</vin>
+      <price>3365010</price>
+      <sale_price>3057500</sale_price>
+      <currency>RUR</currency>
+      <owners_number>Не было владельцев</owners_number>
+      <max_benefit>307510</max_benefit>
+      <color>серый</color>
+      <availability>В наличии</availability>
+      <run>0</run>
+      <description>Автомобиль Haval F7, II, Оптимум (2026), 2.0 AMT (200 л.с.) 4WD, 2026 г., серый</description>
+      <images>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF06A9TA322029/0/full.webp?v=f1372550180b</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF06A9TA322029/1/full.webp?v=ed1e5f5fa13c</image>
+      </images>
+    </car>
+    <car>
       <unique_id>XZGFF06A9TA944453</unique_id>
       <url>https://haval-ulyanovsk.ru/cars/haval-dargo-i-facelift-20-amt-200-hp-4wd-techno--plus-white-2026/</url>
       <mark_id>Haval</mark_id>
@@ -3606,34 +4128,6 @@
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF06A9TA944453/1/full.webp?v=2f8d38f3d80a</image>
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF06A9TA944453/2/full.webp?v=f005f3778d27</image>
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF06A9TA944453/3/full.webp?v=1af232905af1</image>
-      </images>
-    </car>
-    <car>
-      <unique_id>XZGFF06AXTA321357</unique_id>
-      <url>https://haval-ulyanovsk.ru/cars/haval-f7-ii-20-amt-200-hp-4wd-premium-2026-oceanic-lapis-lazuli-2026/</url>
-      <mark_id>Haval</mark_id>
-      <folder_id>F7, II</folder_id>
-      <year>2026</year>
-      <vin>XZGFF06AXTA321357</vin>
-      <price>3563010</price>
-      <sale_price>3262500</sale_price>
-      <currency>RUR</currency>
-      <owners_number>Не было владельцев</owners_number>
-      <max_benefit>300510</max_benefit>
-      <color>синий</color>
-      <availability>В наличии</availability>
-      <run>0</run>
-      <description>Автомобиль Haval F7, II, Премиум (2026), 2.0 AMT (200 л.с.) 4WD, 2026 г., синий</description>
-      <images>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF06AXTA321357/0/full.webp?v=b8829adcbe30</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF06AXTA321357/1/full.webp?v=6520f9a3765d</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF06AXTA321357/2/full.webp?v=80319442bd91</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF06AXTA321357/3/full.webp?v=4cfce1fc22c9</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF06AXTA321357/4/full.webp?v=f4e98ba060ba</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF06AXTA321357/5/full.webp?v=43e31bbf8999</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF06AXTA321357/6/full.webp?v=652e0986ccc1</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF06AXTA321357/7/full.webp?v=57969937e236</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF06AXTA321357/8/full.webp?v=0993d63574ea</image>
       </images>
     </car>
     <car>
@@ -3721,6 +4215,8 @@
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF07A0TA713133/11/full.webp?v=1891dc94761a</image>
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF07A0TA713133/12/full.webp?v=99da3faa1569</image>
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF07A0TA713133/13/full.webp?v=5700c519289c</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF07A0TA713133/14/full.webp?v=eaf5baf2a206</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF07A0TA713133/15/full.webp?v=f66223fb28e6</image>
       </images>
     </car>
     <car>
@@ -3794,6 +4290,27 @@
       </images>
     </car>
     <car>
+      <unique_id>XZGFF07A4TA611561</unique_id>
+      <url>https://haval-ulyanovsk.ru/cars/haval-f7x-ii-20-amt-231-hp-4wd-techno--plus-galactic-black-2026/</url>
+      <mark_id>Haval</mark_id>
+      <folder_id>F7x, II</folder_id>
+      <year>2026</year>
+      <vin>XZGFF07A4TA611561</vin>
+      <price>3959010</price>
+      <sale_price>3598500</sale_price>
+      <currency>RUR</currency>
+      <owners_number>Не было владельцев</owners_number>
+      <max_benefit>360510</max_benefit>
+      <color>черный</color>
+      <availability>В наличии</availability>
+      <run>0</run>
+      <description>Автомобиль Haval F7x, II, Техно +, 2.0 AMT (231 л.с.) 4WD, 2026 г., черный</description>
+      <images>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF07A4TA611561/0/full.webp?v=cb5edf81094a</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF07A4TA611561/1/full.webp?v=b2001cb91f7f</image>
+      </images>
+    </car>
+    <car>
       <unique_id>XZGFF07A4TA712132</unique_id>
       <url>https://haval-ulyanovsk.ru/cars/haval-h7-i-20-amt-231-hp-4wd-premium-galactic-black-2026/</url>
       <mark_id>Haval</mark_id>
@@ -3832,29 +4349,24 @@
       </images>
     </car>
     <car>
-      <unique_id>XZGFF07A5TA611164</unique_id>
-      <url>https://haval-ulyanovsk.ru/cars/haval-f7x-ii-20-amt-231-hp-4wd-premium-galactic-black-2026/</url>
+      <unique_id>XZGFF07A5TA611360</unique_id>
+      <url>https://haval-ulyanovsk.ru/cars/haval-f7x-ii-20-amt-231-hp-4wd-techno--plus-smoky-pearls-2026/</url>
       <mark_id>Haval</mark_id>
       <folder_id>F7x, II</folder_id>
       <year>2026</year>
-      <vin>XZGFF07A5TA611164</vin>
-      <price>3761010</price>
-      <sale_price>3198500</sale_price>
+      <vin>XZGFF07A5TA611360</vin>
+      <price>3959010</price>
+      <sale_price>3598500</sale_price>
       <currency>RUR</currency>
       <owners_number>Не было владельцев</owners_number>
-      <max_benefit>562510</max_benefit>
-      <color>черный</color>
+      <max_benefit>360510</max_benefit>
+      <color>серый</color>
       <availability>В наличии</availability>
       <run>0</run>
-      <description>Автомобиль Haval F7x, II, Премиум, 2.0 AMT (231 л.с.) 4WD, 2026 г., черный</description>
+      <description>Автомобиль Haval F7x, II, Техно +, 2.0 AMT (231 л.с.) 4WD, 2026 г., серый</description>
       <images>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF07A5TA611164/0/full.webp?v=3ee007bda305</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF07A5TA611164/1/full.webp?v=cd29902e5ec7</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF07A5TA611164/2/full.webp?v=ed1c3e72354f</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF07A5TA611164/3/full.webp?v=a850e735fa6e</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF07A5TA611164/4/full.webp?v=1f2fff5eb908</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF07A5TA611164/5/full.webp?v=8a434f1d4498</image>
-        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF07A5TA611164/6/full.webp?v=b2aa50e1fb81</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF07A5TA611360/0/full.webp?v=1af751d8fe04</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF07A5TA611360/1/full.webp?v=a436a0e1eaf7</image>
       </images>
     </car>
     <car>
@@ -3888,6 +4400,8 @@
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF07A6TA713377/11/full.webp?v=6492bf7b3a5e</image>
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF07A6TA713377/12/full.webp?v=ca1dac048d28</image>
         <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF07A6TA713377/13/full.webp?v=888527f3c701</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF07A6TA713377/14/full.webp?v=ae19cfb3c5e7</image>
+        <image>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF07A6TA713377/15/full.webp?v=0aaa6f8c8bcf</image>
       </images>
     </car>
     <car>
