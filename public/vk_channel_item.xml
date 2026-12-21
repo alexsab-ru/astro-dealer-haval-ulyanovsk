@@ -393,52 +393,6 @@
     <vehicle_type>car_truck</vehicle_type>
   </item>
   <item>
-    <id>EC2EF4A53TA029319</id>
-    <link>https://haval-ulyanovsk.ru/cars/haval-m6-ii-15-mt-143-hp-optimum-20t-at-2026-gray-2026/</link>
-    <brand>Haval</brand>
-    <model>M6, II</model>
-    <year>2026</year>
-    <title>Haval M6, II Оптимум (2026) 2026</title>
-    <image_link>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/EC2EF4A53TA029319/0/full.webp?v=c5d6a3eccf5e</image_link>
-    <price>2078010 RUB</price>
-    <sale_price>1798500 RUB</sale_price>
-    <min_price>1798500 RUB</min_price>
-    <max_price>2078010 RUB</max_price>
-    <state_of_vehicle>new</state_of_vehicle>
-    <description>Автомобиль Haval M6, II, Оптимум (2026), 1.5 MT (143 л.с.), 2026 г.</description>
-    <exterior_color>Серый</exterior_color>
-    <mileage>
-      <value>0</value>
-      <unit>KM</unit>
-    </mileage>
-    <vin>EC2EF4A53TA029319</vin>
-    <availability>в наличии</availability>
-    <vehicle_type>car_truck</vehicle_type>
-  </item>
-  <item>
-    <id>EC2EF4A53TA030325</id>
-    <link>https://haval-ulyanovsk.ru/cars/haval-m6-ii-15-amt-143-hp-optimum-20t-at-2026-gray-2026/</link>
-    <brand>Haval</brand>
-    <model>M6, II</model>
-    <year>2026</year>
-    <title>Haval M6, II Оптимум (2026) 2026</title>
-    <image_link>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/EC2EF4A53TA030325/0/full.webp?v=c9b00d2f4317</image_link>
-    <price>2325510 RUB</price>
-    <sale_price>1998500 RUB</sale_price>
-    <min_price>1998500 RUB</min_price>
-    <max_price>2325510 RUB</max_price>
-    <state_of_vehicle>new</state_of_vehicle>
-    <description>Автомобиль Haval M6, II, Оптимум (2026), 1.5 AMT (143 л.с.), 2026 г.</description>
-    <exterior_color>Серый</exterior_color>
-    <mileage>
-      <value>0</value>
-      <unit>KM</unit>
-    </mileage>
-    <vin>EC2EF4A53TA030325</vin>
-    <availability>в наличии</availability>
-    <vehicle_type>car_truck</vehicle_type>
-  </item>
-  <item>
     <id>EC2EF4A53TA031457</id>
     <link>https://haval-ulyanovsk.ru/cars/haval-m6-ii-15-amt-143-hp-optimum-20t-at-2026-gray-2026/</link>
     <brand>Haval</brand>
@@ -527,29 +481,6 @@
       <unit>KM</unit>
     </mileage>
     <vin>EC2EF4A53TA035945</vin>
-    <availability>в наличии</availability>
-    <vehicle_type>car_truck</vehicle_type>
-  </item>
-  <item>
-    <id>EC2EF4A54TA033976</id>
-    <link>https://haval-ulyanovsk.ru/cars/haval-m6-ii-15-amt-143-hp-optimum-20t-at-2026-gray-2026/</link>
-    <brand>Haval</brand>
-    <model>M6, II</model>
-    <year>2026</year>
-    <title>Haval M6, II Оптимум (2026) 2026</title>
-    <image_link>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/EC2EF4A54TA033976/0/full.webp?v=67c984b0a643</image_link>
-    <price>2325510 RUB</price>
-    <sale_price>1998500 RUB</sale_price>
-    <min_price>1998500 RUB</min_price>
-    <max_price>2325510 RUB</max_price>
-    <state_of_vehicle>new</state_of_vehicle>
-    <description>Автомобиль Haval M6, II, Оптимум (2026), 1.5 AMT (143 л.с.), 2026 г.</description>
-    <exterior_color>Серый</exterior_color>
-    <mileage>
-      <value>0</value>
-      <unit>KM</unit>
-    </mileage>
-    <vin>EC2EF4A54TA033976</vin>
     <availability>в наличии</availability>
     <vehicle_type>car_truck</vehicle_type>
   </item>
@@ -715,6 +646,29 @@
     <vehicle_type>car_truck</vehicle_type>
   </item>
   <item>
+    <id>EC2EF4A57TA037102</id>
+    <link>https://haval-ulyanovsk.ru/cars/haval-m6-ii-15-mt-143-hp-optimum-20t-at-2026-gray-2026/</link>
+    <brand>Haval</brand>
+    <model>M6, II</model>
+    <year>2026</year>
+    <title>Haval M6, II Оптимум (2026) 2026</title>
+    <image_link>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/EC2EF4A57TA037102/0/full.webp?v=de745693885c</image_link>
+    <price>2078010 RUB</price>
+    <sale_price>1798500 RUB</sale_price>
+    <min_price>1798500 RUB</min_price>
+    <max_price>2078010 RUB</max_price>
+    <state_of_vehicle>new</state_of_vehicle>
+    <description>Автомобиль Haval M6, II, Оптимум (2026), 1.5 MT (143 л.с.), 2026 г.</description>
+    <exterior_color>Серый</exterior_color>
+    <mileage>
+      <value>0</value>
+      <unit>KM</unit>
+    </mileage>
+    <vin>EC2EF4A57TA037102</vin>
+    <availability>в наличии</availability>
+    <vehicle_type>car_truck</vehicle_type>
+  </item>
+  <item>
     <id>EC2EF4A58TA031633</id>
     <link>https://haval-ulyanovsk.ru/cars/haval-m6-ii-15-amt-143-hp-optimum-20t-at-2026-gray-2026/</link>
     <brand>Haval</brand>
@@ -780,29 +734,6 @@
       <unit>KM</unit>
     </mileage>
     <vin>EC2EF4A59TA020821</vin>
-    <availability>в наличии</availability>
-    <vehicle_type>car_truck</vehicle_type>
-  </item>
-  <item>
-    <id>EC2EF4A59TA029583</id>
-    <link>https://haval-ulyanovsk.ru/cars/haval-m6-ii-15-amt-143-hp-optimum-20t-at-2026-white-2026/</link>
-    <brand>Haval</brand>
-    <model>M6, II</model>
-    <year>2026</year>
-    <title>Haval M6, II Оптимум (2026) 2026</title>
-    <image_link>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/EC2EF4A59TA029583/0/full.webp?v=091cb4d2b1d3</image_link>
-    <price>2325510 RUB</price>
-    <sale_price>1998500 RUB</sale_price>
-    <min_price>1998500 RUB</min_price>
-    <max_price>2325510 RUB</max_price>
-    <state_of_vehicle>new</state_of_vehicle>
-    <description>Автомобиль Haval M6, II, Оптимум (2026), 1.5 AMT (143 л.с.), 2026 г.</description>
-    <exterior_color>Белый</exterior_color>
-    <mileage>
-      <value>0</value>
-      <unit>KM</unit>
-    </mileage>
-    <vin>EC2EF4A59TA029583</vin>
     <availability>в наличии</availability>
     <vehicle_type>car_truck</vehicle_type>
   </item>
@@ -987,29 +918,6 @@
       <unit>KM</unit>
     </mileage>
     <vin>EC2EF4A59TA034749</vin>
-    <availability>в наличии</availability>
-    <vehicle_type>car_truck</vehicle_type>
-  </item>
-  <item>
-    <id>EC2EF4A59TA036193</id>
-    <link>https://haval-ulyanovsk.ru/cars/haval-m6-ii-15-mt-143-hp-optimum-20t-at-2026-white-2026/</link>
-    <brand>Haval</brand>
-    <model>M6, II</model>
-    <year>2026</year>
-    <title>Haval M6, II Оптимум (2026) 2026</title>
-    <image_link>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/EC2EF4A59TA036193/0/full.webp?v=b9e1443e8bd4</image_link>
-    <price>2078010 RUB</price>
-    <sale_price>1798500 RUB</sale_price>
-    <min_price>1798500 RUB</min_price>
-    <max_price>2078010 RUB</max_price>
-    <state_of_vehicle>new</state_of_vehicle>
-    <description>Автомобиль Haval M6, II, Оптимум (2026), 1.5 MT (143 л.с.), 2026 г.</description>
-    <exterior_color>Белый</exterior_color>
-    <mileage>
-      <value>0</value>
-      <unit>KM</unit>
-    </mileage>
-    <vin>EC2EF4A59TA036193</vin>
     <availability>в наличии</availability>
     <vehicle_type>car_truck</vehicle_type>
   </item>
@@ -1382,29 +1290,6 @@
     <vehicle_type>car_truck</vehicle_type>
   </item>
   <item>
-    <id>XZGEE04A0TA504543</id>
-    <link>https://haval-ulyanovsk.ru/cars/haval-jolion-i-facelift-2-15-amt-143-hp-optimum-20t-at-noble-agate-2026/</link>
-    <brand>Haval</brand>
-    <model>Jolion, I Рестайлинг 2</model>
-    <year>2026</year>
-    <title>Haval Jolion, I Рестайлинг 2 Оптимум 2026</title>
-    <image_link>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEE04A0TA504543/0/full.webp?v=5260f4442cd2</image_link>
-    <price>2474010 RUB</price>
-    <sale_price>2175500 RUB</sale_price>
-    <min_price>2175500 RUB</min_price>
-    <max_price>2474010 RUB</max_price>
-    <state_of_vehicle>new</state_of_vehicle>
-    <description>Автомобиль Haval Jolion, I Рестайлинг 2, Оптимум, 1.5 AMT (143 л.с.), 2026 г.</description>
-    <exterior_color>Белый</exterior_color>
-    <mileage>
-      <value>0</value>
-      <unit>KM</unit>
-    </mileage>
-    <vin>XZGEE04A0TA504543</vin>
-    <availability>в наличии</availability>
-    <vehicle_type>car_truck</vehicle_type>
-  </item>
-  <item>
     <id>XZGEE04A0TA507622</id>
     <link>https://haval-ulyanovsk.ru/cars/haval-jolion-i-facelift-2-15-mt-143-hp-comfort-noble-agate-2026/</link>
     <brand>Haval</brand>
@@ -1612,29 +1497,6 @@
     <vehicle_type>car_truck</vehicle_type>
   </item>
   <item>
-    <id>XZGEE04A7TA501252</id>
-    <link>https://haval-ulyanovsk.ru/cars/haval-jolion-i-facelift-2-15-mt-143-hp-comfort-noble-agate-2026/</link>
-    <brand>Haval</brand>
-    <model>Jolion, I Рестайлинг 2</model>
-    <year>2026</year>
-    <title>Haval Jolion, I Рестайлинг 2 Комфорт 2026</title>
-    <image_link>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEE04A7TA501252/0/full.webp?v=cd7620da6afc</image_link>
-    <price>2078010 RUB</price>
-    <sale_price>1772500 RUB</sale_price>
-    <min_price>1772500 RUB</min_price>
-    <max_price>2078010 RUB</max_price>
-    <state_of_vehicle>new</state_of_vehicle>
-    <description>Автомобиль Haval Jolion, I Рестайлинг 2, Комфорт, 1.5 MT (143 л.с.), 2026 г.</description>
-    <exterior_color>Белый</exterior_color>
-    <mileage>
-      <value>0</value>
-      <unit>KM</unit>
-    </mileage>
-    <vin>XZGEE04A7TA501252</vin>
-    <availability>в наличии</availability>
-    <vehicle_type>car_truck</vehicle_type>
-  </item>
-  <item>
     <id>XZGEE04A7TA507245</id>
     <link>https://haval-ulyanovsk.ru/cars/haval-jolion-i-facelift-2-15-mt-143-hp-comfort-galactic-black-2026/</link>
     <brand>Haval</brand>
@@ -1727,29 +1589,6 @@
     <vehicle_type>car_truck</vehicle_type>
   </item>
   <item>
-    <id>XZGEE04A8TA591964</id>
-    <link>https://haval-ulyanovsk.ru/cars/haval-jolion-i-facelift-2-15-amt-143-hp-premium-noble-agate-2026/</link>
-    <brand>Haval</brand>
-    <model>Jolion, I Рестайлинг 2</model>
-    <year>2026</year>
-    <title>Haval Jolion, I Рестайлинг 2 Премиум 2026</title>
-    <image_link>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEE04A8TA591964/0/full.webp?v=9976999f1e6d</image_link>
-    <price>2672010 RUB</price>
-    <sale_price>2364000 RUB</sale_price>
-    <min_price>2364000 RUB</min_price>
-    <max_price>2672010 RUB</max_price>
-    <state_of_vehicle>new</state_of_vehicle>
-    <description>Автомобиль Haval Jolion, I Рестайлинг 2, Премиум, 1.5 AMT (143 л.с.), 2026 г.</description>
-    <exterior_color>Белый</exterior_color>
-    <mileage>
-      <value>0</value>
-      <unit>KM</unit>
-    </mileage>
-    <vin>XZGEE04A8TA591964</vin>
-    <availability>в наличии</availability>
-    <vehicle_type>car_truck</vehicle_type>
-  </item>
-  <item>
     <id>XZGEE04A9TA507537</id>
     <link>https://haval-ulyanovsk.ru/cars/haval-jolion-i-facelift-2-15-mt-143-hp-comfort-galactic-black-2026/</link>
     <brand>Haval</brand>
@@ -1769,29 +1608,6 @@
       <unit>KM</unit>
     </mileage>
     <vin>XZGEE04A9TA507537</vin>
-    <availability>в наличии</availability>
-    <vehicle_type>car_truck</vehicle_type>
-  </item>
-  <item>
-    <id>XZGEE04AXTA594316</id>
-    <link>https://haval-ulyanovsk.ru/cars/haval-jolion-i-facelift-2-15-mt-143-hp-comfort-noble-agate-2026/</link>
-    <brand>Haval</brand>
-    <model>Jolion, I Рестайлинг 2</model>
-    <year>2026</year>
-    <title>Haval Jolion, I Рестайлинг 2 Комфорт 2026</title>
-    <image_link>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEE04AXTA594316/0/full.webp?v=1cede448e330</image_link>
-    <price>2078010 RUB</price>
-    <sale_price>1772500 RUB</sale_price>
-    <min_price>1772500 RUB</min_price>
-    <max_price>2078010 RUB</max_price>
-    <state_of_vehicle>new</state_of_vehicle>
-    <description>Автомобиль Haval Jolion, I Рестайлинг 2, Комфорт, 1.5 MT (143 л.с.), 2026 г.</description>
-    <exterior_color>Белый</exterior_color>
-    <mileage>
-      <value>0</value>
-      <unit>KM</unit>
-    </mileage>
-    <vin>XZGEE04AXTA594316</vin>
     <availability>в наличии</availability>
     <vehicle_type>car_truck</vehicle_type>
   </item>
@@ -1999,29 +1815,6 @@
       <unit>KM</unit>
     </mileage>
     <vin>XZGEF04A3TA318332</vin>
-    <availability>в наличии</availability>
-    <vehicle_type>car_truck</vehicle_type>
-  </item>
-  <item>
-    <id>XZGEF04A3TA320839</id>
-    <link>https://haval-ulyanovsk.ru/cars/haval-f7-ii-15-amt-150-hp-premium-2026-smoky-pearls-2026/</link>
-    <brand>Haval</brand>
-    <model>F7, II</model>
-    <year>2026</year>
-    <title>Haval F7, II Премиум (2026) 2026</title>
-    <image_link>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEF04A3TA320839/0/full.webp?v=9e564b411f5e</image_link>
-    <price>3167010 RUB</price>
-    <sale_price>2812510 RUB</sale_price>
-    <min_price>2812510 RUB</min_price>
-    <max_price>3167010 RUB</max_price>
-    <state_of_vehicle>new</state_of_vehicle>
-    <description>Автомобиль Haval F7, II, Премиум (2026), 1.5 AMT (150 л.с.), 2026 г.</description>
-    <exterior_color>Серый</exterior_color>
-    <mileage>
-      <value>0</value>
-      <unit>KM</unit>
-    </mileage>
-    <vin>XZGEF04A3TA320839</vin>
     <availability>в наличии</availability>
     <vehicle_type>car_truck</vehicle_type>
   </item>
@@ -2279,52 +2072,6 @@
     <vehicle_type>car_truck</vehicle_type>
   </item>
   <item>
-    <id>XZGEF04A9TA320005</id>
-    <link>https://haval-ulyanovsk.ru/cars/haval-f7-ii-15-amt-150-hp-premium-2026-smoky-pearls-2026/</link>
-    <brand>Haval</brand>
-    <model>F7, II</model>
-    <year>2026</year>
-    <title>Haval F7, II Премиум (2026) 2026</title>
-    <image_link>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEF04A9TA320005/0/full.webp?v=f8bf592f671a</image_link>
-    <price>3167010 RUB</price>
-    <sale_price>2812510 RUB</sale_price>
-    <min_price>2812510 RUB</min_price>
-    <max_price>3167010 RUB</max_price>
-    <state_of_vehicle>new</state_of_vehicle>
-    <description>Автомобиль Haval F7, II, Премиум (2026), 1.5 AMT (150 л.с.), 2026 г.</description>
-    <exterior_color>Серый</exterior_color>
-    <mileage>
-      <value>0</value>
-      <unit>KM</unit>
-    </mileage>
-    <vin>XZGEF04A9TA320005</vin>
-    <availability>в наличии</availability>
-    <vehicle_type>car_truck</vehicle_type>
-  </item>
-  <item>
-    <id>XZGEF04AXTA321194</id>
-    <link>https://haval-ulyanovsk.ru/cars/haval-f7-ii-15-amt-150-hp-premium-2026-smoky-pearls-2026/</link>
-    <brand>Haval</brand>
-    <model>F7, II</model>
-    <year>2026</year>
-    <title>Haval F7, II Премиум (2026) 2026</title>
-    <image_link>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGEF04AXTA321194/0/full.webp?v=c9be89e11f0a</image_link>
-    <price>3167010 RUB</price>
-    <sale_price>2812510 RUB</sale_price>
-    <min_price>2812510 RUB</min_price>
-    <max_price>3167010 RUB</max_price>
-    <state_of_vehicle>new</state_of_vehicle>
-    <description>Автомобиль Haval F7, II, Премиум (2026), 1.5 AMT (150 л.с.), 2026 г.</description>
-    <exterior_color>Серый</exterior_color>
-    <mileage>
-      <value>0</value>
-      <unit>KM</unit>
-    </mileage>
-    <vin>XZGEF04AXTA321194</vin>
-    <availability>в наличии</availability>
-    <vehicle_type>car_truck</vehicle_type>
-  </item>
-  <item>
     <id>XZGFE04A0TA506751</id>
     <link>https://haval-ulyanovsk.ru/cars/haval-jolion-i-facelift-2-15-amt-150-hp-4wd-techno-plus-galactic-black-2026/</link>
     <brand>Haval</brand>
@@ -2394,52 +2141,6 @@
     <vehicle_type>car_truck</vehicle_type>
   </item>
   <item>
-    <id>XZGFE04A2TA507027</id>
-    <link>https://haval-ulyanovsk.ru/cars/haval-jolion-i-facelift-2-15-amt-150-hp-4wd-premium-noble-agate-2026/</link>
-    <brand>Haval</brand>
-    <model>Jolion, I Рестайлинг 2</model>
-    <year>2026</year>
-    <title>Haval Jolion, I Рестайлинг 2 Премиум 2026</title>
-    <image_link>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFE04A2TA507027/0/full.webp?v=35052b56b32f</image_link>
-    <price>2820510 RUB</price>
-    <sale_price>2419500 RUB</sale_price>
-    <min_price>2419500 RUB</min_price>
-    <max_price>2820510 RUB</max_price>
-    <state_of_vehicle>new</state_of_vehicle>
-    <description>Автомобиль Haval Jolion, I Рестайлинг 2, Премиум, 1.5 AMT (150 л.с.) 4WD, 2026 г.</description>
-    <exterior_color>Белый</exterior_color>
-    <mileage>
-      <value>0</value>
-      <unit>KM</unit>
-    </mileage>
-    <vin>XZGFE04A2TA507027</vin>
-    <availability>в наличии</availability>
-    <vehicle_type>car_truck</vehicle_type>
-  </item>
-  <item>
-    <id>XZGFE04A2TA587610</id>
-    <link>https://haval-ulyanovsk.ru/cars/haval-jolion-i-facelift-2-15-amt-150-hp-4wd-optimum-20t-at-galactic-black-2026/</link>
-    <brand>Haval</brand>
-    <model>Jolion, I Рестайлинг 2</model>
-    <year>2026</year>
-    <title>Haval Jolion, I Рестайлинг 2 Оптимум 2026</title>
-    <image_link>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFE04A2TA587610/0/full.webp?v=2be498325e7a</image_link>
-    <price>2622510 RUB</price>
-    <sale_price>2269000 RUB</sale_price>
-    <min_price>2269000 RUB</min_price>
-    <max_price>2622510 RUB</max_price>
-    <state_of_vehicle>new</state_of_vehicle>
-    <description>Автомобиль Haval Jolion, I Рестайлинг 2, Оптимум, 1.5 AMT (150 л.с.) 4WD, 2026 г.</description>
-    <exterior_color>Черный</exterior_color>
-    <mileage>
-      <value>0</value>
-      <unit>KM</unit>
-    </mileage>
-    <vin>XZGFE04A2TA587610</vin>
-    <availability>в наличии</availability>
-    <vehicle_type>car_truck</vehicle_type>
-  </item>
-  <item>
     <id>XZGFE04A3TA506968</id>
     <link>https://haval-ulyanovsk.ru/cars/haval-jolion-i-facelift-2-15-amt-150-hp-4wd-premium-noble-agate-2026/</link>
     <brand>Haval</brand>
@@ -2505,29 +2206,6 @@
       <unit>KM</unit>
     </mileage>
     <vin>XZGFE04A3TA597529</vin>
-    <availability>в наличии</availability>
-    <vehicle_type>car_truck</vehicle_type>
-  </item>
-  <item>
-    <id>XZGFE04A4TA502489</id>
-    <link>https://haval-ulyanovsk.ru/cars/haval-jolion-i-facelift-2-15-amt-143-hp-optimum-20t-at-galactic-black-2026/</link>
-    <brand>Haval</brand>
-    <model>Jolion, I Рестайлинг 2</model>
-    <year>2026</year>
-    <title>Haval Jolion, I Рестайлинг 2 Оптимум 2026</title>
-    <image_link>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFE04A4TA502489/0/full.webp?v=4bbde0ce2e20</image_link>
-    <price>2474010 RUB</price>
-    <sale_price>2175500 RUB</sale_price>
-    <min_price>2175500 RUB</min_price>
-    <max_price>2474010 RUB</max_price>
-    <state_of_vehicle>new</state_of_vehicle>
-    <description>Автомобиль Haval Jolion, I Рестайлинг 2, Оптимум, 1.5 AMT (143 л.с.), 2026 г.</description>
-    <exterior_color>Черный</exterior_color>
-    <mileage>
-      <value>0</value>
-      <unit>KM</unit>
-    </mileage>
-    <vin>XZGFE04A4TA502489</vin>
     <availability>в наличии</availability>
     <vehicle_type>car_truck</vehicle_type>
   </item>
@@ -2647,29 +2325,6 @@
     <vehicle_type>car_truck</vehicle_type>
   </item>
   <item>
-    <id>XZGFE04A6TA506656</id>
-    <link>https://haval-ulyanovsk.ru/cars/haval-jolion-i-facelift-2-15-amt-150-hp-4wd-optimum-20t-at-smoky-pearls-2026/</link>
-    <brand>Haval</brand>
-    <model>Jolion, I Рестайлинг 2</model>
-    <year>2026</year>
-    <title>Haval Jolion, I Рестайлинг 2 Оптимум 2026</title>
-    <image_link>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFE04A6TA506656/0/full.webp?v=f07542e3ae29</image_link>
-    <price>2622510 RUB</price>
-    <sale_price>2269000 RUB</sale_price>
-    <min_price>2269000 RUB</min_price>
-    <max_price>2622510 RUB</max_price>
-    <state_of_vehicle>new</state_of_vehicle>
-    <description>Автомобиль Haval Jolion, I Рестайлинг 2, Оптимум, 1.5 AMT (150 л.с.) 4WD, 2026 г.</description>
-    <exterior_color>Серый</exterior_color>
-    <mileage>
-      <value>0</value>
-      <unit>KM</unit>
-    </mileage>
-    <vin>XZGFE04A6TA506656</vin>
-    <availability>в наличии</availability>
-    <vehicle_type>car_truck</vehicle_type>
-  </item>
-  <item>
     <id>XZGFE04A6TA507709</id>
     <link>https://haval-ulyanovsk.ru/cars/haval-jolion-i-facelift-2-15-amt-150-hp-4wd-optimum-20t-at-smoky-pearls-2026/</link>
     <brand>Haval</brand>
@@ -2689,75 +2344,6 @@
       <unit>KM</unit>
     </mileage>
     <vin>XZGFE04A6TA507709</vin>
-    <availability>в наличии</availability>
-    <vehicle_type>car_truck</vehicle_type>
-  </item>
-  <item>
-    <id>XZGFE04A6TA594964</id>
-    <link>https://haval-ulyanovsk.ru/cars/haval-jolion-i-facelift-2-15-amt-150-hp-4wd-premium-heavenly-topaz-2026/</link>
-    <brand>Haval</brand>
-    <model>Jolion, I Рестайлинг 2</model>
-    <year>2026</year>
-    <title>Haval Jolion, I Рестайлинг 2 Премиум 2026</title>
-    <image_link>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFE04A6TA594964/0/full.webp?v=421104c3f956</image_link>
-    <price>2820510 RUB</price>
-    <sale_price>2419500 RUB</sale_price>
-    <min_price>2419500 RUB</min_price>
-    <max_price>2820510 RUB</max_price>
-    <state_of_vehicle>new</state_of_vehicle>
-    <description>Автомобиль Haval Jolion, I Рестайлинг 2, Премиум, 1.5 AMT (150 л.с.) 4WD, 2026 г.</description>
-    <exterior_color>Голубой</exterior_color>
-    <mileage>
-      <value>0</value>
-      <unit>KM</unit>
-    </mileage>
-    <vin>XZGFE04A6TA594964</vin>
-    <availability>в наличии</availability>
-    <vehicle_type>car_truck</vehicle_type>
-  </item>
-  <item>
-    <id>XZGFE04A7TA501515</id>
-    <link>https://haval-ulyanovsk.ru/cars/haval-jolion-i-facelift-2-15-amt-150-hp-4wd-premium-noble-agate-2026/</link>
-    <brand>Haval</brand>
-    <model>Jolion, I Рестайлинг 2</model>
-    <year>2026</year>
-    <title>Haval Jolion, I Рестайлинг 2 Премиум 2026</title>
-    <image_link>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFE04A7TA501515/0/full.webp?v=89cd273efb7b</image_link>
-    <price>2820510 RUB</price>
-    <sale_price>2419500 RUB</sale_price>
-    <min_price>2419500 RUB</min_price>
-    <max_price>2820510 RUB</max_price>
-    <state_of_vehicle>new</state_of_vehicle>
-    <description>Автомобиль Haval Jolion, I Рестайлинг 2, Премиум, 1.5 AMT (150 л.с.) 4WD, 2026 г.</description>
-    <exterior_color>Белый</exterior_color>
-    <mileage>
-      <value>0</value>
-      <unit>KM</unit>
-    </mileage>
-    <vin>XZGFE04A7TA501515</vin>
-    <availability>в наличии</availability>
-    <vehicle_type>car_truck</vehicle_type>
-  </item>
-  <item>
-    <id>XZGFE04A7TA503930</id>
-    <link>https://haval-ulyanovsk.ru/cars/haval-jolion-i-facelift-2-15-amt-150-hp-4wd-premium-smoky-pearls-2026/</link>
-    <brand>Haval</brand>
-    <model>Jolion, I Рестайлинг 2</model>
-    <year>2026</year>
-    <title>Haval Jolion, I Рестайлинг 2 Премиум 2026</title>
-    <image_link>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFE04A7TA503930/0/full.webp?v=6702f59ec98a</image_link>
-    <price>2820510 RUB</price>
-    <sale_price>2419500 RUB</sale_price>
-    <min_price>2419500 RUB</min_price>
-    <max_price>2820510 RUB</max_price>
-    <state_of_vehicle>new</state_of_vehicle>
-    <description>Автомобиль Haval Jolion, I Рестайлинг 2, Премиум, 1.5 AMT (150 л.с.) 4WD, 2026 г.</description>
-    <exterior_color>Серый</exterior_color>
-    <mileage>
-      <value>0</value>
-      <unit>KM</unit>
-    </mileage>
-    <vin>XZGFE04A7TA503930</vin>
     <availability>в наличии</availability>
     <vehicle_type>car_truck</vehicle_type>
   </item>
@@ -2854,6 +2440,29 @@
     <vehicle_type>car_truck</vehicle_type>
   </item>
   <item>
+    <id>XZGFE04A9TA510796</id>
+    <link>https://haval-ulyanovsk.ru/cars/haval-jolion-i-facelift-2-15-amt-150-hp-4wd-techno-plus-magmatic-red-2026/</link>
+    <brand>Haval</brand>
+    <model>Jolion, I Рестайлинг 2</model>
+    <year>2026</year>
+    <title>Haval Jolion, I Рестайлинг 2 Техно+ 2026</title>
+    <image_link>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFE04A9TA510796/0/full.webp?v=72d8568bae3f</image_link>
+    <price>2919510 RUB</price>
+    <sale_price>2618500 RUB</sale_price>
+    <min_price>2618500 RUB</min_price>
+    <max_price>2919510 RUB</max_price>
+    <state_of_vehicle>new</state_of_vehicle>
+    <description>Автомобиль Haval Jolion, I Рестайлинг 2, Техно+, 1.5 AMT (150 л.с.) 4WD, 2026 г.</description>
+    <exterior_color>Красный</exterior_color>
+    <mileage>
+      <value>0</value>
+      <unit>KM</unit>
+    </mileage>
+    <vin>XZGFE04A9TA510796</vin>
+    <availability>в наличии</availability>
+    <vehicle_type>car_truck</vehicle_type>
+  </item>
+  <item>
     <id>XZGFE04A9TA597728</id>
     <link>https://haval-ulyanovsk.ru/cars/haval-jolion-i-facelift-2-15-amt-150-hp-4wd-optimum-20t-at-galactic-black-2026/</link>
     <brand>Haval</brand>
@@ -2896,29 +2505,6 @@
       <unit>KM</unit>
     </mileage>
     <vin>XZGFE04AXTA506725</vin>
-    <availability>в наличии</availability>
-    <vehicle_type>car_truck</vehicle_type>
-  </item>
-  <item>
-    <id>XZGFE04AXTA593753</id>
-    <link>https://haval-ulyanovsk.ru/cars/haval-jolion-i-facelift-2-15-amt-150-hp-4wd-premium-smoky-pearls-2026/</link>
-    <brand>Haval</brand>
-    <model>Jolion, I Рестайлинг 2</model>
-    <year>2026</year>
-    <title>Haval Jolion, I Рестайлинг 2 Премиум 2026</title>
-    <image_link>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFE04AXTA593753/0/full.webp?v=0402ef0a522f</image_link>
-    <price>2820510 RUB</price>
-    <sale_price>2419500 RUB</sale_price>
-    <min_price>2419500 RUB</min_price>
-    <max_price>2820510 RUB</max_price>
-    <state_of_vehicle>new</state_of_vehicle>
-    <description>Автомобиль Haval Jolion, I Рестайлинг 2, Премиум, 1.5 AMT (150 л.с.) 4WD, 2026 г.</description>
-    <exterior_color>Серый</exterior_color>
-    <mileage>
-      <value>0</value>
-      <unit>KM</unit>
-    </mileage>
-    <vin>XZGFE04AXTA593753</vin>
     <availability>в наличии</availability>
     <vehicle_type>car_truck</vehicle_type>
   </item>
@@ -3360,25 +2946,25 @@
     <vehicle_type>car_truck</vehicle_type>
   </item>
   <item>
-    <id>XZGFF06A2TA322311</id>
-    <link>https://haval-ulyanovsk.ru/cars/haval-f7-ii-20-amt-200-hp-4wd-optimum-20t-at-2026-oceanic-lapis-lazuli-2026/</link>
+    <id>XZGFF06A2TA945461</id>
+    <link>https://haval-ulyanovsk.ru/cars/haval-dargo-i-facelift-20-amt-200-hp-4wd-premium-galactic-black-2026/</link>
     <brand>Haval</brand>
-    <model>F7, II</model>
+    <model>Dargo, I Рестайлинг</model>
     <year>2026</year>
-    <title>Haval F7, II Оптимум (2026) 2026</title>
-    <image_link>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF06A2TA322311/0/full.webp?v=d388724a5040</image_link>
-    <price>3365010 RUB</price>
-    <sale_price>3057500 RUB</sale_price>
-    <min_price>3057500 RUB</min_price>
-    <max_price>3365010 RUB</max_price>
+    <title>Haval Dargo, I Рестайлинг Премиум 2026</title>
+    <image_link>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF06A2TA945461/0/full.webp?v=79badfd75dd5</image_link>
+    <price>3662010 RUB</price>
+    <sale_price>3286500 RUB</sale_price>
+    <min_price>3286500 RUB</min_price>
+    <max_price>3662010 RUB</max_price>
     <state_of_vehicle>new</state_of_vehicle>
-    <description>Автомобиль Haval F7, II, Оптимум (2026), 2.0 AMT (200 л.с.) 4WD, 2026 г.</description>
-    <exterior_color>Синий</exterior_color>
+    <description>Автомобиль Haval Dargo, I Рестайлинг, Премиум, 2.0 AMT (200 л.с.) 4WD, 2026 г.</description>
+    <exterior_color>Черный</exterior_color>
     <mileage>
       <value>0</value>
       <unit>KM</unit>
     </mileage>
-    <vin>XZGFF06A2TA322311</vin>
+    <vin>XZGFF06A2TA945461</vin>
     <availability>в наличии</availability>
     <vehicle_type>car_truck</vehicle_type>
   </item>
@@ -3402,29 +2988,6 @@
       <unit>KM</unit>
     </mileage>
     <vin>XZGFF06A3TA321992</vin>
-    <availability>в наличии</availability>
-    <vehicle_type>car_truck</vehicle_type>
-  </item>
-  <item>
-    <id>XZGFF06A5TA943283</id>
-    <link>https://haval-ulyanovsk.ru/cars/haval-dargo-i-facelift-20-amt-200-hp-4wd-techno--plus-terracotta-sapphire-2026/</link>
-    <brand>Haval</brand>
-    <model>Dargo, I Рестайлинг</model>
-    <year>2026</year>
-    <title>Haval Dargo, I Рестайлинг Техно + 2026</title>
-    <image_link>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF06A5TA943283/0/full.webp?v=c034e2148c40</image_link>
-    <price>3860010 RUB</price>
-    <sale_price>3559999 RUB</sale_price>
-    <min_price>3559999 RUB</min_price>
-    <max_price>3860010 RUB</max_price>
-    <state_of_vehicle>new</state_of_vehicle>
-    <description>Автомобиль Haval Dargo, I Рестайлинг, Техно +, 2.0 AMT (200 л.с.) 4WD, 2026 г.</description>
-    <exterior_color>Оранжевый</exterior_color>
-    <mileage>
-      <value>0</value>
-      <unit>KM</unit>
-    </mileage>
-    <vin>XZGFF06A5TA943283</vin>
     <availability>в наличии</availability>
     <vehicle_type>car_truck</vehicle_type>
   </item>
@@ -3498,29 +3061,6 @@
     <vehicle_type>car_truck</vehicle_type>
   </item>
   <item>
-    <id>XZGFF06A8TA944802</id>
-    <link>https://haval-ulyanovsk.ru/cars/haval-dargo-i-facelift-20-amt-200-hp-4wd-techno--plus-galactic-black-2026/</link>
-    <brand>Haval</brand>
-    <model>Dargo, I Рестайлинг</model>
-    <year>2026</year>
-    <title>Haval Dargo, I Рестайлинг Техно + 2026</title>
-    <image_link>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF06A8TA944802/0/full.webp?v=25c2f57bff85</image_link>
-    <price>3860010 RUB</price>
-    <sale_price>3559999 RUB</sale_price>
-    <min_price>3559999 RUB</min_price>
-    <max_price>3860010 RUB</max_price>
-    <state_of_vehicle>new</state_of_vehicle>
-    <description>Автомобиль Haval Dargo, I Рестайлинг, Техно +, 2.0 AMT (200 л.с.) 4WD, 2026 г.</description>
-    <exterior_color>Черный</exterior_color>
-    <mileage>
-      <value>0</value>
-      <unit>KM</unit>
-    </mileage>
-    <vin>XZGFF06A8TA944802</vin>
-    <availability>в наличии</availability>
-    <vehicle_type>car_truck</vehicle_type>
-  </item>
-  <item>
     <id>XZGFF06A9TA322029</id>
     <link>https://haval-ulyanovsk.ru/cars/haval-f7-ii-20-amt-200-hp-4wd-optimum-20t-at-2026-smoky-pearls-2026/</link>
     <brand>Haval</brand>
@@ -3586,6 +3126,29 @@
       <unit>KM</unit>
     </mileage>
     <vin>XZGFF06AXTA943635</vin>
+    <availability>в наличии</availability>
+    <vehicle_type>car_truck</vehicle_type>
+  </item>
+  <item>
+    <id>XZGFF06AXTA944140</id>
+    <link>https://haval-ulyanovsk.ru/cars/haval-dargo-i-facelift-20-amt-200-hp-4wd-techno--plus-terracotta-sapphire-2026/</link>
+    <brand>Haval</brand>
+    <model>Dargo, I Рестайлинг</model>
+    <year>2026</year>
+    <title>Haval Dargo, I Рестайлинг Техно + 2026</title>
+    <image_link>https://img.upspace.ru/cars/haval-ulyanovsk.ru/new/XZGFF06AXTA944140/0/full.webp?v=96352fe602a7</image_link>
+    <price>3860010 RUB</price>
+    <sale_price>3559999 RUB</sale_price>
+    <min_price>3559999 RUB</min_price>
+    <max_price>3860010 RUB</max_price>
+    <state_of_vehicle>new</state_of_vehicle>
+    <description>Автомобиль Haval Dargo, I Рестайлинг, Техно +, 2.0 AMT (200 л.с.) 4WD, 2026 г.</description>
+    <exterior_color>Оранжевый</exterior_color>
+    <mileage>
+      <value>0</value>
+      <unit>KM</unit>
+    </mileage>
+    <vin>XZGFF06AXTA944140</vin>
     <availability>в наличии</availability>
     <vehicle_type>car_truck</vehicle_type>
   </item>
