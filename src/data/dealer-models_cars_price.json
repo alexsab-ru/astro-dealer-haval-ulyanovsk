@@ -19,6 +19,30 @@
   },
   {
     "brand": "Haval",
+    "model": "H3",
+    "price": 1995638,
+    "benefit": 729974
+  },
+  {
+    "brand": "Haval",
+    "model": "H5",
+    "price": 3354333,
+    "benefit": 654177
+  },
+  {
+    "brand": "Haval",
+    "model": "H7",
+    "price": 3095676,
+    "benefit": 866711
+  },
+  {
+    "brand": "Haval",
+    "model": "H9",
+    "price": 3893333,
+    "benefit": 858353
+  },
+  {
+    "brand": "Haval",
     "model": "JOLION",
     "price": 1772500,
     "benefit": 401010
